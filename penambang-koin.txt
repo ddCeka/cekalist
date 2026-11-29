@@ -1,7 +1,7 @@
 ! Title: Cekalist penambang-koin
 ! Description: Host file anti penambang koin dan situs yang berkaitan
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 25 Nov 2026 21:00 (updated regularly)
+! Last modified: 29 Nov 2026 16:18 (updated regularly)
 
 0.0.0.0 0slot.trade
 0.0.0.0 100k-faces.glitch.me
@@ -2685,6 +2685,7 @@
 0.0.0.0 ryu138.com
 0.0.0.0 ryu138.net
 0.0.0.0 saakuru.network
+0.0.0.0 safepal.com
 0.0.0.0 safex.io
 0.0.0.0 safex.org
 0.0.0.0 salixsostenible.com
@@ -2770,6 +2771,7 @@
 0.0.0.0 softonic.ru
 0.0.0.0 softoniclabs.com
 0.0.0.0 softpedia.com
+0.0.0.0 solanacompass.com
 0.0.0.0 solomining.io
 0.0.0.0 solopool.org
 0.0.0.0 spacefarmers.io

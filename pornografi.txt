@@ -1,7 +1,7 @@
 ! Title: Cekalist pornografi
 ! Description: Host file anti situs pornografi
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 29 Nov 2026 16:18 (updated regularly)
+! Last modified: 2 Dec 2026 01:49 (updated regularly)
 
 0.0.0.0 00-44.net
 0.0.0.0 00.mn
@@ -22204,6 +22204,8 @@
 0.0.0.0 apovstory.com
 0.0.0.0 app5578.com
 0.0.0.0 app567lives.com
+0.0.0.0 app95yy.com
+0.0.0.0 app9696.com
 0.0.0.0 appav.best
 0.0.0.0 appav1.xyz
 0.0.0.0 appdesexo.com.br
@@ -40354,6 +40356,7 @@
 0.0.0.0 camschedule.com
 0.0.0.0 camscommunity.com
 0.0.0.0 camsconfidential.com
+0.0.0.0 camscordings.com
 0.0.0.0 camscout.tv
 0.0.0.0 camscreative.com
 0.0.0.0 camsd.com
@@ -40388,6 +40391,7 @@
 0.0.0.0 camsensei.com
 0.0.0.0 camsensex.nl
 0.0.0.0 camservants.com
+0.0.0.0 camservers.com
 0.0.0.0 camsesso.com
 0.0.0.0 camsex-18.com
 0.0.0.0 camsex-24.com
@@ -40545,6 +40549,7 @@
 0.0.0.0 camsexhotcams.com
 0.0.0.0 camsexhub.com
 0.0.0.0 camsexify.com
+0.0.0.0 camsexii.club
 0.0.0.0 camsexii.com
 0.0.0.0 camsexjoy.com
 0.0.0.0 camsexkostenlos.com
@@ -40570,6 +40575,7 @@
 0.0.0.0 camsexnow.org
 0.0.0.0 camsexnow.tv
 0.0.0.0 camsexnude.com
+0.0.0.0 camsexogratis.com
 0.0.0.0 camsexone.com
 0.0.0.0 camsexpagina.be
 0.0.0.0 camsexpagina.nl
@@ -44813,10 +44819,12 @@
 0.0.0.0 chronicsex.org
 0.0.0.0 chronopay.com
 0.0.0.0 chrugirls.com
+0.0.0.0 chryvast.com
 0.0.0.0 chsmo.com
 0.0.0.0 chtknuji.com
 0.0.0.0 chturbate.com
 0.0.0.0 chuang-jia.com
+0.0.0.0 chuangbao.net
 0.0.0.0 chuanghaocn.com
 0.0.0.0 chuanhengtai.com
 0.0.0.0 chuanyichun9.com
@@ -44909,6 +44917,7 @@
 0.0.0.0 chudai.name
 0.0.0.0 chudai.pro
 0.0.0.0 chudaii.casa
+0.0.0.0 chudailive.com
 0.0.0.0 chudailove.com
 0.0.0.0 chudaiporn.cc
 0.0.0.0 chudaiporn.com
@@ -44930,6 +44939,7 @@
 0.0.0.0 chunkytgp.net
 0.0.0.0 chunse123.com
 0.0.0.0 chunvba.shop
+0.0.0.0 chupalips-k.com
 0.0.0.0 chupalips-y.com
 0.0.0.0 chupaporn.com
 0.0.0.0 chupaporn.net
@@ -56451,6 +56461,7 @@
 0.0.0.0 echangiste-s.com
 0.0.0.0 echangiste.tv
 0.0.0.0 echeze.com
+0.0.0.0 echi-tube.com
 0.0.0.0 echichi.jp
 0.0.0.0 echiechian.com
 0.0.0.0 echigoya-sakan.com
@@ -67527,6 +67538,7 @@
 0.0.0.0 fhentai.com
 0.0.0.0 fhgporn.com
 0.0.0.0 fhgte.com
+0.0.0.0 fhhardware.com
 0.0.0.0 fhjayfo.xyz
 0.0.0.0 fhkpay.com
 0.0.0.0 fhkqs.com
@@ -67649,6 +67661,7 @@
 0.0.0.0 fickpartys.net
 0.0.0.0 fickpension.com
 0.0.0.0 fickporno.xyz
+0.0.0.0 fickrakete.com
 0.0.0.0 fickritze.com
 0.0.0.0 ficksuche69.com
 0.0.0.0 ficktip.net
@@ -74449,6 +74462,7 @@
 0.0.0.0 futureofsex.net
 0.0.0.0 futurepagerank.net
 0.0.0.0 futureporn.net
+0.0.0.0 futurevectorhub.com
 0.0.0.0 fuuck.ca
 0.0.0.0 fuucomi.net
 0.0.0.0 fuukkh.com
@@ -119850,6 +119864,7 @@
 0.0.0.0 missannaelite.co.uk
 0.0.0.0 missarushi.com
 0.0.0.0 missav-fc2.com
+0.0.0.0 missav-la.com
 0.0.0.0 missav-nakadashi.com
 0.0.0.0 missav-ntr.com
 0.0.0.0 missav-omorashi.com
@@ -149502,6 +149517,7 @@
 0.0.0.0 profalians.ru
 0.0.0.0 profcreason.com
 0.0.0.0 profesionalky.sk
+0.0.0.0 profesorjav.com
 0.0.0.0 professionaldominatrixlondon.com
 0.0.0.0 professionalescortsservices.com
 0.0.0.0 professionalluxuriesmassage.com
@@ -156471,9 +156487,11 @@
 0.0.0.0 ricandi.com
 0.0.0.0 ricebutterflies.com
 0.0.0.0 ricefuck.com
+0.0.0.0 ricehouse.ru
 0.0.0.0 ricfrane.com
 0.0.0.0 rich-escort.com
 0.0.0.0 rich-flavours.com
+0.0.0.0 rich2016.jp
 0.0.0.0 richaescorts.com
 0.0.0.0 richaescorts.in
 0.0.0.0 richalucknowescorts.com
@@ -161165,6 +161183,7 @@
 0.0.0.0 servisankara.com
 0.0.0.0 servitubes.com
 0.0.0.0 serviziescort.it
+0.0.0.0 servns10.top
 0.0.0.0 servo.photo
 0.0.0.0 sese17.com
 0.0.0.0 sese8296.com
@@ -182738,6 +182757,7 @@
 0.0.0.0 sy901.com
 0.0.0.0 sy995.com
 0.0.0.0 syakkinduma.com
+0.0.0.0 syameog.com
 0.0.0.0 sybian1.com
 0.0.0.0 sybianslaves.com
 0.0.0.0 sybiantube.com
@@ -193148,6 +193168,7 @@
 0.0.0.0 trytwinkxxxvideos.click
 0.0.0.0 trytwitchporn.com
 0.0.0.0 tryvintagesex.com
+0.0.0.0 trywegovy.com
 0.0.0.0 tryworldporn.com
 0.0.0.0 tryxxx.cc
 0.0.0.0 tryxxx.click
@@ -201125,9 +201146,15 @@
 0.0.0.0 washins.com
 0.0.0.0 wasmosomali.net
 0.0.0.0 wasmr.shop
+0.0.0.0 wasmr1.shop
 0.0.0.0 wasmr10.shop
+0.0.0.0 wasmr13.shop
 0.0.0.0 wasmr16.shop
+0.0.0.0 wasmr17.shop
+0.0.0.0 wasmr18.shop
+0.0.0.0 wasmr2.shop
 0.0.0.0 wasmr3.shop
+0.0.0.0 wasmr6.shop
 0.0.0.0 wasnior.com
 0.0.0.0 wasteland.com
 0.0.0.0 wastelandblog.com

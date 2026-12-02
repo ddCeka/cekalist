@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 2 Dec 2026 01:49 (updated regularly)
+! Last modified: 2 Dec 2026 21:38 (updated regularly)
 
 0.0.0.0 0-230-23.rest
 0.0.0.0 0-ilxrc-w285.p9bckp.sbs
@@ -2011,6 +2011,8 @@
 0.0.0.0 duranepoli.pro
 0.0.0.0 durhamreporter.com
 0.0.0.0 duvaltimes.com
+0.0.0.0 dx.fixlow.shop
+0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 dzen.ru
 0.0.0.0 e-news.su
@@ -2260,6 +2262,7 @@
 0.0.0.0 file.blackint3.com
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
+0.0.0.0 files.trade4rex.com
 0.0.0.0 financialintelligencereport.com
 0.0.0.0 financialintelligencereports.com
 0.0.0.0 find.4chan.org
@@ -2674,6 +2677,7 @@
 0.0.0.0 hkcd.com
 0.0.0.0 hnjgdl.geps.glodon.com
 0.0.0.0 hoax.news
+0.0.0.0 hobobot.net
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 hodja.wordpress.com
 0.0.0.0 hollaforums.com
@@ -2700,6 +2704,7 @@
 0.0.0.0 howardconews.com
 0.0.0.0 howardschultz.news
 0.0.0.0 howdovaccinescauseautism.org
+0.0.0.0 hp.kiptip.icu
 0.0.0.0 hp.mergeps.icu
 0.0.0.0 hpp.duxlip.icu
 0.0.0.0 hrdailywire.com
@@ -2972,6 +2977,7 @@
 0.0.0.0 kirschsubstack.com
 0.0.0.0 kits.frog.tw
 0.0.0.0 kitsapreview.com
+0.0.0.0 kittycraftplugins.net
 0.0.0.0 kkam.download
 0.0.0.0 kla.tv
 0.0.0.0 knightstemplarinternational.com
@@ -5142,6 +5148,7 @@
 0.0.0.0 tinewsdaily.com
 0.0.0.0 tira.org
 0.0.0.0 tkp.at
+0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
 0.0.0.0 tmzbreaking.com
 0.0.0.0 tmzbusiness.com

@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 2 Dec 2026 21:38 (updated regularly)
+! Last modified: 3 Dec 2026 22:27 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -10436,6 +10436,7 @@ detik.com##body > div[id^="div-gpt-ad-"]
 detik.com##body.hasBillboard:style(padding-top:0 !important;)
 detik.com##div:matches-css(width: 300px):matches-css(min-height:250px):has(script)
 detik.com##div:matches-css(width: 970px):matches-css(height: 250px):has(center > [id^="div-gpt-ad-"])
+detik.com##div:nth-of-type(7)
 detik.com##div[style^="margin: 10px auto;width: 970px;height: 250px"]
 detik.com##header.header:style(padding-top:0px!important; margin-bottom:0px!important;)
 detik.com,haibunda.com###bottom_banner

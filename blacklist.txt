@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 2 Dec 2026 01:49 (updated regularly)
+! Last modified: 3 Dec 2026 13:17 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -3643,7 +3643,6 @@
 0.0.0.0 dragate.dc.oppomobile.com
 0.0.0.0 dragon100.com
 0.0.0.0 dragonbet77.com
-0.0.0.0 drbbzzs.xyz
 0.0.0.0 dream777.biz
 0.0.0.0 dream777.com
 0.0.0.0 dream777.info
@@ -3780,7 +3779,6 @@
 0.0.0.0 elangpoker.net
 0.0.0.0 elektro.nazuka.net
 0.0.0.0 elektrobatam.com
-0.0.0.0 elephantdata.net
 0.0.0.0 ellisparkracing.com
 0.0.0.0 eltrafiko.com
 0.0.0.0 embed.dugout.com
@@ -4099,7 +4097,6 @@
 0.0.0.0 fun88angels.com
 0.0.0.0 funnelchair.com
 0.0.0.0 fvalid.appsflyer.com
-0.0.0.0 fxlcvd.icu
 0.0.0.0 fxltsbl.com
 0.0.0.0 fxopen.com
 0.0.0.0 fyber.com
@@ -4201,7 +4198,6 @@
 0.0.0.0 gebyartelkomselpoint.com
 0.0.0.0 gebyarundian-tsel777.tk
 0.0.0.0 gedgedsshop.com
-0.0.0.0 geede.info
 0.0.0.0 geegad.com
 0.0.0.0 geico.com.ssl.sc.omtrdc.net
 0.0.0.0 gem-log.sloegem.com
@@ -4289,7 +4285,6 @@
 0.0.0.0 gobet899.com
 0.0.0.0 goebro.com
 0.0.0.0 gofishcasino.com
-0.0.0.0 goi08150kh.com
 0.0.0.0 goid.space
 0.0.0.0 gokillshiojitu.com
 0.0.0.0 golbet.com
@@ -4404,7 +4399,6 @@
 0.0.0.0 gvbet.net
 0.0.0.0 gwrtdp-tn690BFAdt.tclclouds.com
 0.0.0.0 gxwjkbxubfjd.com
-0.0.0.0 gynax.com
 0.0.0.0 h-adashx.ut.alibaba.com
 0.0.0.0 h-adashx.ut.taobao.com
 0.0.0.0 h-adashx4ae.ut.taobao.com
@@ -4490,7 +4484,6 @@
 0.0.0.0 herbal-obatkuat.com
 0.0.0.0 herniastore.com
 0.0.0.0 heypoker.com
-0.0.0.0 heyzap.com
 0.0.0.0 hg00111.com
 0.0.0.0 hg00888vip.com
 0.0.0.0 hg0088v.com
@@ -4624,7 +4617,6 @@
 0.0.0.0 hopa.com
 0.0.0.0 horny4us.info
 0.0.0.0 horse-racing-world.net
-0.0.0.0 horsed44.com
 0.0.0.0 horsemenspark.com
 0.0.0.0 horseplayersbet.com
 0.0.0.0 horseshoe.com
@@ -4637,7 +4629,6 @@
 0.0.0.0 hotpokerbonus.com
 0.0.0.0 hotsportbetting.com
 0.0.0.0 hotwatercasino.com
-0.0.0.0 houseads-prod.elasticbeanstalk.com
 0.0.0.0 houseads.ttpsdk.info
 0.0.0.0 houseoftoto.com
 0.0.0.0 howtotroll.org
@@ -4648,7 +4639,6 @@
 0.0.0.0 hoyapoker99.com
 0.0.0.0 hoyatoto.com
 0.0.0.0 hoyatoto88.com
-0.0.0.0 hpfkvr.icu
 0.0.0.0 hq1.appsflyer.com
 0.0.0.0 hrs5555.com
 0.0.0.0 hsbbet.com
@@ -4986,7 +4976,6 @@
 0.0.0.0 installtracker.unityads.unity3d.com
 0.0.0.0 instantactionsports.com
 0.0.0.0 int.akisinn.info
-0.0.0.0 int.akisinn.me
 0.0.0.0 int.akisinn.site
 0.0.0.0 int.dewrain.life
 0.0.0.0 int.dewrain.site
@@ -4995,8 +4984,6 @@
 0.0.0.0 int.vaicore.store
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
-0.0.0.0 int.vlancaa.site
-0.0.0.0 integral-marketing.com
 0.0.0.0 interbingo.com
 0.0.0.0 intercambiosvirtuales.org
 0.0.0.0 intercasino.com
@@ -5386,7 +5373,6 @@
 0.0.0.0 juve.wen
 0.0.0.0 jxf2012.com
 0.0.0.0 jxf2012.net
-0.0.0.0 jybsb9oyss.com
 0.0.0.0 jzplay.com
 0.0.0.0 jzt55.com
 0.0.0.0 k-k-k.com
@@ -5547,7 +5533,6 @@
 0.0.0.0 kotauang.com
 0.0.0.0 kotauang.net
 0.0.0.0 kotawisataelektronik.com
-0.0.0.0 krt.asycxtz.cn
 0.0.0.0 krutilka.net
 0.0.0.0 ks1177.com
 0.0.0.0 ks858.com
@@ -5622,7 +5607,6 @@
 0.0.0.0 lf-static.tiktokpangle-cdn-us.com
 0.0.0.0 lg-release-tracking-8080.gcld-line.com
 0.0.0.0 lgf08.com
-0.0.0.0 lgvlbd.icu
 0.0.0.0 libo866.com
 0.0.0.0 liburpoker.com
 0.0.0.0 lifebonuscode.com
@@ -5706,9 +5690,7 @@
 0.0.0.0 log.appbundledownload.com
 0.0.0.0 log.avlyun.com
 0.0.0.0 log.avlyun.sec.intl.miui.com
-0.0.0.0 log.bloodsugars.live
 0.0.0.0 log.calomeal.com
-0.0.0.0 log.cleandesigner.live
 0.0.0.0 log.cleanertoolboxonline.live
 0.0.0.0 log.cleanerwish.live
 0.0.0.0 log.cleansweepplu.com
@@ -5749,7 +5731,6 @@
 0.0.0.0 log.smartclearpro.com
 0.0.0.0 log.snow.me
 0.0.0.0 log.stickflow.xyz
-0.0.0.0 log.suddenclean.com
 0.0.0.0 log.sweepycleanplus.com
 0.0.0.0 log.talkie-ai.com
 0.0.0.0 log.tiktokv.com
@@ -6106,7 +6087,6 @@
 0.0.0.0 maxbet212.org
 0.0.0.0 maxbetqq.net
 0.0.0.0 maxbetsoccer.com
-0.0.0.0 maxesads.ru
 0.0.0.0 maxino.com
 0.0.0.0 maxxpicks.com
 0.0.0.0 mayaonlinesoping.com
@@ -6251,7 +6231,6 @@
 0.0.0.0 mob2.bpt.apprevork.com
 0.0.0.0 mob2.cactus-bp.com
 0.0.0.0 mob2.healthapplines.com
-0.0.0.0 mob2.healthtrackergroup.com
 0.0.0.0 mob2.musicgostudio.com
 0.0.0.0 mob2.mymusic2025.com
 0.0.0.0 mob2.welltastic-app.com
@@ -6346,7 +6325,6 @@
 0.0.0.0 msg.umengcloud.com
 0.0.0.0 msga.cupid.iqiyi.com
 0.0.0.0 mso303.monster
-0.0.0.0 mssdk-boot.cpacutapi.com
 0.0.0.0 mssdk-va.byteoversea.com
 0.0.0.0 mssdk.capcutapi.us
 0.0.0.0 mt-api.itpub.cloud
@@ -6460,7 +6438,6 @@
 0.0.0.0 net-bet.org
 0.0.0.0 net.rayjump.com
 0.0.0.0 netapm.music.163.com
-0.0.0.0 netavenir.com
 0.0.0.0 netbet.org
 0.0.0.0 netbetar.com
 0.0.0.0 netseer.com
@@ -6653,7 +6630,6 @@
 0.0.0.0 okebos.top
 0.0.0.0 oklahomacasinos.com
 0.0.0.0 oklahomalotteryresults.org
-0.0.0.0 okloib88.com
 0.0.0.0 okooo.com
 0.0.0.0 okscratchcards.com
 0.0.0.0 olbg.com
@@ -7032,10 +7008,8 @@
 0.0.0.0 pirateproxy-bay.com
 0.0.0.0 pirateproxy.live
 0.0.0.0 pirateproxylive.org
-0.0.0.0 pithyiwgz.top
 0.0.0.0 pitrivercasino.com
 0.0.0.0 pix43.com
-0.0.0.0 pixel.admobclick.com
 0.0.0.0 pixel.magentamarketing.com
 0.0.0.0 pj2266.com
 0.0.0.0 pk989.com
@@ -7196,7 +7170,6 @@
 0.0.0.0 pos.baidu.com
 0.0.0.0 post-log.pushwoosh.com
 0.0.0.0 postitial.com
-0.0.0.0 postut.cn
 0.0.0.0 powderencouraged.com
 0.0.0.0 powerlinks.com
 0.0.0.0 pp3-sdk-api.profilepassport.jp
@@ -7646,7 +7619,6 @@
 0.0.0.0 rushmorecasino.info
 0.0.0.0 rushmoreonline.biz
 0.0.0.0 rushmoreonline.com
-0.0.0.0 ruuaqkw.com
 0.0.0.0 rw01.com
 0.0.0.0 rw03.com
 0.0.0.0 ry055.com
@@ -7864,11 +7836,9 @@
 0.0.0.0 sdk.appsflyer.com
 0.0.0.0 sdk.out.usbla.net
 0.0.0.0 sdk.starbolt.io
-0.0.0.0 sdk.stats-locations.com
 0.0.0.0 sdkc.vervegroupinc.net
 0.0.0.0 sdkconfig.ad.intl.xiaomi.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
-0.0.0.0 sdks.stats-locations.com
 0.0.0.0 sdkv2.imaginationunwired.com
 0.0.0.0 sdsbonline.com
 0.0.0.0 se.rfvtgbyhn.com
@@ -7934,7 +7904,6 @@
 0.0.0.0 sf16-static.i18n-pglstatp.com
 0.0.0.0 sf16-telemetry-proxy-oci.tiktokcdn-us.com
 0.0.0.0 sg-public-data-api.hoyoverse.com
-0.0.0.0 sg.log.ulivetv.net
 0.0.0.0 sg01.rayjump.com
 0.0.0.0 sg988.com
 0.0.0.0 sgbet7.com
@@ -7956,7 +7925,6 @@
 0.0.0.0 sharkpokertour.com
 0.0.0.0 sharksvegasstrip.com
 0.0.0.0 sharpgambler.com
-0.0.0.0 sheilaqeb.com
 0.0.0.0 shiojitu.com
 0.0.0.0 shiokambing2.com
 0.0.0.0 shishibet.com
@@ -8241,7 +8209,6 @@
 0.0.0.0 starvegas.net
 0.0.0.0 stat-analytics.mediavitrina.ru
 0.0.0.0 stat-in.dc.oppomobile.com
-0.0.0.0 stat.apfgexfusion.com
 0.0.0.0 stat.dp.vocalbeats.com
 0.0.0.0 stat.duokanbox.com
 0.0.0.0 stat.gspaceteam.com
@@ -8458,7 +8425,6 @@
 0.0.0.0 tapit.com
 0.0.0.0 tapjoy.com
 0.0.0.0 tapjoy.net
-0.0.0.0 tapone.jp
 0.0.0.0 tappx.com
 0.0.0.0 tapsell.ir
 0.0.0.0 tapsense.com
@@ -8834,7 +8800,6 @@
 0.0.0.0 tirtaelektronika.com
 0.0.0.0 titanbet.com
 0.0.0.0 titancasino.biz
-0.0.0.0 tiu6ij9yqn.com
 0.0.0.0 tivan.naver.com
 0.0.0.0 tizerclik.com
 0.0.0.0 tj1818.com
@@ -8968,7 +8933,6 @@
 0.0.0.0 tokyopoolstoday.com
 0.0.0.0 tokyopoolstoday.net
 0.0.0.0 tonefuse.com
-0.0.0.0 tongqing2015.com
 0.0.0.0 tonybet.com
 0.0.0.0 toogel.org
 0.0.0.0 topazeonline.com
@@ -9071,8 +9035,6 @@
 0.0.0.0 tracker.srta.spectrum.com
 0.0.0.0 tracker.str-nrg.com
 0.0.0.0 tracker.tianmu.mobi
-0.0.0.0 tracker.ulivetv.net
-0.0.0.0 trackernew.ulivetv.net
 0.0.0.0 trackers.fubo.tv
 0.0.0.0 trackersdk.bdash-cloud.com
 0.0.0.0 trackersimulator.org
@@ -9220,7 +9182,6 @@
 0.0.0.0 ucus.ucweb.com
 0.0.0.0 ue.flipboard.com
 0.0.0.0 ufo777link.com
-0.0.0.0 ufz.doesxyz.com
 0.0.0.0 ug-sg.byteoversea.com
 0.0.0.0 uibjh29vqc.com
 0.0.0.0 ujungkontol.com
@@ -9249,7 +9210,6 @@
 0.0.0.0 umbel.com
 0.0.0.0 umengacs.m.taobao.com
 0.0.0.0 umengjmacs.m.taobao.com
-0.0.0.0 umphek.com
 0.0.0.0 un5588.com
 0.0.0.0 un8877.com
 0.0.0.0 un9988.com
@@ -9260,7 +9220,6 @@
 0.0.0.0 undiantogel.com
 0.0.0.0 undisputed-betting.com
 0.0.0.0 unibet.net
-0.0.0.0 unicume.com
 0.0.0.0 unisdk.proxima.nie.easebar.com
 0.0.0.0 unitedgames.net
 0.0.0.0 unityads.unity3d.com
@@ -9269,7 +9228,6 @@
 0.0.0.0 untung87.blogdetik.com
 0.0.0.0 uoarbhxfyygn.com
 0.0.0.0 up-hl.3g.qq.com
-0.0.0.0 up.ousabq.tech
 0.0.0.0 upc.zztfly.com
 0.0.0.0 updatebetting.com
 0.0.0.0 updatebetting.info
@@ -9292,7 +9250,6 @@
 0.0.0.0 usaonlinecasinos123.com
 0.0.0.0 usdiagnosis.icocofun.com
 0.0.0.0 use-cr.svr-algorix.com
-0.0.0.0 use-trk.monetune.com
 0.0.0.0 useads.com
 0.0.0.0 usekahuna.com
 0.0.0.0 user-signals.production-public.tubi.io
@@ -9308,14 +9265,12 @@
 0.0.0.0 utop.umengcloud.com
 0.0.0.0 utorrent.com
 0.0.0.0 uwin.com
-0.0.0.0 uydeqs9.xyz
 0.0.0.0 v-collector.dp.aws.charter.com
 0.0.0.0 v.kidoz.net
 0.0.0.0 v16-ad.byteoversea.com
 0.0.0.0 v1bet.com
 0.0.0.0 v1bet.net
 0.0.0.0 v1bet888.com
-0.0.0.0 v8b9c0x1z2.sai7348.xyz
 0.0.0.0 v9betvn.com
 0.0.0.0 v9betvn.org
 0.0.0.0 validate.appsflyer.com
@@ -9410,7 +9365,6 @@
 0.0.0.0 vm5apis.com
 0.0.0.0 vmap.v.ad-generation.jp
 0.0.0.0 vn002.com
-0.0.0.0 vniddlg.xyz
 0.0.0.0 vns008.com
 0.0.0.0 vns456.com
 0.0.0.0 vod-mplayer.sooplive.com
@@ -9590,7 +9544,6 @@
 0.0.0.0 wsmetrics.batch.com
 0.0.0.0 wsn.com
 0.0.0.0 wsop.com
-0.0.0.0 wtraff.com
 0.0.0.0 wu5555.com
 0.0.0.0 wu6666.com
 0.0.0.0 ww9.fitgirl-repacks.xyz
@@ -9719,7 +9672,6 @@
 0.0.0.0 yt003.com
 0.0.0.0 yt7777.com
 0.0.0.0 yu.befitkersey.com
-0.0.0.0 yuhuads.com
 0.0.0.0 yulecheng888.com
 0.0.0.0 yun-hl.3g.qq.com
 0.0.0.0 yun2011.com

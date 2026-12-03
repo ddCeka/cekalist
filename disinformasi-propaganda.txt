@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 2 Dec 2026 21:38 (updated regularly)
+! Last modified: 3 Dec 2026 13:18 (updated regularly)
 
 0.0.0.0 0-230-23.rest
 0.0.0.0 0-ilxrc-w285.p9bckp.sbs
@@ -912,6 +912,7 @@
 0.0.0.0 albanystandard.com
 0.0.0.0 albertmohler.com
 0.0.0.0 albusinessdaily.com
+0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
@@ -925,6 +926,7 @@
 0.0.0.0 allegiancegold.com
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
+0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
@@ -1193,6 +1195,7 @@
 0.0.0.0 bartoll.se
 0.0.0.0 batonrougereporter.com
 0.0.0.0 battlecreektimes.com
+0.0.0.0 baxleri.shop
 0.0.0.0 baystatenews.com
 0.0.0.0 bb4sp.com
 0.0.0.0 bcs-uk.org
@@ -1401,6 +1404,7 @@
 0.0.0.0 carbondalereporter.com
 0.0.0.0 carbondioxide.news
 0.0.0.0 cardioadvance.com
+0.0.0.0 cariegabbe.cyou
 0.0.0.0 carlocarrasco.com
 0.0.0.0 carrollcoguide.com
 0.0.0.0 cartelpress.com
@@ -1530,6 +1534,7 @@
 0.0.0.0 chinanews.com.cn
 0.0.0.0 chippewavalleytimes.com
 0.0.0.0 chiptune.com
+0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chocolate.news
 0.0.0.0 choosing-him.blogspot.com
 0.0.0.0 christchan.moe
@@ -1974,6 +1979,7 @@
 0.0.0.0 dr-rath-foundation.org
 0.0.0.0 draft-loop.com
 0.0.0.0 drdino.com
+0.0.0.0 dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 0.0.0.0 dreammentors.org
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 dreddymd.com
@@ -2270,6 +2276,7 @@
 0.0.0.0 findcommerce.com
 0.0.0.0 findlaytimes.com
 0.0.0.0 fingerlakestoday.com
+0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
@@ -3000,6 +3007,7 @@
 0.0.0.0 kprz.com
 0.0.0.0 kral.shaderzone.org
 0.0.0.0 krbcnews.com
+0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
 0.0.0.0 kritikken.no
 0.0.0.0 krxd.net
@@ -3010,6 +3018,7 @@
 0.0.0.0 kuphela.com.mx
 0.0.0.0 kupr7.com
 0.0.0.0 kurtschlichter.com
+0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kvlab.com
 0.0.0.0 ky6news.com
 0.0.0.0 kybusinessdaily.com
@@ -3157,6 +3166,7 @@
 0.0.0.0 lowedeltanews.com
 0.0.0.0 lowerbuckstoday.com
 0.0.0.0 lowerwestscnews.com
+0.0.0.0 loyalvestwardship.net
 0.0.0.0 lronhubbard.org
 0.0.0.0 ltcbr.com
 0.0.0.0 lubbocktimes.com
@@ -3218,6 +3228,8 @@
 0.0.0.0 makismd.substack.com
 0.0.0.0 malceramika.mom
 0.0.0.0 malupieng.com.br
+0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
+0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 manateereview.com
 0.0.0.0 mandarin.net.au
 0.0.0.0 mandelabiblechanges.com
@@ -3405,6 +3417,7 @@
 0.0.0.0 msbusinessdaily.com
 0.0.0.0 msg.news
 0.0.0.0 msgulfnews.com
+0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 msnbc.website
 0.0.0.0 mtbusinessdaily.com
 0.0.0.0 mtenterprisetoday.com
@@ -3970,6 +3983,7 @@
 0.0.0.0 pelicanstatenews.com
 0.0.0.0 pelletgroup48.com
 0.0.0.0 pemsrv.com
+0.0.0.0 penky.shop
 0.0.0.0 pennrecord.com
 0.0.0.0 pennyweb.com
 0.0.0.0 pensacolatimes.com
@@ -4030,6 +4044,7 @@
 0.0.0.0 pocatellotimes.com
 0.0.0.0 pocketfaucet.com
 0.0.0.0 pocustrack.com
+0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
 0.0.0.0 pokalambroguide.com
@@ -4094,6 +4109,7 @@
 0.0.0.0 pressfortruth.ca
 0.0.0.0 presstv.com
 0.0.0.0 preventcancer.news
+0.0.0.0 previo-app.com
 0.0.0.0 pricklydebt.com
 0.0.0.0 prim-clients.com
 0.0.0.0 primetime.net
@@ -4129,6 +4145,7 @@
 0.0.0.0 pt.minghui.org
 0.0.0.0 ptv.org
 0.0.0.0 ptwkoitwba.shop
+0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -4384,6 +4401,7 @@
 0.0.0.0 saf-oil.ru
 0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 0.0.0.0 safeifm.com
+0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sag-nein-zu-drogen.de
 0.0.0.0 saidit.net
 0.0.0.0 sail91.com
@@ -4605,6 +4623,7 @@
 0.0.0.0 sixthtone.com
 0.0.0.0 sizmek.com
 0.0.0.0 sk-comtel.com
+0.0.0.0 skellig-capithorn.net
 0.0.0.0 skeptiko.com
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblockrpc.com
@@ -4782,6 +4801,7 @@
 0.0.0.0 stakato.mom
 0.0.0.0 stalkerzone.org
 0.0.0.0 standardadmin.org
+0.0.0.0 standardsformentoring.com
 0.0.0.0 standinvictory.org
 0.0.0.0 standleague.org
 0.0.0.0 standpointmag.co.uk
@@ -4866,6 +4886,7 @@
 0.0.0.0 sumtertimes.com
 0.0.0.0 sunflowerstatenews.com
 0.0.0.0 sunshinesentinel.com
+0.0.0.0 supenshophot.shop
 0.0.0.0 superbugs.news
 0.0.0.0 superfoods.news
 0.0.0.0 supertop100.com
@@ -4983,6 +5004,7 @@
 0.0.0.0 texasscorecard.com
 0.0.0.0 texebzplav.shop
 0.0.0.0 texedlzxrs.help
+0.0.0.0 texedxqvnp.icu
 0.0.0.0 texefplnrh.help
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfiglobalnews.com
@@ -5169,6 +5191,7 @@
 0.0.0.0 tomfernandez28.com
 0.0.0.0 tomknighton.substack.com
 0.0.0.0 tonyseruga.com
+0.0.0.0 toolseo-dpx238fmrult.edgeone.dev
 0.0.0.0 toolshare.com.tr
 0.0.0.0 top.mail.ru
 0.0.0.0 top10grocerysecrets.com
@@ -5278,6 +5301,7 @@
 0.0.0.0 ufos.news
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ugg-eur.com
+0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
 0.0.0.0 ukraine.ru
@@ -5364,6 +5388,7 @@
 0.0.0.0 uu.v2raynapps.com.cn
 0.0.0.0 uvell.se
 0.0.0.0 uvmedia.org
+0.0.0.0 uyotrasel.click
 0.0.0.0 v120733.dpvps.com.au
 0.0.0.0 v2server.dailywire.com
 0.0.0.0 vaardkasen.se

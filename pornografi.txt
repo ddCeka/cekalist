@@ -1,7 +1,7 @@
 ! Title: Cekalist pornografi
 ! Description: Host file anti situs pornografi
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 2 Dec 2026 01:49 (updated regularly)
+! Last modified: 3 Dec 2026 13:18 (updated regularly)
 
 0.0.0.0 00-44.net
 0.0.0.0 00.mn
@@ -738,6 +738,7 @@
 0.0.0.0 0f2e1vb.garden
 0.0.0.0 0f3scd9.garden
 0.0.0.0 0f3uzf.garden
+0.0.0.0 0fho7t.garden
 0.0.0.0 0fimeof4.sbs
 0.0.0.0 0fje7ci.garden
 0.0.0.0 0fp.xyz
@@ -782,6 +783,8 @@
 0.0.0.0 0tub.com
 0.0.0.0 0tubes.com
 0.0.0.0 0tx.top
+0.0.0.0 0u5mpi.garden
+0.0.0.0 0w19xw.garden
 0.0.0.0 0w3569.com
 0.0.0.0 0xi.space
 0.0.0.0 0xo.xyz
@@ -7570,6 +7573,7 @@
 0.0.0.0 4adults.pro
 0.0.0.0 4adultsonly.com.au
 0.0.0.0 4alameda.com
+0.0.0.0 4amateurs.vip
 0.0.0.0 4archive.org
 0.0.0.0 4avmo.com
 0.0.0.0 4based-creators.com
@@ -13150,6 +13154,7 @@
 0.0.0.0 abibids.com
 0.0.0.0 abidajaan.com
 0.0.0.0 abide.garden
+0.0.0.0 abideintheword.org
 0.0.0.0 abigail-thornton.co.uk
 0.0.0.0 abigailclaytonxxx.com
 0.0.0.0 abigailekuephotography.com
@@ -16385,6 +16390,7 @@
 0.0.0.0 agedwomenpics.com
 0.0.0.0 agefans.jp
 0.0.0.0 agelesscreation.com
+0.0.0.0 ageman-g.jp
 0.0.0.0 agenbokep.cfd
 0.0.0.0 agence-onlyfans.org
 0.0.0.0 agence-striptease.fr
@@ -16488,6 +16494,7 @@
 0.0.0.0 agroquimica.net
 0.0.0.0 agrp.jp
 0.0.0.0 ags-kyo.net
+0.0.0.0 ags-servis.ru
 0.0.0.0 agst.jp
 0.0.0.0 aguilas.tv
 0.0.0.0 agutas.com
@@ -16626,6 +16633,7 @@
 0.0.0.0 ai-dreamgirls.com
 0.0.0.0 ai-eroticstory.com
 0.0.0.0 ai-fetishism.com
+0.0.0.0 ai-for-av.com
 0.0.0.0 ai-furry-porn.eu
 0.0.0.0 ai-generated-porn.com
 0.0.0.0 ai-girlfriend.co
@@ -16716,6 +16724,7 @@
 0.0.0.0 ai69novel.com
 0.0.0.0 aiadultreviews.com
 0.0.0.0 aiaibee.com
+0.0.0.0 aiaispnx.cc
 0.0.0.0 aiaixx.top
 0.0.0.0 aianalporn.com
 0.0.0.0 aianalsex.com
@@ -16871,6 +16880,7 @@
 0.0.0.0 ainijiuqq.cyou
 0.0.0.0 ainijiuqq.sbs
 0.0.0.0 ainiporn.com
+0.0.0.0 ainiqwu.sbs
 0.0.0.0 ainolinks.com
 0.0.0.0 ainsfw.ai
 0.0.0.0 ainsfw.tools
@@ -17139,6 +17149,7 @@
 0.0.0.0 airductcleaningjacksonnj.com
 0.0.0.0 aireana.org.py
 0.0.0.0 airerose.com
+0.0.0.0 airevaquero.com
 0.0.0.0 airfare.com.au
 0.0.0.0 airflyway.com
 0.0.0.0 airfold.sbs
@@ -18625,6 +18636,7 @@
 0.0.0.0 alphathumbs.com
 0.0.0.0 alphatuber.com
 0.0.0.0 alphavids.cc
+0.0.0.0 alphawebland.lat
 0.0.0.0 alphaxcdn.com
 0.0.0.0 alprom12.ru
 0.0.0.0 alptube.com
@@ -19640,6 +19652,7 @@
 0.0.0.0 amateurtransexuals.com
 0.0.0.0 amateurtubez.com
 0.0.0.0 amateurtumblr.com
+0.0.0.0 amateurtvx.com
 0.0.0.0 amateurup.com
 0.0.0.0 amateurupskirtporn.com
 0.0.0.0 amateurupskirts.co.uk
@@ -19847,6 +19860,7 @@
 0.0.0.0 amberlynnxxx.com
 0.0.0.0 ambermeow.com
 0.0.0.0 ambermichaels.com
+0.0.0.0 amberrain1.com
 0.0.0.0 amberrosefacialabuse.com
 0.0.0.0 amberscash.com
 0.0.0.0 ambersdungeon.com
@@ -22249,6 +22263,7 @@
 0.0.0.0 appttss.com
 0.0.0.0 apput567.com
 0.0.0.0 appvrporn.com
+0.0.0.0 appyssinia.com
 0.0.0.0 apqmzcru.top
 0.0.0.0 aprel-dd.com
 0.0.0.0 apricots.es
@@ -22687,12 +22702,14 @@
 0.0.0.0 aromage-omiya.com
 0.0.0.0 aromagrande.com
 0.0.0.0 aromajenne.com
+0.0.0.0 aromazion.com
 0.0.0.0 aromesexy.com
 0.0.0.0 aroohii.in
 0.0.0.0 aros-escort.de
 0.0.0.0 arossatakighettogaggers.com
 0.0.0.0 aroundmidnight.com
 0.0.0.0 aroundtownagency.com
+0.0.0.0 aroundx.live
 0.0.0.0 arousalporn.com
 0.0.0.0 arousealica.com
 0.0.0.0 aroused.ai
@@ -22839,6 +22856,8 @@
 0.0.0.0 artofty.com
 0.0.0.0 artofzoo.com
 0.0.0.0 artofzoo.me
+0.0.0.0 artofzoo.online
+0.0.0.0 artothek.cc
 0.0.0.0 artporn.net
 0.0.0.0 artporneau.com
 0.0.0.0 artporno.com
@@ -23373,6 +23392,7 @@
 0.0.0.0 asiancumshotz.com
 0.0.0.0 asiancute.net
 0.0.0.0 asiancutexxx.com
+0.0.0.0 asiancutie.vip
 0.0.0.0 asiancutiepie.com
 0.0.0.0 asiandatelink.com
 0.0.0.0 asiandaten.nl
@@ -27415,6 +27435,7 @@
 0.0.0.0 bangmyteenass.com
 0.0.0.0 bangmytransass.com
 0.0.0.0 bangmytube.com
+0.0.0.0 bangography.com
 0.0.0.0 bangoncasting.com
 0.0.0.0 bangporntube.com
 0.0.0.0 bangpovbros.com
@@ -28180,6 +28201,7 @@
 0.0.0.0 bbwbase.com
 0.0.0.0 bbwbdsmdating.com
 0.0.0.0 bbwbet.com
+0.0.0.0 bbwbigbelly.vip
 0.0.0.0 bbwbigbutt.com
 0.0.0.0 bbwbigtits.xyz
 0.0.0.0 bbwblackdating.com
@@ -30299,6 +30321,7 @@
 0.0.0.0 beerdoll.com
 0.0.0.0 beesangels.co.uk
 0.0.0.0 beesexe.com
+0.0.0.0 beesmileforever.com
 0.0.0.0 beestia.com
 0.0.0.0 beestrip.com
 0.0.0.0 beetchee.com
@@ -31083,6 +31106,7 @@
 0.0.0.0 besthardcorepornsites.com
 0.0.0.0 besthare.com
 0.0.0.0 besthd-porn.com
+0.0.0.0 besthdclips.com
 0.0.0.0 besthdfuck.com
 0.0.0.0 besthdgayporn.com
 0.0.0.0 besthdporn.me
@@ -31876,6 +31900,7 @@
 0.0.0.0 bflwwnwd.lol
 0.0.0.0 bfphoto.co.za
 0.0.0.0 bfqpsky.top
+0.0.0.0 bfranson.com
 0.0.0.0 bfreecams.com
 0.0.0.0 bfsex.com.co
 0.0.0.0 bfsex.help
@@ -31964,6 +31989,7 @@
 0.0.0.0 bhojpurixnxx.com
 0.0.0.0 bhojpurixxx.com
 0.0.0.0 bhopalangel.in
+0.0.0.0 bhosda.com
 0.0.0.0 bhtmall.com
 0.0.0.0 bhubaneswarescortservice.in
 0.0.0.0 bhuh.cc
@@ -32048,6 +32074,7 @@
 0.0.0.0 big-beautiful-dates.com
 0.0.0.0 big-big-gay.click
 0.0.0.0 big-big-gay.com
+0.0.0.0 big-black-cock.vip
 0.0.0.0 big-boob-babes.us
 0.0.0.0 big-boobies.net
 0.0.0.0 big-boobs-gallery.com
@@ -32062,7 +32089,9 @@
 0.0.0.0 big-cock-movies1.com
 0.0.0.0 big-cum-shots.com
 0.0.0.0 big-dick-shemale.com
+0.0.0.0 big-dick.vip
 0.0.0.0 big-ebony-booty.com
+0.0.0.0 big-fat-tits.com
 0.0.0.0 big-mouthfuls-videos.info
 0.0.0.0 big-natural-tits-tube.com
 0.0.0.0 big-natural-tits.net
@@ -32109,6 +32138,7 @@
 0.0.0.0 bigass.biz
 0.0.0.0 bigass.cool
 0.0.0.0 bigass.me
+0.0.0.0 bigass.vip
 0.0.0.0 bigass18.com
 0.0.0.0 bigassadventure1.com
 0.0.0.0 bigassanal.net
@@ -32126,6 +32156,7 @@
 0.0.0.0 bigassgirlslive.com
 0.0.0.0 bigassgranny.xyz
 0.0.0.0 bigasshdtube.com
+0.0.0.0 bigasshq.vip
 0.0.0.0 bigasslive.com
 0.0.0.0 bigassmatureporn.com
 0.0.0.0 bigassmilf.com
@@ -32178,6 +32209,7 @@
 0.0.0.0 bigblackcockfinder.com
 0.0.0.0 bigblackcockgif.com
 0.0.0.0 bigblackcockhunter.com
+0.0.0.0 bigblackcocks.biz
 0.0.0.0 bigblackdick.net
 0.0.0.0 bigblackdicklover.com
 0.0.0.0 bigblackdicksafari.com
@@ -32469,6 +32501,7 @@
 0.0.0.0 bigdickwishes.com
 0.0.0.0 bigdickxxx.com
 0.0.0.0 bigdikz.com
+0.0.0.0 bigdildo.vip
 0.0.0.0 bigdildofun.com
 0.0.0.0 bigdildoteens.com
 0.0.0.0 bigdogdick.com
@@ -32598,6 +32631,7 @@
 0.0.0.0 bignaturaltits.pics
 0.0.0.0 bignaturaltitties.net
 0.0.0.0 bignicetits.com
+0.0.0.0 bignipples.vip
 0.0.0.0 bignsexybritney.com
 0.0.0.0 bignudeboobs.com
 0.0.0.0 bigoboutique.com
@@ -34965,6 +34999,7 @@
 0.0.0.0 bokep13.com
 0.0.0.0 bokep18.pro
 0.0.0.0 bokep18.vip
+0.0.0.0 bokep2026.vip
 0.0.0.0 bokep21.us
 0.0.0.0 bokep22.com
 0.0.0.0 bokep360.club
@@ -35013,10 +35048,13 @@
 0.0.0.0 bokepid.vip
 0.0.0.0 bokepidaman.com
 0.0.0.0 bokepin.com.de
+0.0.0.0 bokepin.video
 0.0.0.0 bokepina.cc
 0.0.0.0 bokepinaja.com
 0.0.0.0 bokepind.life
+0.0.0.0 bokepindia.cc
 0.0.0.0 bokepindo.biz
+0.0.0.0 bokepindo.ch
 0.0.0.0 bokepindo.co.uk
 0.0.0.0 bokepindo.com
 0.0.0.0 bokepindo.mobi
@@ -35029,6 +35067,7 @@
 0.0.0.0 bokepindo18.vip
 0.0.0.0 bokepindo21.net
 0.0.0.0 bokepindo77.online
+0.0.0.0 bokepindoav.com
 0.0.0.0 bokepindobaru.net
 0.0.0.0 bokepindoh.com.mx
 0.0.0.0 bokepindoh.pw
@@ -35070,6 +35109,7 @@
 0.0.0.0 bokepjepang.guru
 0.0.0.0 bokepjepang.in
 0.0.0.0 bokepjepang.in.net
+0.0.0.0 bokepjepang.me
 0.0.0.0 bokepjepang.net
 0.0.0.0 bokepjepang.org
 0.0.0.0 bokepjepang.tv
@@ -35084,6 +35124,7 @@
 0.0.0.0 bokepkontol.com
 0.0.0.0 bokepkontol.top
 0.0.0.0 bokepkorea.icu
+0.0.0.0 bokepkorea.vip
 0.0.0.0 bokeplah.com
 0.0.0.0 bokeplik.site
 0.0.0.0 bokeplink.cc
@@ -35107,6 +35148,7 @@
 0.0.0.0 bokepporn.top
 0.0.0.0 bokepporno.co
 0.0.0.0 bokepporno.com
+0.0.0.0 bokeprusia.net
 0.0.0.0 bokeprusia.pro
 0.0.0.0 bokeps.me
 0.0.0.0 bokepsatset.com
@@ -36235,6 +36277,7 @@
 0.0.0.0 botengtongxun.com
 0.0.0.0 botfap.com
 0.0.0.0 botooudi.com
+0.0.0.0 botoutdoor.com
 0.0.0.0 botswanasexchat.com
 0.0.0.0 bottlecrunch.com
 0.0.0.0 bottleporn.net
@@ -37512,6 +37555,7 @@
 0.0.0.0 btt903.com
 0.0.0.0 btt906.com
 0.0.0.0 btt915.com
+0.0.0.0 btt9168.com
 0.0.0.0 bttags.top
 0.0.0.0 bttcinema.com
 0.0.0.0 bttzyw.info
@@ -39091,6 +39135,7 @@
 0.0.0.0 cam-sex-kostenlos.com
 0.0.0.0 cam-sex-livecam.com
 0.0.0.0 cam-sex-privat.com
+0.0.0.0 cam-sex-sex.com
 0.0.0.0 cam-sex-teufel.com
 0.0.0.0 cam-sex-web.com
 0.0.0.0 cam-sex-webcam.com
@@ -39638,6 +39683,7 @@
 0.0.0.0 cameravoyeur.com
 0.0.0.0 cameravoyeur.info
 0.0.0.0 camerawhores.com
+0.0.0.0 camerawhores.net
 0.0.0.0 cameronfacialabuse.com
 0.0.0.0 cameronskyexxx.com
 0.0.0.0 cameroonsexchat.com
@@ -41262,6 +41308,7 @@
 0.0.0.0 candeeappleghettogaggers.com
 0.0.0.0 candeeblackonblackcrime.com
 0.0.0.0 candelasplace.com
+0.0.0.0 candelea.es
 0.0.0.0 candelic.app
 0.0.0.0 candi-drops.com
 0.0.0.0 candicebelust.cam
@@ -41362,6 +41409,7 @@
 0.0.0.0 cangku.moe
 0.0.0.0 cangshenge.com
 0.0.0.0 canhescore.us
+0.0.0.0 canidoit.org
 0.0.0.0 canikescortlar.xyz
 0.0.0.0 cankayaescort.org
 0.0.0.0 cankayaescortgo.xyz
@@ -42305,6 +42353,7 @@
 0.0.0.0 ccx4.com
 0.0.0.0 ccxfyl.com
 0.0.0.0 ccxxxx.com
+0.0.0.0 ccxxyydh.com
 0.0.0.0 cczqzl.com
 0.0.0.0 cd-traiteur.fr
 0.0.0.0 cd-tv.ru
@@ -44525,6 +44574,7 @@
 0.0.0.0 chinesegirlporn.com
 0.0.0.0 chinesegirls.link
 0.0.0.0 chinesegirls.us
+0.0.0.0 chinesehd.com
 0.0.0.0 chinesehdsex.com
 0.0.0.0 chinesehdsexa.com
 0.0.0.0 chinesehdtube.com
@@ -44862,6 +44912,7 @@
 0.0.0.0 chubbygirlpics.com
 0.0.0.0 chubbygirls.net
 0.0.0.0 chubbygirls.pro
+0.0.0.0 chubbygirls.vip
 0.0.0.0 chubbygobad.com
 0.0.0.0 chubbyho.com
 0.0.0.0 chubbyhookups.com
@@ -46866,6 +46917,7 @@
 0.0.0.0 contrib-amateurs.net
 0.0.0.0 controlfetish.com
 0.0.0.0 controlher.com
+0.0.0.0 controlher.live
 0.0.0.0 controlhertoy.nl
 0.0.0.0 controlyoursex.com
 0.0.0.0 convenientkinks.com
@@ -46884,6 +46936,7 @@
 0.0.0.0 coochporn.com
 0.0.0.0 coochtv.pro
 0.0.0.0 cookscounty.com
+0.0.0.0 cookwere.com
 0.0.0.0 cookys-escort.com
 0.0.0.0 cool-3dporn.com
 0.0.0.0 cool-celebs-porn-tube.xyz
@@ -46912,6 +46965,7 @@
 0.0.0.0 coolip.icu
 0.0.0.0 coollard.com
 0.0.0.0 coollesbianporn.com
+0.0.0.0 coollesbo.com
 0.0.0.0 coollivesex.com
 0.0.0.0 coollocalgirls.com
 0.0.0.0 coolmalesextoy.com
@@ -47005,6 +47059,8 @@
 0.0.0.0 cordobasensual.com
 0.0.0.0 cordobesitas.tv
 0.0.0.0 coregnetwork.com
+0.0.0.0 corexxx.com
+0.0.0.0 cork-service.ru
 0.0.0.0 corluescort.org
 0.0.0.0 corluescortgo.xyz
 0.0.0.0 corluescortwin.click
@@ -47041,6 +47097,7 @@
 0.0.0.0 corpsir.com
 0.0.0.0 corpun.com
 0.0.0.0 corpuschristisexbook.com
+0.0.0.0 corpuscul.net
 0.0.0.0 corrida.cc
 0.0.0.0 corridas.live
 0.0.0.0 corrieretrans.it
@@ -47245,6 +47302,7 @@
 0.0.0.0 cougarsrencontres.fr
 0.0.0.0 cougarsroulette.com
 0.0.0.0 cougr.com
+0.0.0.0 couldnot.be
 0.0.0.0 councilestateporn.com
 0.0.0.0 counselling-bristol.co.uk
 0.0.0.0 counter4me.com
@@ -47277,6 +47335,7 @@
 0.0.0.0 couplelookingforthird.com
 0.0.0.0 coupleloveporn.com
 0.0.0.0 couplelover.com
+0.0.0.0 coupleloves.com
 0.0.0.0 couplenude.com
 0.0.0.0 coupleporn.net
 0.0.0.0 coupleporn.vip
@@ -48931,6 +48990,7 @@
 0.0.0.0 curs-engleza.com
 0.0.0.0 curtainupdates.com
 0.0.0.0 curvage.org
+0.0.0.0 curvesball.com
 0.0.0.0 curvetoys.com
 0.0.0.0 curvette.ro
 0.0.0.0 curvy-camgirls.com
@@ -48952,6 +49012,7 @@
 0.0.0.0 curvygirlwrestling.com
 0.0.0.0 curvylesbianporn.com
 0.0.0.0 curvylive.com
+0.0.0.0 curvymature.vip
 0.0.0.0 curvymaturepics.com
 0.0.0.0 curvymilfvids.com
 0.0.0.0 curvynudepics.com
@@ -49632,6 +49693,7 @@
 0.0.0.0 daddytaboo.top
 0.0.0.0 daddyvintage.com
 0.0.0.0 daddywithdaughter.com
+0.0.0.0 dadedicated.com
 0.0.0.0 dadfuckincest1.top
 0.0.0.0 dadgirlfuck1.top
 0.0.0.0 dadi03.com
@@ -53472,6 +53534,7 @@
 0.0.0.0 diyfuckingmachines.com
 0.0.0.0 diyihuis.cc
 0.0.0.0 diyihuisuo.com
+0.0.0.0 diyiszrino.buzz
 0.0.0.0 diyivid.com
 0.0.0.0 dizdat.com
 0.0.0.0 dizhi222.com
@@ -55056,6 +55119,7 @@
 0.0.0.0 drloribethbisbey.com
 0.0.0.0 drloves.com
 0.0.0.0 drm-fetishes.com
+0.0.0.0 drmassage.uk
 0.0.0.0 drmatureporn.com
 0.0.0.0 drnights.com
 0.0.0.0 dro4.net
@@ -55660,6 +55724,7 @@
 0.0.0.0 dvdcdvhs.com
 0.0.0.0 dvdclimax.com
 0.0.0.0 dvdclimaxvod.com
+0.0.0.0 dvddating.com
 0.0.0.0 dvddeporno.com
 0.0.0.0 dvderotic.com
 0.0.0.0 dvderotik.com
@@ -55778,6 +55843,7 @@
 0.0.0.0 dyrih.cc
 0.0.0.0 dyrkoeb.ru
 0.0.0.0 dyrnet.com
+0.0.0.0 dyrtypod.com
 0.0.0.0 dysasa.com
 0.0.0.0 dyshuang.com
 0.0.0.0 dysj97.cc
@@ -55979,6 +56045,7 @@
 0.0.0.0 easygaydating.net
 0.0.0.0 easygayporno.com
 0.0.0.0 easygayxxx.com
+0.0.0.0 easygetme.com
 0.0.0.0 easygirls-livestrip.com
 0.0.0.0 easygirls.com
 0.0.0.0 easyhookuptonight.com
@@ -56409,6 +56476,7 @@
 0.0.0.0 ebu.mobi
 0.0.0.0 ebubab.name
 0.0.0.0 ebubab.one
+0.0.0.0 ebubabu.link
 0.0.0.0 ebubabu.one
 0.0.0.0 ebuca.cc
 0.0.0.0 ebuca.club
@@ -59170,6 +59238,7 @@
 0.0.0.0 eroticmedia.com
 0.0.0.0 eroticmediaworks.com
 0.0.0.0 eroticmedusa.tv
+0.0.0.0 eroticmetart.com
 0.0.0.0 eroticmilk.com
 0.0.0.0 eroticmindscapes.com
 0.0.0.0 eroticmistress.com
@@ -60170,6 +60239,7 @@
 0.0.0.0 escort-galerie.de
 0.0.0.0 escort-galleries.com
 0.0.0.0 escort-gallery.net
+0.0.0.0 escort-gazette.com
 0.0.0.0 escort-gids.com
 0.0.0.0 escort-girl-duesseldorf.de
 0.0.0.0 escort-girl-koeln.de
@@ -63230,6 +63300,7 @@
 0.0.0.0 expatsexdating.nl
 0.0.0.0 experience112.com
 0.0.0.0 experiencedmistress.com
+0.0.0.0 experiencedmom.vip
 0.0.0.0 experiencedporn.com
 0.0.0.0 experiencefetish.com
 0.0.0.0 experiencekris.com
@@ -63440,6 +63511,7 @@
 0.0.0.0 extremecocktease.com
 0.0.0.0 extremecumshots.com
 0.0.0.0 extremedeepthroat.com
+0.0.0.0 extremedeepthroat.vip
 0.0.0.0 extremedildo.com
 0.0.0.0 extremedogsex.top
 0.0.0.0 extremedoorway.com
@@ -63496,6 +63568,7 @@
 0.0.0.0 extremepussyfun.com
 0.0.0.0 extremerestraints.com
 0.0.0.0 extremerotik.com
+0.0.0.0 extremerough.vip
 0.0.0.0 extremeroughporn.com
 0.0.0.0 extremescat.org
 0.0.0.0 extremescatporn.com
@@ -64509,6 +64582,7 @@
 0.0.0.0 famousvenue.com
 0.0.0.0 famouswhy.com
 0.0.0.0 famsexshop.com
+0.0.0.0 famstroke.com
 0.0.0.0 famtube.me
 0.0.0.0 famtube.org
 0.0.0.0 famwst.com
@@ -73020,6 +73094,7 @@
 0.0.0.0 fsiblog.cc
 0.0.0.0 fsiblog.cloud
 0.0.0.0 fsiblog.co
+0.0.0.0 fsiblog.fyi
 0.0.0.0 fsiblog.link
 0.0.0.0 fsiblog.mobi
 0.0.0.0 fsiblog.tube
@@ -73030,7 +73105,9 @@
 0.0.0.0 fsiblog5.com
 0.0.0.0 fsiblog5.net
 0.0.0.0 fsiblogcom.com
+0.0.0.0 fsiblogguru.fun
 0.0.0.0 fsicomics.com
+0.0.0.0 fsivlog.com
 0.0.0.0 fsjingxiong.com
 0.0.0.0 fsjxfs.com
 0.0.0.0 fsjyys.com
@@ -73809,6 +73886,7 @@
 0.0.0.0 fucksamples.com
 0.0.0.0 fucksaz.com
 0.0.0.0 fuckse.com
+0.0.0.0 fucksea.com
 0.0.0.0 fucksearch.com
 0.0.0.0 fucksex.com
 0.0.0.0 fucksexvideos.com
@@ -73995,6 +74073,7 @@
 0.0.0.0 fullasianporn.pro
 0.0.0.0 fullasianxxxvideos.cc
 0.0.0.0 fullbodyeroticmassage.co.uk
+0.0.0.0 fullboys.cc
 0.0.0.0 fullboys.com
 0.0.0.0 fullboys.net
 0.0.0.0 fullbriefpanties.com
@@ -74274,6 +74353,7 @@
 0.0.0.0 funsizeporn.com
 0.0.0.0 funsizeteens.com
 0.0.0.0 funsok.com
+0.0.0.0 funstoryvid.com
 0.0.0.0 funswingers.co.uk
 0.0.0.0 funtake.com
 0.0.0.0 funtasia.com.au
@@ -74313,6 +74393,7 @@
 0.0.0.0 fuqcasa.com
 0.0.0.0 fuqer.com
 0.0.0.0 fuqer.mobi
+0.0.0.0 fuqhouse.com
 0.0.0.0 fuqpremium.com
 0.0.0.0 fuqprn.com
 0.0.0.0 fuqqt.com
@@ -74590,6 +74671,7 @@
 0.0.0.0 g276.info
 0.0.0.0 g2fame.com
 0.0.0.0 g2h.tw
+0.0.0.0 g2h2tucson.com
 0.0.0.0 g3x.com
 0.0.0.0 g472.com
 0.0.0.0 g507.com
@@ -78057,6 +78139,7 @@
 0.0.0.0 gayxperience.net
 0.0.0.0 gayxpert.com
 0.0.0.0 gayxpin.com
+0.0.0.0 gayxplay.com
 0.0.0.0 gayxps.cc
 0.0.0.0 gayxps.click
 0.0.0.0 gayxps.com
@@ -78697,6 +78780,7 @@
 0.0.0.0 genovaerotica.com
 0.0.0.0 genovaerotica.it
 0.0.0.0 genpornopics.com
+0.0.0.0 genpro.idv.tw
 0.0.0.0 genshin-porn.com
 0.0.0.0 genshinh.com
 0.0.0.0 genshinimpact-hentai.com
@@ -81590,6 +81674,7 @@
 0.0.0.0 gowebcams.org
 0.0.0.0 gowjlkdz.club
 0.0.0.0 gowwujhm.top
+0.0.0.0 goxgain.com
 0.0.0.0 goxnxx.com
 0.0.0.0 goxxxcams.com
 0.0.0.0 goxxxfuck.com
@@ -83260,6 +83345,7 @@
 0.0.0.0 h18av.net
 0.0.0.0 h2020sarafun.eu
 0.0.0.0 h21.ru
+0.0.0.0 h21vid.com
 0.0.0.0 h25109.com
 0.0.0.0 h296.com
 0.0.0.0 h2eden.eu
@@ -84015,6 +84101,7 @@
 0.0.0.0 hansporn.com
 0.0.0.0 hansthehornygrandpa.com
 0.0.0.0 hantsuki.org
+0.0.0.0 hanulwon.com
 0.0.0.0 hanut-sex.co.il
 0.0.0.0 hanxishan.com
 0.0.0.0 hanyanbo.com
@@ -84661,6 +84748,7 @@
 0.0.0.0 haremsexdoll.com
 0.0.0.0 harenchi.co.jp
 0.0.0.0 harete.com
+0.0.0.0 hargamebel.com
 0.0.0.0 hariga.net
 0.0.0.0 harige.net
 0.0.0.0 harigepoes.org
@@ -85024,6 +85112,7 @@
 0.0.0.0 hdanimations.com
 0.0.0.0 hdarabianporn.com
 0.0.0.0 hdarabporn.com
+0.0.0.0 hdasian.video
 0.0.0.0 hdasianfuck.com
 0.0.0.0 hdasianhub.com
 0.0.0.0 hdasianporn.club
@@ -85420,6 +85509,7 @@
 0.0.0.0 hdpregnantporn.com
 0.0.0.0 hdpride.com
 0.0.0.0 hdprn.com
+0.0.0.0 hdpsn21.com
 0.0.0.0 hdpussy.com
 0.0.0.0 hdpw.org
 0.0.0.0 hdquim.com
@@ -87477,6 +87567,7 @@
 0.0.0.0 hicams.net
 0.0.0.0 hicherri.com
 0.0.0.0 hickeyshamer.com
+0.0.0.0 hickyquicky.com
 0.0.0.0 hickyquiky.com
 0.0.0.0 hidanews.com
 0.0.0.0 hidden-harbor.top
@@ -89379,6 +89470,7 @@
 0.0.0.0 hot-groupsex.com
 0.0.0.0 hot-hard-porn.com
 0.0.0.0 hot-homemadeporn.com
+0.0.0.0 hot-india.com
 0.0.0.0 hot-indian-pussy.com
 0.0.0.0 hot-japanporn.com
 0.0.0.0 hot-ladyboy-sex.com
@@ -89388,6 +89480,7 @@
 0.0.0.0 hot-latina-girls.com
 0.0.0.0 hot-lesbian-girls.net
 0.0.0.0 hot-lesbian-sex.net
+0.0.0.0 hot-licks.org
 0.0.0.0 hot-live-sex-cams.com
 0.0.0.0 hot-live-sex-shows.com
 0.0.0.0 hot-manga.fr
@@ -89766,6 +89859,7 @@
 0.0.0.0 hotcrossdresserporn.com
 0.0.0.0 hotcrushcanada.com
 0.0.0.0 hotcuckoldwife.com
+0.0.0.0 hotcumloads.vip
 0.0.0.0 hotcumporn.com
 0.0.0.0 hotcutebabes.com
 0.0.0.0 hotdaddyporn.com
@@ -90198,6 +90292,7 @@
 0.0.0.0 hotmasturbation.com
 0.0.0.0 hotmatch.com
 0.0.0.0 hotmature.co
+0.0.0.0 hotmature.vip
 0.0.0.0 hotmatureass.com
 0.0.0.0 hotmaturefuck.com
 0.0.0.0 hotmaturegalleries.com
@@ -91783,8 +91878,11 @@
 0.0.0.0 hubsexcams.com
 0.0.0.0 hubsluts.com
 0.0.0.0 hubsx.com
+0.0.0.0 hubthot.com
+0.0.0.0 hubthot.org
 0.0.0.0 hubthot.to
 0.0.0.0 hubthot.tv
+0.0.0.0 hubtitties.com
 0.0.0.0 hubtubeporn.com
 0.0.0.0 huburbate.com
 0.0.0.0 hubvideo24.ru
@@ -91872,6 +91970,7 @@
 0.0.0.0 hugecreampie.org
 0.0.0.0 hugecumblast.com
 0.0.0.0 hugedd.com
+0.0.0.0 hugedick.vip
 0.0.0.0 hugedickz.com
 0.0.0.0 hugedildo.com
 0.0.0.0 hugefatporn.com
@@ -93267,6 +93366,7 @@
 0.0.0.0 ilovesextoys.com
 0.0.0.0 ilovesextoys.it
 0.0.0.0 iloveshemalecams.com
+0.0.0.0 iloveshops.it
 0.0.0.0 ilovesmalltits.com
 0.0.0.0 ilovespanking.org
 0.0.0.0 ilovestripclubs.com
@@ -93430,6 +93530,7 @@
 0.0.0.0 immaginidonnenude.com
 0.0.0.0 immaginiragazze.com
 0.0.0.0 immckqjx.com
+0.0.0.0 immersemex.com
 0.0.0.0 immersiveporn.com
 0.0.0.0 immersivepornhub.com
 0.0.0.0 immoralfantasy.com
@@ -96096,6 +96197,7 @@
 0.0.0.0 itnaked.com
 0.0.0.0 itnewst.com
 0.0.0.0 itochat.com
+0.0.0.0 itokiji.com
 0.0.0.0 itoutiao.org
 0.0.0.0 itporn.net
 0.0.0.0 itpornit.com
@@ -96212,6 +96314,7 @@
 0.0.0.0 ivy-photography.com
 0.0.0.0 ivybleu.com
 0.0.0.0 ivybleughettogaggers.com
+0.0.0.0 ivykerry.com
 0.0.0.0 ivykerry.uk
 0.0.0.0 ivylanecompanion.com
 0.0.0.0 ivylovesex.cam
@@ -96282,6 +96385,7 @@
 0.0.0.0 iwvs.nl
 0.0.0.0 ixcash.net
 0.0.0.0 ixescort.com
+0.0.0.0 ixf3d.cachefly.net
 0.0.0.0 ixicams.com
 0.0.0.0 ixiporn.info
 0.0.0.0 ixiporn.live
@@ -96847,6 +96951,7 @@
 0.0.0.0 japaneseasianporn.com
 0.0.0.0 japaneseasianxxx.com
 0.0.0.0 japaneseasmr.com
+0.0.0.0 japaneseav.vip
 0.0.0.0 japaneseavfree.com
 0.0.0.0 japanesebase.com
 0.0.0.0 japanesebdsm.co.uk
@@ -97046,6 +97151,7 @@
 0.0.0.0 japanhqx.com
 0.0.0.0 japanhub.me
 0.0.0.0 japanhub.net
+0.0.0.0 japanies.red
 0.0.0.0 japaninporn.com
 0.0.0.0 japaniporno.com
 0.0.0.0 japanjav.vip
@@ -97711,6 +97817,7 @@
 0.0.0.0 javcherry.com
 0.0.0.0 javchez.com
 0.0.0.0 javchicken.com
+0.0.0.0 javchili.com
 0.0.0.0 javchinaxxx.click
 0.0.0.0 javchou.com
 0.0.0.0 javchu.com
@@ -103395,6 +103502,7 @@
 0.0.0.0 kittiescollection.com
 0.0.0.0 kitty-core.net
 0.0.0.0 kitty-kats.net
+0.0.0.0 kitty19.com
 0.0.0.0 kittyads.com
 0.0.0.0 kittyboxlive.com
 0.0.0.0 kittyboxliveads.com
@@ -103912,6 +104020,7 @@
 0.0.0.0 kolar18.com
 0.0.0.0 koldovko-fan.com
 0.0.0.0 kolekcjaporno.pl
+0.0.0.0 koleksijav.com
 0.0.0.0 kolille.com
 0.0.0.0 kolipol.com
 0.0.0.0 kolkata-escort.com
@@ -104688,6 +104797,7 @@
 0.0.0.0 kutjelikken.nl
 0.0.0.0 kutjeporno.com
 0.0.0.0 kutjes.eu
+0.0.0.0 kutomba.com
 0.0.0.0 kutombana-tz.com
 0.0.0.0 kutombana.net
 0.0.0.0 kutuwan5.com
@@ -104933,6 +105043,7 @@
 0.0.0.0 ladies-video-finder.com
 0.0.0.0 ladies.co.nz
 0.0.0.0 ladies.de
+0.0.0.0 ladies48.com
 0.0.0.0 ladies69.ch
 0.0.0.0 ladiesbaba.com
 0.0.0.0 ladiesbabes.com
@@ -106369,6 +106480,7 @@
 0.0.0.0 leak-sex-tape.com
 0.0.0.0 leak-video.com
 0.0.0.0 leak-xxx.com
+0.0.0.0 leak.su
 0.0.0.0 leak5.com
 0.0.0.0 leakafrika.com
 0.0.0.0 leakav.com
@@ -108336,6 +108448,7 @@
 0.0.0.0 linkalotapuss.com
 0.0.0.0 linkautomate.com
 0.0.0.0 linkbekijkporno.nl
+0.0.0.0 linkbokep.cv
 0.0.0.0 linkbokep.in
 0.0.0.0 linkbokep.rest
 0.0.0.0 linkbokep.vip
@@ -112215,6 +112328,9 @@
 0.0.0.0 luhica.com
 0.0.0.0 luhov-dd.com
 0.0.0.0 luisa-escort-hamburg.de
+0.0.0.0 lujiji.buzz
+0.0.0.0 lujiji.shop
+0.0.0.0 lujiji8.shop
 0.0.0.0 lujosevillano.es
 0.0.0.0 lujuria.com.ar
 0.0.0.0 lujuriaardiente.com
@@ -113977,6 +114093,7 @@
 0.0.0.0 maminatube.com
 0.0.0.0 mamiporno.com
 0.0.0.0 mamiporno.net
+0.0.0.0 mamiztube.com
 0.0.0.0 mammafilm.com
 0.0.0.0 mammatroia.com
 0.0.0.0 mammeporche.org
@@ -114642,6 +114759,7 @@
 0.0.0.0 mas.skin
 0.0.0.0 masa49.asia
 0.0.0.0 masa49.com
+0.0.0.0 masa49.com.co
 0.0.0.0 masa49.in
 0.0.0.0 masa49.info
 0.0.0.0 masa49.link
@@ -114945,12 +115063,15 @@
 0.0.0.0 masteryaoi.fr
 0.0.0.0 masthindistory.com
 0.0.0.0 mastibaba.com
+0.0.0.0 mastibaba2.com
 0.0.0.0 mastibabes.co.uk
 0.0.0.0 mastichat.com
 0.0.0.0 masticlubs.com
 0.0.0.0 mastigirlnight.com
+0.0.0.0 mastirani.com
 0.0.0.0 mastishows.info
 0.0.0.0 mastitales.com
+0.0.0.0 mastixflix.com
 0.0.0.0 mastrubate.com
 0.0.0.0 masturba.net
 0.0.0.0 masturbachat.com
@@ -115057,6 +115178,7 @@
 0.0.0.0 mat6tube.com
 0.0.0.0 mat6tube.makeup
 0.0.0.0 mat6tube.top
+0.0.0.0 mat6tube.yachts
 0.0.0.0 mat892.com
 0.0.0.0 matacoco.com
 0.0.0.0 matagarare.com
@@ -115092,6 +115214,7 @@
 0.0.0.0 mate1.cyou
 0.0.0.0 matemawebcam.fr
 0.0.0.0 matemoncul.com
+0.0.0.0 matenaija.com
 0.0.0.0 matentationsecrete.com
 0.0.0.0 mateodelarioja.com
 0.0.0.0 mateomuscle.com
@@ -115678,6 +115801,7 @@
 0.0.0.0 matureolders.com
 0.0.0.0 matureoldiesporn.com
 0.0.0.0 matureoldpussy.com
+0.0.0.0 matureonly.vip
 0.0.0.0 matureonporn.com
 0.0.0.0 matureover60.com
 0.0.0.0 maturepassword.com
@@ -117815,6 +117939,7 @@
 0.0.0.0 metalkittyfacialabuse.com
 0.0.0.0 metallgeyer.de
 0.0.0.0 metallokonstrukcii62.ru
+0.0.0.0 metalltriumf.ru
 0.0.0.0 metalreels.com
 0.0.0.0 metalsextoys.com
 0.0.0.0 metamorphose-eu.org
@@ -117880,6 +118005,7 @@
 0.0.0.0 metmodels.com
 0.0.0.0 metmodels.eu
 0.0.0.0 metnude.net
+0.0.0.0 metotube.com
 0.0.0.0 metranny.com
 0.0.0.0 metro-photo.ru
 0.0.0.0 metro-web.com
@@ -119686,6 +119812,7 @@
 0.0.0.0 minisexdoll.net
 0.0.0.0 minisexdolls.top
 0.0.0.0 miniskirt-bondage.com
+0.0.0.0 miniskirt.cc
 0.0.0.0 miniskirtgirlz.com
 0.0.0.0 minismoandjeli3.com
 0.0.0.0 ministryoflesbians.com
@@ -120980,6 +121107,7 @@
 0.0.0.0 modelmediaus.com
 0.0.0.0 modelmuscles.com
 0.0.0.0 modelnachate.com
+0.0.0.0 modelnn.icu
 0.0.0.0 modelnude.top
 0.0.0.0 modelofgurgaon.com
 0.0.0.0 modelosalacarta.com
@@ -123812,6 +123940,7 @@
 0.0.0.0 mydesi.lol
 0.0.0.0 mydesi.ltd
 0.0.0.0 mydesi.rent
+0.0.0.0 mydesi.rest
 0.0.0.0 mydesi.sbs
 0.0.0.0 mydesi.skin
 0.0.0.0 mydesi.tel
@@ -125038,6 +125167,7 @@
 0.0.0.0 myxvideos.org
 0.0.0.0 myxvidz.com
 0.0.0.0 myxxgirl.com
+0.0.0.0 myxxgirl.org
 0.0.0.0 myxxgirlz.com
 0.0.0.0 myxxvideos.com
 0.0.0.0 myxxvideoslive.com
@@ -128305,6 +128435,7 @@
 0.0.0.0 nightvelora.com
 0.0.0.0 nightvideo.net
 0.0.0.0 nightvidporn.com
+0.0.0.0 nightvoyagex.com
 0.0.0.0 nightwatchpublishing.com
 0.0.0.0 nightwillcam.com
 0.0.0.0 nightwines.com
@@ -130051,6 +130182,7 @@
 0.0.0.0 nudefilipinacuties.com
 0.0.0.0 nudefilipinas.com
 0.0.0.0 nudefitnessmodels.org
+0.0.0.0 nudefizz.com
 0.0.0.0 nudeflexiblegirls.com
 0.0.0.0 nudeflexiblewomen.com
 0.0.0.0 nudefoodsmarket.com
@@ -130640,6 +130772,7 @@
 0.0.0.0 nudist-video.net
 0.0.0.0 nudist-video.top
 0.0.0.0 nudist-young.com
+0.0.0.0 nudist.beauty
 0.0.0.0 nudist.com
 0.0.0.0 nudist.international
 0.0.0.0 nudist.monster
@@ -132393,6 +132526,7 @@
 0.0.0.0 omzxtv888.cc
 0.0.0.0 on-asianporn.com
 0.0.0.0 on-bdsmporn.com
+0.0.0.0 on-dirty.com
 0.0.0.0 on-fetishporn.com
 0.0.0.0 on-freeporn.com
 0.0.0.0 on-latin-tube.com
@@ -132549,6 +132683,7 @@
 0.0.0.0 onemore-matsudo.com
 0.0.0.0 onemore-tachikawa.com
 0.0.0.0 onemorecoming.com
+0.0.0.0 onemorefap.com
 0.0.0.0 onenight99mall.com
 0.0.0.0 onenightbabe.com
 0.0.0.0 onenightconnections.com
@@ -132919,6 +133054,7 @@
 0.0.0.0 only-sexcam.com
 0.0.0.0 only-sportswear.com
 0.0.0.0 only-toppornstars.com
+0.0.0.0 only-vibes.com
 0.0.0.0 only-xxx-porn.com
 0.0.0.0 only-znakomstva.com
 0.0.0.0 only18.com
@@ -132959,6 +133095,7 @@
 0.0.0.0 onlybabes.ai
 0.0.0.0 onlybaddies.com
 0.0.0.0 onlybangbook.com
+0.0.0.0 onlybangz.com
 0.0.0.0 onlybbc.com
 0.0.0.0 onlybbwporn.cc
 0.0.0.0 onlybbwporn.com
@@ -133084,6 +133221,7 @@
 0.0.0.0 onlyfind.me
 0.0.0.0 onlyfinderfans.com
 0.0.0.0 onlyfinding.com
+0.0.0.0 onlyfinds.com
 0.0.0.0 onlyflashporn.com
 0.0.0.0 onlyflirts.com
 0.0.0.0 onlyfree.com
@@ -133360,6 +133498,7 @@
 0.0.0.0 onlytranssexualcams.com
 0.0.0.0 onlytreon.com
 0.0.0.0 onlytsfans.net
+0.0.0.0 onlytube.su
 0.0.0.0 onlytubeporn.com
 0.0.0.0 onlytubeporner.com
 0.0.0.0 onlytugas.com
@@ -133375,6 +133514,7 @@
 0.0.0.0 onlyvk.fans
 0.0.0.0 onlyvoyeur.com
 0.0.0.0 onlywaifus.ai
+0.0.0.0 onlywankers.com
 0.0.0.0 onlyxhamster.com
 0.0.0.0 onlyxnude.com
 0.0.0.0 onlyxporn.com
@@ -133409,6 +133549,7 @@
 0.0.0.0 onnudestar.top
 0.0.0.0 onona.ru
 0.0.0.0 onplusona.ru
+0.0.0.0 onpointheat.com
 0.0.0.0 onporn.fun
 0.0.0.0 onporn.vip
 0.0.0.0 onpornmovies.click
@@ -133489,6 +133630,7 @@
 0.0.0.0 ookuny.com
 0.0.0.0 oolsugam.com
 0.0.0.0 oolveri.com
+0.0.0.0 oolveris.com
 0.0.0.0 oolyfans.com
 0.0.0.0 oomaal.click
 0.0.0.0 oomaal.in
@@ -134666,6 +134808,7 @@
 0.0.0.0 paixoesdiscretas.com
 0.0.0.0 paizuri-douga-labo.com
 0.0.0.0 paizurish.com
+0.0.0.0 pajatube.com
 0.0.0.0 pajeri.com
 0.0.0.0 pajeringa.com
 0.0.0.0 pajeros.mx
@@ -135251,6 +135394,7 @@
 0.0.0.0 parusfest18.ru
 0.0.0.0 pas-marvelous.com
 0.0.0.0 pasarbokep.com
+0.0.0.0 pasarbokep.in
 0.0.0.0 pasarelaescorts.com
 0.0.0.0 pasarelagdl.com
 0.0.0.0 pascals-subsluts.com
@@ -136163,6 +136307,7 @@
 0.0.0.0 periscopenaked.com
 0.0.0.0 perisexscope.com
 0.0.0.0 periteen.com
+0.0.0.0 perksmag.com
 0.0.0.0 perkybabes.com
 0.0.0.0 perkybigtits.com
 0.0.0.0 perkyboobs.net
@@ -136868,6 +137013,8 @@
 0.0.0.0 phimxech.casa
 0.0.0.0 phimxech.org
 0.0.0.0 phimxecnhat.com
+0.0.0.0 phimxemsex.fun
+0.0.0.0 phimxemsex.pro
 0.0.0.0 phimxes.click
 0.0.0.0 phimxet.lat
 0.0.0.0 phimxet.xyz
@@ -137370,6 +137517,7 @@
 0.0.0.0 pickies-jp.com
 0.0.0.0 pickinguppussy.com
 0.0.0.0 picklesbians.com
+0.0.0.0 pickmev.win
 0.0.0.0 pickpornmovies.com
 0.0.0.0 pickshemale.com
 0.0.0.0 pickupfuck.com
@@ -137402,6 +137550,7 @@
 0.0.0.0 picsamateurporn.com
 0.0.0.0 picsbigtits.com
 0.0.0.0 picsboob.com
+0.0.0.0 picscrazy.in
 0.0.0.0 picsegg.com
 0.0.0.0 picsets.org
 0.0.0.0 picseum.com
@@ -143508,6 +143657,7 @@
 0.0.0.0 pornochip.org
 0.0.0.0 pornochromatic.com
 0.0.0.0 pornochubby.com
+0.0.0.0 pornochurch.com
 0.0.0.0 pornocine.com.br
 0.0.0.0 pornocine.video
 0.0.0.0 pornocinema.ro
@@ -148631,6 +148781,7 @@
 0.0.0.0 preggowhores.com
 0.0.0.0 preggowomen.com
 0.0.0.0 preghoes.com
+0.0.0.0 pregnant-bb.com
 0.0.0.0 pregnant-cams.com
 0.0.0.0 pregnant-hd.net
 0.0.0.0 pregnant-milf.com
@@ -152175,6 +152326,7 @@
 0.0.0.0 ptwuliu.com
 0.0.0.0 ptx18.com
 0.0.0.0 puaka-collection.com
+0.0.0.0 pub-bfa45585fe66485c873db2f46c452a48.r2.dev
 0.0.0.0 puba.com
 0.0.0.0 pubacams.com
 0.0.0.0 pubadiscount.club
@@ -152515,6 +152667,7 @@
 0.0.0.0 puregaysex.cc
 0.0.0.0 puregaytube.com
 0.0.0.0 puregayxxx.click
+0.0.0.0 puregirl.tv
 0.0.0.0 purejapan.org
 0.0.0.0 purejapanese.com
 0.0.0.0 purejapansex.com
@@ -153332,6 +153485,7 @@
 0.0.0.0 qivod.com
 0.0.0.0 qiwotv.cc
 0.0.0.0 qiwutv.cc
+0.0.0.0 qiyibaba.com
 0.0.0.0 qiyou2.cc
 0.0.0.0 qiyuejiaoyu.com
 0.0.0.0 qiyuemetal.com
@@ -153453,6 +153607,7 @@
 0.0.0.0 qqq07.com
 0.0.0.0 qqqporn.com
 0.0.0.0 qqrrdd.cyou
+0.0.0.0 qqrrdd.shop
 0.0.0.0 qqsswx.com
 0.0.0.0 qqtube.xyz
 0.0.0.0 qqw3.com
@@ -154555,6 +154710,7 @@
 0.0.0.0 rayrayxxx.com
 0.0.0.0 raytulley.com
 0.0.0.0 razdevai.com
+0.0.0.0 razenipitavipa.com
 0.0.0.0 razgoneni.com
 0.0.0.0 razixx.com
 0.0.0.0 raziyakhan.com
@@ -155977,6 +156133,7 @@
 0.0.0.0 remylively.com
 0.0.0.0 remywiki.com
 0.0.0.0 rena.cc
+0.0.0.0 renadvisory.com
 0.0.0.0 renai-g.com
 0.0.0.0 renai-yokohama.com
 0.0.0.0 renaissance-e.com
@@ -157642,6 +157799,7 @@
 0.0.0.0 rtsexmovs.com
 0.0.0.0 rtsexmovz.com
 0.0.0.0 rtsexvids.com
+0.0.0.0 rtubvid.org
 0.0.0.0 rtv.it
 0.0.0.0 rtxporn.net
 0.0.0.0 ru-massage.de
@@ -157854,6 +158012,7 @@
 0.0.0.0 ruletka18.com
 0.0.0.0 ruletka18.ru
 0.0.0.0 rulevid.com
+0.0.0.0 rulevid.org
 0.0.0.0 rulexporn.com
 0.0.0.0 rumahporno.com
 0.0.0.0 rumatorg.ru
@@ -159423,6 +159582,7 @@
 0.0.0.0 scandalshack.com
 0.0.0.0 scandiporn.com
 0.0.0.0 scanlover.com
+0.0.0.0 scanopys.com
 0.0.0.0 scanthumbs.com
 0.0.0.0 scapered.com
 0.0.0.0 scar13.com
@@ -175697,6 +175857,7 @@
 0.0.0.0 silkcams.com
 0.0.0.0 silkengirl.com
 0.0.0.0 silkengirl.net
+0.0.0.0 silkfap.com
 0.0.0.0 silki.org
 0.0.0.0 silko.cc
 0.0.0.0 silkphantom.com
@@ -176833,6 +176994,7 @@
 0.0.0.0 sloescort.net
 0.0.0.0 sloneczne.org
 0.0.0.0 sloppy.org
+0.0.0.0 sloppybj.vip
 0.0.0.0 sloppyblowjobporn.com
 0.0.0.0 sloppycreampies.com
 0.0.0.0 sloppydeep.com
@@ -179541,6 +179703,7 @@
 0.0.0.0 standahead.com
 0.0.0.0 standardshemale.com
 0.0.0.0 stankent.com
+0.0.0.0 stankorea.com
 0.0.0.0 stapsexxdating.pages.dev
 0.0.0.0 star-bilder-galerie.com
 0.0.0.0 star-bilder.net
@@ -179562,6 +179725,7 @@
 0.0.0.0 starfightercomic.com
 0.0.0.0 stargirls.top
 0.0.0.0 stargroup.jp
+0.0.0.0 starhythm.com
 0.0.0.0 starijezene.net
 0.0.0.0 staristanbulescort.com
 0.0.0.0 starkboy.cam
@@ -179594,6 +179758,7 @@
 0.0.0.0 starshipbabes.com
 0.0.0.0 starsinporn.com
 0.0.0.0 starsmaster.com
+0.0.0.0 starsnue.fr
 0.0.0.0 starsparadise.com
 0.0.0.0 starsporn.com
 0.0.0.0 starsporno.com
@@ -179757,6 +179922,7 @@
 0.0.0.0 stepdaughterfuck.com
 0.0.0.0 stepdaughterporn.online
 0.0.0.0 stepdesire.com
+0.0.0.0 stepfamily.vip
 0.0.0.0 stepfamilyfucks.com
 0.0.0.0 stepfamilypies.com
 0.0.0.0 stepfamilyporn.com
@@ -180445,6 +180611,7 @@
 0.0.0.0 strip-tease.it
 0.0.0.0 strip-total.de
 0.0.0.0 strip-vr.com
+0.0.0.0 strip.chat
 0.0.0.0 strip.com
 0.0.0.0 strip.ie
 0.0.0.0 strip2.co
@@ -182659,6 +182826,7 @@
 0.0.0.0 sxdqwx888.com
 0.0.0.0 sxe.fr
 0.0.0.0 sxescorts.com
+0.0.0.0 sxf3d.cachefly.net
 0.0.0.0 sxgams.com
 0.0.0.0 sxheel.com
 0.0.0.0 sxhtjs888.com
@@ -182738,6 +182906,7 @@
 0.0.0.0 sxyprncom.com
 0.0.0.0 sxyprno.com
 0.0.0.0 sxyprnxxx.com
+0.0.0.0 sxyrsjc.com
 0.0.0.0 sxysluts.com
 0.0.0.0 sxyub.xyz
 0.0.0.0 sxyvids.com
@@ -187731,6 +187900,7 @@
 0.0.0.0 thekitclub.store
 0.0.0.0 thekittenranch.com
 0.0.0.0 theklassykat.com
+0.0.0.0 theklescort.com
 0.0.0.0 theladysophia.com
 0.0.0.0 theladysteph.com
 0.0.0.0 thelargestpornsite.com
@@ -188772,6 +188942,7 @@
 0.0.0.0 thtmod2.com
 0.0.0.0 thtmod8.pw
 0.0.0.0 thuaspq.wiki
+0.0.0.0 thub.lol
 0.0.0.0 thudam.tube
 0.0.0.0 thudam.vip
 0.0.0.0 thudamsex.com
@@ -188865,6 +189036,7 @@
 0.0.0.0 tianjinescorts.com
 0.0.0.0 tianliansj.com
 0.0.0.0 tianmimi.tv
+0.0.0.0 tianqingcha.com
 0.0.0.0 tianruiping666.com
 0.0.0.0 tianshuonongye.com
 0.0.0.0 tiantian06.com
@@ -188884,6 +189056,7 @@
 0.0.0.0 tiaraclub.info
 0.0.0.0 tiaratango.com
 0.0.0.0 tiaratiramisu.com
+0.0.0.0 tiarism.com
 0.0.0.0 tiaroygoa.com
 0.0.0.0 tiasguarras.eu
 0.0.0.0 tiathomasfeet.com
@@ -188901,6 +189074,7 @@
 0.0.0.0 tibiawiki.com
 0.0.0.0 tibod.com
 0.0.0.0 tibogay.com
+0.0.0.0 ticai21.com
 0.0.0.0 tickettoslide.net
 0.0.0.0 tickle-torture-videos.com
 0.0.0.0 ticklechicks.com
@@ -189835,6 +190009,7 @@
 0.0.0.0 tok-thots.com
 0.0.0.0 tok.live
 0.0.0.0 tokaalka.vip
+0.0.0.0 tokat1969sk.org
 0.0.0.0 tokatescortgo.com
 0.0.0.0 tokatescorthot.com
 0.0.0.0 tokatescorthot2.com
@@ -190357,6 +190532,7 @@
 0.0.0.0 topcamsluts.com
 0.0.0.0 topcamsnow.com
 0.0.0.0 topcamssites.com
+0.0.0.0 topcamwhore.com
 0.0.0.0 topcamxxx.com
 0.0.0.0 topcamzsex.com
 0.0.0.0 topcartoonpornsites.com
@@ -198088,6 +198264,7 @@
 0.0.0.0 videoporngallery.com
 0.0.0.0 videopornhub.com
 0.0.0.0 videopornitaliani.com
+0.0.0.0 videopornl.com
 0.0.0.0 videoporno-gratis.net
 0.0.0.0 videoporno-gratuite.fr
 0.0.0.0 videoporno.pro
@@ -199949,6 +200126,7 @@
 0.0.0.0 vorbestecumine.com
 0.0.0.0 vordingborgpigerne.dk
 0.0.0.0 vored.com
+0.0.0.0 vorelux.com
 0.0.0.0 voremistress.com
 0.0.0.0 voresdvd.dk
 0.0.0.0 vorevixens.com
@@ -203078,18 +203256,22 @@
 0.0.0.0 whoremonger.com
 0.0.0.0 whorenasties.com
 0.0.0.0 whoreoffice.com
+0.0.0.0 whorepedia.com
 0.0.0.0 whorepics.com
 0.0.0.0 whoreporn.net
 0.0.0.0 whorepov.com
 0.0.0.0 whorepov.net
 0.0.0.0 whores.org
+0.0.0.0 whoresbook.com
 0.0.0.0 whorescam.com
 0.0.0.0 whorescams.com
 0.0.0.0 whoresdoit.com
 0.0.0.0 whoreshub.biz
 0.0.0.0 whoreshub.com
 0.0.0.0 whoresinpublic.com
+0.0.0.0 whoresland.com
 0.0.0.0 whoresmen.com
+0.0.0.0 whoresvideo.com
 0.0.0.0 whoretarts.com
 0.0.0.0 whoretickle.com
 0.0.0.0 whoretodaygonetomorrow.com
@@ -203498,6 +203680,7 @@
 0.0.0.0 wildoncam.com
 0.0.0.0 wildone.co.jp
 0.0.0.0 wildorchidescorts.co.uk
+0.0.0.0 wildorgy.vip
 0.0.0.0 wildphoenixxx.com
 0.0.0.0 wildphoenixxxstudios.com
 0.0.0.0 wildphonesex.com
@@ -205073,6 +205256,7 @@
 0.0.0.0 xboyzzz.com
 0.0.0.0 xbp261018.top
 0.0.0.0 xbp261028.top
+0.0.0.0 xbp261111.top
 0.0.0.0 xbp855.com
 0.0.0.0 xbpi2608.top
 0.0.0.0 xbpic261012.top
@@ -209019,6 +209203,7 @@
 0.0.0.0 xxnx28.com
 0.0.0.0 xxnx29.com
 0.0.0.0 xxnxapk.com
+0.0.0.0 xxnxbokep.vip
 0.0.0.0 xxnxcom.pro
 0.0.0.0 xxnxgayp.click
 0.0.0.0 xxnxhindi.com
@@ -215650,6 +215835,7 @@
 0.0.0.0 zjlnyy.cc
 0.0.0.0 zjouka.com
 0.0.0.0 zjpjug.com
+0.0.0.0 zjqiyoumi.com
 0.0.0.0 zjqyzc.com
 0.0.0.0 zjrgdq.com
 0.0.0.0 zjrszs.com
@@ -215662,6 +215848,7 @@
 0.0.0.0 zjyfxh.com
 0.0.0.0 zjyhrc.com
 0.0.0.0 zjyhtrade.com
+0.0.0.0 zjyqysjt.com
 0.0.0.0 zjyszs.com
 0.0.0.0 zjz616.com
 0.0.0.0 zjzygy.com

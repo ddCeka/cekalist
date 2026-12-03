@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 3 Dec 2026 13:18 (updated regularly)
+! Last modified: 4 Dec 2026 06:51 (updated regularly)
 
 0.0.0.0 0-230-23.rest
 0.0.0.0 0-ilxrc-w285.p9bckp.sbs
@@ -749,6 +749,7 @@
 0.0.0.0 5galert.com
 0.0.0.0 623466fa.top
 0.0.0.0 660amtheanswer.com
+0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
 0.0.0.0 6sim.vip
 0.0.0.0 70news.wordpress.com
@@ -938,6 +939,7 @@
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
+0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
@@ -958,6 +960,7 @@
 0.0.0.0 alohastatenews.com
 0.0.0.0 alphanewsmn.com
 0.0.0.0 alphaomegalabs.com
+0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 0.0.0.0 altanen.wordpress.com
 0.0.0.0 altcancer.com
 0.0.0.0 altcensored.com
@@ -1871,6 +1874,7 @@
 0.0.0.0 deneenborelli.com
 0.0.0.0 denkorteavis.dk
 0.0.0.0 dennismichaellynch.com
+0.0.0.0 dentasave.biz
 0.0.0.0 denvercitywire.com
 0.0.0.0 denverguardian.com
 0.0.0.0 departed.co
@@ -1951,6 +1955,7 @@
 0.0.0.0 dont-tread-on.me
 0.0.0.0 donutclient.de
 0.0.0.0 donutsmpclient.net
+0.0.0.0 doralumind.shop
 0.0.0.0 dorchestertoday.com
 0.0.0.0 doriomavuel.info
 0.0.0.0 dorzeczy.pl
@@ -2189,6 +2194,7 @@
 0.0.0.0 evil.news
 0.0.0.0 evilnewsom.com
 0.0.0.0 evolutionnews.org
+0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 ewellnessmag.com
 0.0.0.0 ewjackson.com
 0.0.0.0 exchange-it.com
@@ -2441,6 +2447,7 @@
 0.0.0.0 fxn.ws
 0.0.0.0 fz.tiansys.cn
 0.0.0.0 g2sacraments.org
+0.0.0.0 gabinetlexis.pl
 0.0.0.0 gabusinessdaily.com
 0.0.0.0 gabyagozetim.com
 0.0.0.0 gaconstitutionparty.org
@@ -2766,6 +2773,7 @@
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediate-iplex.com
+0.0.0.0 immediate3000chantixsystem.com
 0.0.0.0 immediateprofit.org
 0.0.0.0 immediatesafety.org
 0.0.0.0 immunization.news
@@ -2808,6 +2816,7 @@
 0.0.0.0 insidethegames.biz
 0.0.0.0 inspiration.org
 0.0.0.0 inspirationcampmeeting.com
+0.0.0.0 instantcapextech.com
 0.0.0.0 insuranceratereporter.com
 0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 intelli-sys.co.zw
@@ -2816,9 +2825,11 @@
 0.0.0.0 intergi.com
 0.0.0.0 interioralaskanews.com
 0.0.0.0 internationalfreezone.net
+0.0.0.0 internetmarketercenter.com
 0.0.0.0 interreklame.de
 0.0.0.0 inthenow.media
 0.0.0.0 intoleranceagainstchristians.eu
+0.0.0.0 intralitmu.cyou
 0.0.0.0 intrendtoday.com
 0.0.0.0 invasionusa.news
 0.0.0.0 inventions.news
@@ -2944,6 +2955,7 @@
 0.0.0.0 karlyn.creator-spring.com
 0.0.0.0 karlyn.substack.com
 0.0.0.0 kata33.com
+0.0.0.0 kategoria56543334.pl
 0.0.0.0 katehon.com
 0.0.0.0 katkerr.com
 0.0.0.0 kauaisun.com
@@ -2952,6 +2964,8 @@
 0.0.0.0 kb.locals.com
 0.0.0.0 kcm.org
 0.0.0.0 kcreporter.com
+0.0.0.0 keenledgeriment.net
+0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kellybroganmd.com
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 kendallcountytimes.com
@@ -3185,6 +3199,7 @@
 0.0.0.0 lykten.no
 0.0.0.0 lynchburgreporter.com
 0.0.0.0 lynwoodtimes.com
+0.0.0.0 lysfinthera-solution.com
 0.0.0.0 m-online.net
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
@@ -3813,6 +3828,7 @@
 0.0.0.0 oann.com
 0.0.0.0 oathkeepers.org
 0.0.0.0 obeyjesus.org
+0.0.0.0 obsidianmesa.com
 0.0.0.0 ocalastandard.com
 0.0.0.0 occidentaldissent.com
 0.0.0.0 occupydemocrats.com
@@ -4000,6 +4016,7 @@
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 perrystone.org
 0.0.0.0 persecutes.com
+0.0.0.0 personelsecme.com
 0.0.0.0 pesticides.news
 0.0.0.0 pestisracok.hu
 0.0.0.0 peterhalligan.substack.com
@@ -4032,6 +4049,7 @@
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
+0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pladaily.com.cn
 0.0.0.0 plague.info
@@ -4322,6 +4340,7 @@
 0.0.0.0 ringgolddecaturnews.com
 0.0.0.0 ripostelaique.com
 0.0.0.0 risk.news
+0.0.0.0 ritualsonline.shop
 0.0.0.0 riverbendtimes.com
 0.0.0.0 riverparishnews.com
 0.0.0.0 riverregiontimes.com
@@ -4412,6 +4431,7 @@
 0.0.0.0 salemnewschannel.com
 0.0.0.0 salemnewswire.com
 0.0.0.0 sales.ifree.page
+0.0.0.0 salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 0.0.0.0 samiksha.com.sg
 0.0.0.0 samnytt.se
 0.0.0.0 samuel-warde.com
@@ -4634,6 +4654,7 @@
 0.0.0.0 slender.news
 0.0.0.0 sloreporter.com
 0.0.0.0 smart-data-systems.com
+0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartadserver.com
 0.0.0.0 smartermail.host
 0.0.0.0 smartmeters.news
@@ -5300,6 +5321,7 @@
 0.0.0.0 ufoholic.com
 0.0.0.0 ufos.news
 0.0.0.0 ufosightingsdaily.com
+0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukcolumn.org
@@ -5408,6 +5430,7 @@
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valeursactuelles.com
 0.0.0.0 vallianttoday.com
+0.0.0.0 valutorretrade.com
 0.0.0.0 vancouverreporter.com
 0.0.0.0 vasarnap.hu
 0.0.0.0 vasterendesse.com
@@ -5892,6 +5915,7 @@
 0.0.0.0 www.newsmaxtv.com
 0.0.0.0 www.nmax.tv
 0.0.0.0 www.nowtheendbegins.com
+0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.organicandhealthy.org
 0.0.0.0 www.pakalertpress.com
 0.0.0.0 www.palmerreport.com
@@ -6070,3 +6094,4 @@
 0.0.0.0 zhikey.com
 0.0.0.0 zombie.news
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zvirugdoko-austria.sbs

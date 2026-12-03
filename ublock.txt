@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 3 Dec 2026 22:27 (updated regularly)
+! Last modified: 4 Dec 2026 06:50 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -8137,6 +8137,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 /bannerkep-$image
 /bannerligadunia365.$image
 /bannerlonteqq.gif|$image
+/banners/*$domain=biolake.org|buktijackpot.net|hakafe.com|kitafilmhost.com|layarindo.bar|nontonfilm.im|sukasex.tv
 /banners/*$image,domain=warta-pendidikan.com
 /banners/nitroplay_$image
 /bannervbola.gif$image
@@ -9869,6 +9870,8 @@ bidiknewstoday.com##.elementor-element > .elementor-widget-container:has(> .elem
 biem.co##img[width="420"][height="70"]
 bincangsyariah.com,law-justice.co,reqnews.com,suaraindonesia.co.id###AdAAnchor
 bintangmawar.net###bmpop_adpB
+biolake.org,buktijackpot.net,filmkita21.com,hakafe.com,kitafilmhost.com,layarindo.bar,nontonfilm.im,sukasex.tv##.cgb7-overlay
+biolake.org,buktijackpot.net,filmkita21.com,hakafe.com,kitafilmhost.com,layarindo.bar,nontonfilm.im,sukasex.tv##html, body:style(overflow: auto!important; position: unset!important;)
 bioskop.*,bioskop21.*###floating_banner_bottom
 bioskop21.*###floating_banner_bottom
 bioskop78.com###floating_banner_bottoms
@@ -10501,7 +10504,6 @@ doooood.co###overlay
 doooood.co##.ad-container
 doroni.me##+js(acs, getComputedStyle, , cpm)
 doroni.me##.Content__banner-image
-doroni.me##ins.adsbygoogle
 doroni.me,doronime.id##+js(set, showAds, true)
 doroni.me,doronime.id##.Content__banner
 doroni.me,doronime.id##.Fixed
@@ -10509,6 +10511,7 @@ doroni.me,doronime.id##.Popup
 doroni.me,doronime.id##.show.Popup
 doroni.me,doronime.id##a[target*="blank"] > picture
 doroni.me,doronime.id##a[target*="blank"]:has(> img)
+doroni.me,emitennews.com##ins.adsbygoogle
 doujin.desu.xxx##+js(aeld, contextmenu)
 doujin.desu.xxx##.partner-slot-frame
 doujin.desu.xxx##[href^="https://klik.best/"]
@@ -10577,10 +10580,26 @@ elshinta.com,thephrase.id##.banner-top
 emitennews.com###adsSpaceSlider
 emitennews.com###myPopup
 emitennews.com###myPopupDetail
+emitennews.com##.ads-bottom-sticky-desktop
+emitennews.com##.ads-bottom-sticky-mobile
+emitennews.com##.ads-landscape-1
+emitennews.com##.ads-right-bottom-trending
+emitennews.com##.ads-square-1
+emitennews.com##.area-ads-sticky-mobile
+emitennews.com##.aside-ads
 emitennews.com##.click-ads
+emitennews.com##.content-ads-left
+emitennews.com##.content-ads-right
 emitennews.com##.content-popup-ads
+emitennews.com##.floating-image
+emitennews.com##.floating-image:has(> [data-label="click_ads"])
+emitennews.com##.home-ads
+emitennews.com##.navbar-ads
+emitennews.com##.navbar-ads-mobile
+emitennews.com##.overlay-full
 emitennews.com##.popup-ads
 emitennews.com##[class^="ads-space-"]
+emitennews.com##body:style(overflow: auto !important;)
 emka.web.id##p:has-text(/adv/i)
 english-academy.id##.latest-article-cta
 enimtv.com##img[width="800"][height="250"]
@@ -13095,6 +13114,8 @@ suhubola.gif|$image
 suhugamer.com##.brus-banners
 sukabumiheadline.com##.jet-popup
 sukasex.*##+js(rmnt, script, popupUrl)
+sukasex.net,sukasex.tv###cgb7-popup
+sukasex.net,sukasex.tv###muvi-tg-popup
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 suki48.web.id##.iklanSUKI
 sultranews.co.id##img[width="1600"][height="400"]
@@ -13878,6 +13899,7 @@ zooba.id##.infeedads
 ||aoncash.$image,third-party
 ||aosbobet.com^$popup
 ||aosbobet.com^$third-party
+||ap-south-1.linodeobjects.com/emitennews-02/uploads/ads/
 ||apakabaronline.com^*-ads-$image
 ||apakabaronline.com^*/banner-$image
 ||apakabaronline.com^*_banner_$image

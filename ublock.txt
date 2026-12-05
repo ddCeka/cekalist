@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 4 Dec 2026 06:50 (updated regularly)
+! Last modified: 5 Dec 2026 12:45 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -7543,7 +7543,7 @@
 ##ul[class^=sociale-ikoner-del]
 ##ytm-share-target-renderer
 #@#[id^="google_ads_iframe"]
-$popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.my.id
+$popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|mangakita.id|wrt.my.id
 %2Fiklan-
 *#*/ad/$image,redirect-rule=1x1.gif
 -(728x90)%
@@ -9452,7 +9452,7 @@ agiodeli.id,berita-cendana.com,beritainhil.com,bidikkasusnews.com,bongkarmerdeka
 agresifnews.co##img[width="1140"][height="218"]
 agresifnews.co,komparasinews.id##img[width="1280"][height="156"]
 ainzscans.net,ainzscans01.com,alqanime.net,animekhor.org,animekompi.sbs,animeplus.id,hidoristream.online,ikiru.wtf,isekaisubs.web.id,kaitoani.org,kanzenin.info,kazefuri.cloud,komikdewasa.art,komikmu.top,komiktap.info,komikx.art,mangacanblog.com,mangaindo.*,mangakita.me,mangasusuku.com,melongmovies.com,movieku.*,nekonime.cloud,rawkuma.net,sektedoujin.cc,sokuja.uk,soulscans.my.id##.kln
-ainzscans.net,alqanime.*,anichin.*,animekompi.*,awsubs.*,cosmic345.co,cosmicscans.*,ikiru.one,ikiru.world,isekaisubs.web.id,kazefuri.*,kiryuu01.com,kiryuu02.*,komikcast.*,komikcast01.*,komikcast02.*,komikcast03.*,komikindo.*,komikindo1.*,komikindo3.*,komikindo4.*,komikremaja.club,komikstation.co,komiktap.info,komiku.*,kuronime.*,mangakita.id,movieku.*,nimeindo.*,oploverz.*,samehadaku.*##.kln
+ainzscans.net,alqanime.*,anichin.*,animekompi.*,awsubs.*,cosmic345.co,cosmicscans.*,ikiru.one,ikiru.world,isekaisubs.web.id,kazefuri.*,kiryuu01.com,kiryuu02.*,komikcast.*,komikcast01.*,komikcast02.*,komikcast03.*,komikindo.*,komikindo1.*,komikindo3.*,komikindo4.*,komikremaja.club,komikstation.co,komiktap.info,komiku.*,kuronime.*,mangakita.id,mirrorkomik.info,movieku.*,nimeindo.*,oploverz.*,samehadaku.*##.kln
 ainzscans.net,anichin.*,animexin.xyz,bgibola.com,cosmic345.co,cosmicscans.*,isekaisubs.web.id,kiryuu02.*,komiksin.*,komiku.*,nekokun.my.id,nobartv.*,samehadaku.*,tvbersama.*###floatcenter
 akarrumput.com,bangkaindependent.com,bantenesia.net,harianhaluankepri.com,majalahlintas.com,murdockcruz.com,pantura7.com,ruang.co.id,swaranesia.com,timeskaltim.com,timur-online.com,transpos.id##img[width="970"][height="250"]
 akarrumput.com,berita.news,bonepos.com,cakratara.com,embaranmedia.com,faktabatamnews.com,faktahukumntt.com,gardaindonesia.id,herald.id,indopolitika.com,infonesia.me,jabaronline.com,jakartaraya.co.id,kakinews.id,matapantura.id,matrasnews.com,monitornusantara.com,nuansarealitanews.com,orasi.id,pantura7.com,patrolihukum.net,potretjabar.com,rimanews.id,tapanulipost.com,terkenal.co.id,timur-online.com,transpos.id,trennews.id,tribunrakyat.com,wartalika.id##.parallxads
@@ -9503,7 +9503,7 @@ anichin.co,idlixku.com##a[target*="blank"]:has(> img)
 anichin.dev##[href="https://cek.to/anc-dwc"]
 anichin.watch##a:has(img[src$=".gif"])
 animasu.cc##.lmd-iklan
-animasu.cc,animexin.xyz,ganool.nl,ganool.ph,kiryuu.org,komikcast.*,lmanime.com,luciferdonghua.in,mangaindo.me,mangakita.id,oploverz.*,realmscans.com###teaser3
+animasu.cc,animexin.xyz,ganool.nl,ganool.ph,kiryuu.org,komikcast.*,lmanime.com,luciferdonghua.in,mangaindo.me,mangakita.id,mirrorkomik.info,oploverz.*,realmscans.com###teaser3
 animeindo.co,eka.web.id,filmbioskop21.com,kazefuri.web.id,mangaku.in,mangashiro.net,nontonbioskop21.org,nontonsub.com##a[href^="https://bit.ly/"]
 animeindo.id##.nyaa300
 animeindo.id##.nyaa728
@@ -9797,7 +9797,7 @@ beritakeadilan.com##.dekstop-core-topbanner
 beritakotaambon.id##.display_ads
 beritametro.id##.sg-ad
 beritapagi.co.id,detikglobalnews.com,faktabanten.co.id,kalesang.id,kepritoday.com,lintaswarta.net,majalahintrust.com,nawalamedia.id,penamerdeka.com,saskindomedia.com,suryapagi.com,terabasnews.com##div[itemtype="https://schema.org/WPAdBlock"] > img
-beritapapua.co,joglosemarnews.com,koreri.com,liranews.com,minangkabaunews.com,suaratimurnews.com,tribun-maluku.com##.textwidget > div > img
+beritapapua.co,joglosemarnews.com,koreri.com,liranews.com,minangkabaunews.com,suaratimurnews.com,tribun-maluku.com,tualnews.com##.textwidget > div > img
 beritapelitakarawang.com,dewankarawang.com,ikntime.com,karawangkekinian.com,pelitakarawang.com##.billboard_flying
 beritapelitakarawang.com,dewankarawang.com,karawangkekinian.com,pelitakarawang.com##.billboard_ads_pushdown
 beritasatu.com###botAds
@@ -10035,6 +10035,7 @@ bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimo
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com###div-ad-read_body_9
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##.adds-top
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##.placeholder_medium
+bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##div[style*="min-height: 100px"]:has(> div[id^="div-ad-"])
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,mobimoto.com##.placeholder_leaderboard
 bolatimes.com,dewiku.com,guideku.com,himedik.com,matamata.com,mobimoto.com##.wrap-ads-r
 bolatimes.com,dewiku.com,guideku.com,himedik.com,matamata.com,mobimoto.com,suara.com###div-ad-skin_right
@@ -10258,10 +10259,14 @@ cnnindonesia.com##.bottom_banner_container
 cnnindonesia.com##.detail_ads
 cnnindonesia.com##.inbetween_ads
 cnnindonesia.com##.mr3:has([id^="div-gpt-ad"])
+cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
 cnnindonesia.com##article .picdetail > .inbetween:has(> amp-ad)
+cnnindonesia.com##body:style(padding-top: 0 !important;)
 cnnindonesia.com##body:style(padding-top: unset !important;)
 cnnindonesia.com##div:has(> [id^="adv-"])
+cnnindonesia.com##div[style*="position: fixed"][style*="top: 0"]:has([id^="div-gpt-ad-"])
 cnnindonesia.com##img[alt*="banner" i]
+cnnindonesia.com,detik.com###megabillboard-desktop
 cnnindonesia.com,detik.com##.billboard-top
 cnnindonesia.com,detik.com##.bottom_banner_bar
 cnnindonesia.com,detik.com,haibunda.com##.ads-scrollpage-container
@@ -10270,6 +10275,7 @@ cnnindonesia.com,detik.com,haibunda.com##.parallaxindetail
 cnnindonesia.com,detik.com,haibunda.com,insertlive.com##.paradetail
 cnnindonesia.com,detik.com,insertlive.com##.footer_banner
 cnnindonesia.com,detik.com,insertlive.com,teknoup.com##.footer_banner
+cnnindonesia.com,haibunda.com##.parallax1
 cnnindonesia.com,haibunda.com##[data-target="block/banner"]
 cobisnis.com##.banner-section
 cobisnis.com##body > div:matches-css(position: fixed):has(a > img)
@@ -10410,7 +10416,6 @@ detik.com##.balloon_closekiri
 detik.com##.banner_inside_article
 detik.com##.banner_reg
 detik.com##.bb_banner
-detik.com##.billboard-top
 detik.com##.breaking-detikpagi
 detik.com##.breakingnews-float
 detik.com##.close_tb
@@ -10931,7 +10936,6 @@ haibunda.com##.m-r1:has([id^="div-gpt-ad"])
 haibunda.com##.m-r1:matches-css(height: 625px)
 haibunda.com##.m-r2:has(#adv-caption-mr2)
 haibunda.com##.m-r2:has([id^="div-gpt-ad"])
-haibunda.com##.parallax1
 haibunda.com##.pic_artikel_sisip_table:has-text(/banner/i)
 haibunda.com##.transition-all.gap-4.w-full.grid.z-10.isolate.bottom-0.fixed.pointer-events-none
 haibunda.com##div:has(> .static_banner1)
@@ -11690,6 +11694,13 @@ komikpoi.com##.wp-iklan-header
 komikpoi.com##.wp-iklan-slider-left
 komikpoi.com##.wp-iklan-slider-right
 komikstation.com###floatbanner
+komikstation.com##.code-block:has(a[href^="https://cutt.ly/"])
+komikstation.com##a[href="https://cutt.ly/komikstation"]
+komikstation.com##a[href^="https://campaign.akseskdslot.net/"]
+komikstation.com##a[href^="https://cutt.ly/KyUBwroK"]
+komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
+komikstation.com##div:has(> a > img[src^="https://klikcdn.com/"])
+komikstation.com##img[src^="https://klikcdn.com/"]
 komikstation.org##+js(acis, JSON.parse, break;case $.)
 komikstation.org##+js(aeld, /^(?:load|click)$/, popMagic)
 komiku.com##.widget_text:has([href^="https://shope.ee/"])
@@ -12064,6 +12075,9 @@ madrasahdigital.co##.content-inner > .madra-penerbitan-buku
 majalahnabawi.com##img[height="1024"][width="768"]
 majalahparlemen.com##.widget:has(.hotwp-widget-title:has-text(/iklan/i) + .textwidget > img)
 makassar.tribunnews.com###div-Right-MediumRectangle-3
+malangterkini.id##.banner.section
+malangterkini.id##div:has(> font[size="1"]:has-text(Advertisement))
+malangterkini.id##table[style="background-color:#e5e5e5"]
 malaysiagazette.com##img[alt*="banner" i]
 malaysiakini.com##.h-\[250px\]
 malaysiakini.com##.h-\[250px\]:has(> div[style="max-height:250px"])
@@ -12120,6 +12134,7 @@ marketeers.com##.w-\[300px\]
 marketeers.com##article [class^="bg-gray-"]:has-text(/adv/i)
 marketeers.com##div:has(> iframe[src^="https://ads.marketeers.com"])
 matadewata.com##img[width="727"][height="338"]
+matamata.com###div-ad-center_belt:upward(1)
 matamata.com##.content div:matches-css(position: relative):matches-css(min-height: 100px)
 matanusantara.com##.widget:has(img[id$="_img"])
 matapena.co##.google-auto-placed
@@ -12249,8 +12264,16 @@ minioppai.org##div:matches-css(position: fixed):has(> .kln)
 mirrorinkomik.my.id,mirrorkomik.click,mirrorkomik.info##.bebaskan
 mirrorinkomik.my.id,mirrorkomik.click,mirrorkomik.info##.kln
 mirrorinkomik.my.id,mirrorkomik.click,mirrorkomik.info##img[alt*="banner" i]
+mirrorkomik.info##a[href="/buatjajan"]
+mirrorkomik.info##div:has(> iframe[data-aa])
 mirrorkomik.info##div[id^="teaser"]
-mirrorkomik.net###adrandpop
+mirrorkomik.info##iframe[data-aa]
+mirrorkomik.info##img[alt^="Ads Banner"]
+mirrorkomik.info,mirrorkomik.net###adrandpop
+mirrorkomik.info,mirrorkomik.net##.lihatsini
+mirrorkomik.info,mirrorkomik.net##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
+mirrorkomik.info,mirrorkomik.net##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
+mirrorkomik.info,narasininja.net##.blox.kln
 mirrorkomik.net###aplikasi
 mistar.id##a[rel~="sponsored"]:has(img[src*="advertisement"])
 mitra.bukalapak.com##.banner-fixed
@@ -12334,8 +12357,16 @@ narasi.tv##.min-w-\[160px\].min-h-\[600px\]
 narasi.tv##.pb-6.billboard
 narasi.tv##.read-next
 narasi.tv##.sky-scraper-ads
+narasininja.net###floatBottom
+narasininja.net###floatOverlay
+narasininja.net##.blox.mlb
 narasininja.net##.float-bottom
+narasininja.net##.float-box
 narasininja.net##.float-overlay
+narasininja.net##a[href="https://cutt.ly/yukbola-member-2"]
+narasininja.net##div:has(> a[href^="https://www.google.com/search?q=katsu5"])
+narasininja.net##img[src^="https://narasininja.net/ads-img/"]
+narasininja.net##img[src^="https://narasininja.net/ads/"]
 nawacita.co##.iklannawacita
 nawacita.co##.iklannawacita22
 nawacita.co##.nawac-iklan
@@ -13660,11 +13691,13 @@ zooba.id##.infeedads
 ||99poker.$image,third-party
 ||9bet.$image,third-party
 ||9eb10b7a3d04a.com^$popup,third-party
+||a-ads.com^$third-party,domain=mirrorkomik.info
 ||abgqq.$image,third-party
 ||abgqq.$popup
 ||abgqq88.$image,third-party
 ||abgqqnew.$image,third-party
 ||aboutsemarang.id^*/iklan-$image
+||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
 ||accesstrade.co.id^$third-party
 ||acehekspres.com/files/sewaan/
 ||acehportal.com^*/banners/
@@ -14355,6 +14388,7 @@ zooba.id##.infeedads
 ||cakrawalanews.co.id^*/banner/
 ||cakrawalanews.co^*/banner-$image
 ||cakrawalanews.co^*/iklan-$image
+||campaign.akseskdslot.net^$third-party,domain=komikstation.org
 ||cantikqq.$image,third-party
 ||capqq.$image,third-party
 ||capqq.$popup
@@ -14455,6 +14489,8 @@ zooba.id##.infeedads
 ||coolhandpoker.com^$third-party
 ||correcto.id^*/banner/
 ||csf.uzone.id^$third-party
+||cutt.ly/komikstation$third-party
+||cutt.ly/yukbola-member$image,domain=narasininja.net
 ||cyakibet.$image,third-party
 ||cyakibet.$popup
 ||cyakibet77.$image,third-party
@@ -14867,6 +14903,7 @@ zooba.id##.infeedads
 ||goodlucky99.$image,third-party
 ||goodlucky99.$popup
 ||google.co.id/search?q=$popup,domain=komikav.com|komikcast.com|manhwaindo.id
+||google.com/search?q=katsu5$image,domain=narasininja.net
 ||googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule=noop.js,domain=drakorwovel.my.id|nekopoi.*
 ||googletagmanager.com/gtm.js$script,redirect=googletagmanager_gtm.js,domain=orami.co.id
 ||goonlinepoker.$image,third-party
@@ -15139,6 +15176,7 @@ zooba.id##.infeedads
 ||industry.co.id^*/ads/
 ||infamous-maximum.com^$third-party
 ||infobanknews.com^*-banner-$image
+||infobekasi.co.id^*/iklan-
 ||infobrand.id^*/banners/
 ||infoekonomi.id^*/banner-$image
 ||infohalu.xyz/wp-content/uploads/*.gif$image
@@ -15533,6 +15571,7 @@ zooba.id##.infeedads
 ||klik66.co^$popup
 ||klikajadeh.com^$third-party
 ||klikbet.$image,third-party
+||klikcdn.com^$third-party,domain=komikstation.org
 ||klikindonesia.co/assets/images/banner/
 ||klikjatim.com/po-content/uploads/advetorial/
 ||klikkiu.$image,third-party
@@ -16015,7 +16054,9 @@ zooba.id##.infeedads
 ||naloindo.$popup
 ||naloqq.$image,third-party
 ||nanatoto.$image,third-party
+||narasininja.net/ads-img/$image
 ||narasininja.net/ads/
+||narasininja.net/ads/$image
 ||nasapoker.$image,third-party
 ||nasapoker.$popup
 ||nasional.news^*-ads-
@@ -16050,8 +16091,12 @@ zooba.id##.infeedads
 ||nobartv.com/img/banner/*.gif$image
 ||noemisnakier.com^$third-party
 ||nokephub.tv/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
+||nomat.shop/img/banner-ad
 ||nomat.shop/img/banner-ad-
 ||nomat.top/img/banner-ad
+||nomat.top^$popup
+||nomat.world/img/banner-ad
+||nomat.world^$popup
 ||nomorkeluar.$image,third-party
 ||nomorkeluar.$popup
 ||nonton.*/wp-content/uploads/*.gif$image
@@ -16153,6 +16198,7 @@ zooba.id##.infeedads
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule=googlesyndication_adsbygoogle.js,domain=isekaipalace.com
 ||pages.dev^$script,domain=atlantaelectronics.co.id
 ||paidforfree.com^$third-party
+||pakdeslotmaxwin.com^$third-party,domain=komikstation.org
 ||palapapos.co.id/images/advertise
 ||pamelapoker.$image,third-party
 ||pamelapoker.$popup

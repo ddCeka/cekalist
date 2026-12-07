@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 7 Dec 2026 17:53 (updated regularly)
+! Last modified: 7 Dec 2026 20:19 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -2093,6 +2093,7 @@
 0.0.0.0 bdtelemetry.amazon
 0.0.0.0 beacon-api.aliyuncs.com
 0.0.0.0 beacon.carfax.com
+0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.qq.com
 0.0.0.0 beacon.shazam.com
 0.0.0.0 beacon.ztgame.com
@@ -6073,6 +6074,7 @@
 0.0.0.0 mastertotokl.info
 0.0.0.0 matasayu.com
 0.0.0.0 maticooads.com
+0.0.0.0 matk.temu.com
 0.0.0.0 matomo.podslink.net
 0.0.0.0 matrix.dailyinnovation.biz
 0.0.0.0 maubet.com

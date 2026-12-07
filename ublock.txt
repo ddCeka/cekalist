@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 7 Dec 2026 18:27 (updated regularly)
+! Last modified: 7 Dec 2026 20:19 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -9992,7 +9992,7 @@ bolanas.com,bolasport.com,grid.id,gridoto.com,juara.net,motorplus-online.com##.a
 bolanas.com,bolasport.com,gridoto.com,juara.net##.ads_below_photo
 bolanas.com,bolasport.com,gridoto.com,juara.net,motorplus-online.com,parapuan.co##.cls-outstream
 bolanas.com,bolasport.com,juara.net,kompas.com,kompas.tv,parapuan.co##.kgnw-player
-bolanas.com,grid.id,juara.net,kontan.co.id##.ads-partner-wrap
+bolanas.com,grid.id,gridoto.com,juara.net,kontan.co.id##.ads-partner-wrap
 bolanas.com,juara.net##.ads-paralax
 bolasiar.motorcycles,bolasiar777.*,bolasiar88.*###floatcenter
 bolasiar.motorcycles,bolasiar777.*,bolasiar88.*###floating_banner_top
@@ -10823,7 +10823,7 @@ github.com##[href="https://tuple.app/*"]
 github.com##[href="https://www.subble.com"]
 github.com##[href^="https://www.warp.dev/"]
 globalsumut.com##img[width="900"][height="350"]
-goaceh.id##.textwidget.custom-html-widget
+goaceh.id,ulasan.co##.textwidget.custom-html-widget
 gocrot.me,gocrot.org##.popup-cr7
 godriveplayer.net,jeniusplay.com##.pppx
 gohedgostan.com##.vw-header-ads-leader-board
@@ -10889,6 +10889,7 @@ grid.id,motorplus-online.com##.nkt__stick--left
 grid.id,motorplus-online.com##.nkt__stick--right
 gridnetwork.id##.ads_skin
 gridoto.com###div-Inside-Medium-Rectangle
+gridoto.com###stickyFooterAdContainer
 gridoto.com##.ads-liftdown
 gridoto.com##.ads__stick__fluid--left
 gridoto.com##.ads__stick__fluid--right
@@ -13448,6 +13449,7 @@ tvrinews.com##.lg_ads
 tvrinews.com##.p-2.row
 tvrinews.com##.sidebar_right_ads
 tvrinews.com##[class*="bg-gray"]:has(> [class*="bg-gray"]:has-text(/adv/i))
+tvrinews.com##img[alt="Iklan"]
 ulamanusantaracenter.com##.site-ads-width
 ulasan.co##.inner-floatleft
 ulasan.co##.inner-floatright

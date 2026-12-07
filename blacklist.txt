@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 4 Dec 2026 06:50 (updated regularly)
+! Last modified: 7 Dec 2026 17:53 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -5167,6 +5167,7 @@
 0.0.0.0 jqk666.com
 0.0.0.0 jr9988.com
 0.0.0.0 js8666.com
+0.0.0.0 jsc.mgid.com
 0.0.0.0 jshbet.com
 0.0.0.0 jsj1000.com
 0.0.0.0 jslottery.com
@@ -7888,6 +7889,7 @@
 0.0.0.0 serbada.com
 0.0.0.0 serbapromo.com
 0.0.0.0 servebom.com
+0.0.0.0 servedby.mgid.com
 0.0.0.0 servedby.o2.co.uk
 0.0.0.0 serveraddr.service.kugou.com
 0.0.0.0 serverx16.online

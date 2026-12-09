@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 7 Dec 2026 20:19 (updated regularly)
+! Last modified: 9 Dec 2026 22:32 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -2093,7 +2093,6 @@
 0.0.0.0 bdtelemetry.amazon
 0.0.0.0 beacon-api.aliyuncs.com
 0.0.0.0 beacon.carfax.com
-0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.qq.com
 0.0.0.0 beacon.shazam.com
 0.0.0.0 beacon.ztgame.com
@@ -3168,6 +3167,7 @@
 0.0.0.0 clarity.ms
 0.0.0.0 classicasinos.com
 0.0.0.0 classicgoldcasino.net
+0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 classycoin-casino.com
 0.0.0.0 classycoin.com
 0.0.0.0 cleosvipcasino.net
@@ -5763,6 +5763,7 @@
 0.0.0.0 logger.growstarry.com
 0.0.0.0 logger.radiatetheworld.com
 0.0.0.0 logging.api.intuit.com
+0.0.0.0 logging.zozo.com
 0.0.0.0 login.ashk7.com
 0.0.0.0 login.norton.com
 0.0.0.0 logindp.com
@@ -6586,6 +6587,7 @@
 0.0.0.0 obatvitalitas.com
 0.0.0.0 obcbet.com
 0.0.0.0 obobet.net
+0.0.0.0 obus-conf-in.heytapmobile.com
 0.0.0.0 obus-in.dc.heytapmobile.com
 0.0.0.0 oceandowns.com
 0.0.0.0 oceanofapks.com
@@ -6796,6 +6798,7 @@
 0.0.0.0 otel-collector.reliability.smartnews.net
 0.0.0.0 otel-mobile.doordash.com
 0.0.0.0 other.appcpi.net
+0.0.0.0 otidapi.com
 0.0.0.0 ourbetting.com
 0.0.0.0 ov2ochu.bid
 0.0.0.0 overseauspider.yuanshen.com

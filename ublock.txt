@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 7 Dec 2026 20:19 (updated regularly)
+! Last modified: 9 Dec 2026 22:32 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -3048,6 +3048,7 @@
 ##[href="https://rebrand.ly/dewagg-phkgaming"]
 ##[href="https://rebrand.ly/dewaku-koin"]
 ##[href="https://rebrand.ly/dewalive-phkgaming"]
+##[href="https://rebrand.ly/diamondtotokuronime"]
 ##[href="https://rebrand.ly/divisiqq"]
 ##[href="https://rebrand.ly/djarumfilm"]
 ##[href="https://rebrand.ly/dpb88koenime"]
@@ -9516,7 +9517,7 @@ animekompi.*##+js(abort-on-property-write, MutationObserver)
 animekompi.*##.float-ad-overlay
 animekompi.*##.promo-grid
 animekompi.*,artisbokep.*,artisbokep.online,doujin.desu.xxx,filmnikmat.bar,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.bar,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
-animekompi.*,komikcast.*,komikdewasa.*##div[id^="teaser"]
+animekompi.*,komikcast.*,komikdewasa.*,kuronime.sbs##div[id^="teaser"]
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 animekompi.sbs##.ays-pb-modals
 animekompi.sbs##.float-ad-overlay
@@ -10519,6 +10520,7 @@ doroni.me,doronime.id##.Popup
 doroni.me,doronime.id##.show.Popup
 doroni.me,doronime.id##a[target*="blank"] > picture
 doroni.me,doronime.id##a[target*="blank"]:has(> img)
+doroni.me,doronime.id,gudangmovies21.chat,juragan.film,kawanfilm21.co,shinigami.*,shinigamitoon.*,sobatmov.xyz##a[target*="blank"]:has(> img)
 doroni.me,emitennews.com##ins.adsbygoogle
 doujin.desu.xxx##+js(aeld, contextmenu)
 doujin.desu.xxx##.partner-slot-frame
@@ -10908,7 +10910,6 @@ gridoto.com,pojoksatu.id##.ads__stick__fluid
 gridpop.id##.bottom_banner
 gridpop.id##.top_banner-wrapper
 gudangmovies21.chat##+js(aopr, SGPB_POPUP_PARAMS)
-gudangmovies21.chat,juragan.film,kawanfilm21.co,shinigami.*,shinigamitoon.*,sobatmov.xyz##a[target*="blank"]:has(> img)
 gudangmovies21.cv##.inner-floatbanner-bottom
 gudangmovies21.cv##.menu-banner
 gudangmovies21.cv##.middle-banner
@@ -11177,7 +11178,9 @@ indoporntube.com##+js(acis, document.querySelector, adsbygoogle)
 indoporntube.com##.animate__animated .w-full .backdrop-blur-sm:has(> button)
 indoporntube.com##[id^="container-"].justify-center:has(> script)
 indoporntube.com##a[href="/page/contact?type=place-ads"]
+indoporntube.com##a[href^="https://funtret.id"]
 indoporntube.com##div[class*="backdrop-blur-sm"]
+indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
 indoporntube.com##svg.lucide-shield-alert
 indoporntube.com,sjav.net##a[target*="blank"]:has(> img)
 indoporntv.*##.fluid_nonLinear_ad
@@ -11461,15 +11464,23 @@ jepretnews.com,kabengga.id,warta-nusantara.com##.mg-widget > figure > img
 jobstreet.com.my##[data-automation$="-ads"]
 jodanews.com,papuasatu.com,timurexpress.co,totabuan.news##.wpb_wrapper > .td-fix-index > img[alt=""]
 josstoday.com##.add
+journalarta.com##.ja-ad-after-content
+journalarta.com##.ja-ad-article-sky
 journalarta.com##.ja-ad-below-article
 journalarta.com##.ja-ad-hanging-right
+journalarta.com##.ja-ad-header-banner
+journalarta.com##.ja-ad-in-content
+journalarta.com##.ja-ad-infeed
 journalarta.com##.ja-ad-leaderboard
 journalarta.com##.ja-ad-matched
+journalarta.com##.ja-ad-sidebar-3
 journalarta.com##.ja-ad-sidebar-left
 journalarta.com##.ja-ad-sidebar-single
 journalarta.com##.ja-ad-slot
+journalarta.com##.ja-ad-sticky-hbar
 journalarta.com##.ja-sidebar-hanging-lane
 journalarta.com##.ja-wpush-show
+journalarta.com##[data-ad-layer]
 jpnn.com###iftop + div
 jpnn.com###jpnn_m_nasional_medrec
 jpnn.com##.ans-300x250
@@ -11915,8 +11926,13 @@ kuronime.*##.box_item_berlangganan_popup
 kuronime.*##.pd-ads
 kuronime.sbs###aiklantengah
 kuronime.sbs###overplay
+kuronime.sbs##.fixed:has([aria-label="Sponsor"])
 kuronime.sbs##.kln
+kuronime.sbs##a[rel~="sponsored"]
+kuronime.sbs##aside[aria-label="Sponsor"]
 kuronime.sbs##div[id^="teaser"]
+kuronime.sbs##div[role="dialog"][aria-label="Sponsor"]
+kuronime.sbs,reborn.layarwibu.com##a[rel~="sponsored"]
 kutipan.co##.ad-wrap
 kutipan.co##[width="100%"][height="90"]
 kutipan.co##img[width="1600"][height="266"]
@@ -12818,7 +12834,6 @@ rebahan21.net,rebahan21.org,rebahan21.xyz,rebahin21.com.mx###floating_banner_top
 rebahan21.net,rebahan21.org,rebahan21.xyz,rebahin21.com.mx##a:has(> img[src$=".gif"])
 rebahan21.net,rebahan21.org,rebahan21.xyz,rebahin21.com.mx##a[target*="blank"]:has(> img)
 rebahin21.*###floating-banner
-reborn.layarwibu.com##a[rel~="sponsored"]
 redaksi8.com##.entry-content [class^="redak-after-content-"]
 redaksibaru.id##.redak-adlabel
 redaksibaru.id##.redak-banner-pemkab
@@ -14690,6 +14705,7 @@ zooba.id##.infeedads
 ||doroni.me/images/promo/
 ||doroni.me/images/promo/$image
 ||doronime.id/images/promo/$image
+||doronime.id/images/vast/$image
 ||dotapoker.$image,third-party
 ||dotapoker88.$image,third-party
 ||doyan-99.$image,third-party
@@ -14829,7 +14845,7 @@ zooba.id##.infeedads
 ||fullbet.$image,third-party
 ||fullbet88.$image,third-party
 ||fullbet88.$popup
-||fundingchoicesmessages.google.com/i/pub-$script,redirect=noopjs,domain=adakah.id|andalasrayanews.com|antarpapua.com|autoride.co.id|balinews.id|bandasapuluah.com|bardimin.com|berandaperistiwa.com|beriklan.co.id|beritaup2date.com|bukamata.id|cyrustimes.com|drphone.id|gardaindonesia.id|halmaherapost.com|hipwee.com|indonesiatripnews.com|infobanua.co.id|infomalangraya.co.id|inlens.id|innews.id|investasiku.id|jalurdua.com|jejaknarasi.id|juaramedia.com|jurnalpatrolinews.co.id|kabarhit.com|kakandazyan.my.id|kalimantanpost.com|kaltimfaktual.co|kilasjateng.id|komparasi.id|kompasnusantaranews.com|lingkar.news|matrasnews.com|mediakampung.com|newssatu.com|orasi.id|owrite.id|petanikode.com|pikiran-rakyat.com|pilaraktual.com|porosnusantara.co.id|purworejonews.com|rakyatbekasi.com|rinews.id|satelitnews.com|selarasriau.com|seputarpapua.com|sigap88.com|sketsindonews.com|sportcorner.id|suarabahana.com|sukabuminews.id|teraskabar.id|tikta.id|vakansiinfo.com|wartakini.co|wowkeren.com
+||fundingchoicesmessages.google.com/i/pub-$script,redirect=noopjs,domain=adakah.id|andalasrayanews.com|antarpapua.com|autoride.co.id|balinews.id|bandasapuluah.com|bardimin.com|berandaperistiwa.com|beriklan.co.id|beritaup2date.com|bukamata.id|cyrustimes.com|drphone.id|gardaindonesia.id|halmaherapost.com|hipwee.com|indonesiatripnews.com|infobanua.co.id|infomalangraya.co.id|inlens.id|innews.id|investasiku.id|jalurdua.com|jejaknarasi.id|journalarta.com|juaramedia.com|jurnalpatrolinews.co.id|kabarhit.com|kakandazyan.my.id|kalimantanpost.com|kaltimfaktual.co|kilasjateng.id|komparasi.id|kompasnusantaranews.com|lingkar.news|matrasnews.com|mediakampung.com|newssatu.com|orasi.id|owrite.id|petanikode.com|pikiran-rakyat.com|pilaraktual.com|porosnusantara.co.id|purworejonews.com|rakyatbekasi.com|rinews.id|satelitnews.com|selarasriau.com|seputarpapua.com|sigap88.com|sketsindonews.com|sportcorner.id|suarabahana.com|sukabuminews.id|teraskabar.id|tikta.id|vakansiinfo.com|wartakini.co|wowkeren.com
 ||fundingchoicesmessages.google.com/i/pub-$script,redirect=noopjs,domain=bolasport.com|grid.id|gridoto.com|juara.net|kompas.com|kompas.tv|kompasiana.com|kontan.co.id|motorplus-online.com|parapuan.co|sonora.id|tribunnews.com
 ||fundingchoicesmessages.google.com/i/pub-$script,redirect=noopjs,domain=dewiku.com|himedik.com|hitekno.com|matamata.com|mobimoto.com|suara.com
 ||fundingchoicesmessages.google.com/i/pub-$script,redirect=noopjs,domain=jurnalistekno.id

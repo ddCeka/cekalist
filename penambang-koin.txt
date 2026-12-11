@@ -1,7 +1,7 @@
 ! Title: Cekalist penambang-koin
 ! Description: Host file anti penambang koin dan situs yang berkaitan
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 10 Dec 2026 14:23 (updated regularly)
+! Last modified: 11 Dec 2026 22:11 (updated regularly)
 
 0.0.0.0 0slot.trade
 0.0.0.0 100k-faces.glitch.me
@@ -314,6 +314,7 @@
 0.0.0.0 blockfi.com
 0.0.0.0 blockin.com
 0.0.0.0 blockroma.com
+0.0.0.0 blockscout.com
 0.0.0.0 blockstack.org
 0.0.0.0 blockwarepool.com
 0.0.0.0 bluedoorlabs.com

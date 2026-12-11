@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 9 Dec 2026 22:32 (updated regularly)
+! Last modified: 11 Dec 2026 22:11 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -867,6 +867,7 @@
 ##.ads_gofilm
 ##.ads_half_page_banner
 ##.ads_image
+##.ads_imr
 ##.ads_kanan
 ##.ads_kecil
 ##.ads_kiri
@@ -10263,6 +10264,7 @@ cnnindonesia.com##.bottom_banner_container
 cnnindonesia.com##.detail_ads
 cnnindonesia.com##.inbetween_ads
 cnnindonesia.com##.mr3:has([id^="div-gpt-ad"])
+cnnindonesia.com##.relative.w-\[300px\].flex-none > center
 cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
 cnnindonesia.com##article .picdetail > .inbetween:has(> amp-ad)
 cnnindonesia.com##body:style(padding-top: 0 !important;)
@@ -10756,7 +10758,7 @@ fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div.css-domd8m:nth-
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div.css-domd8m:nth-of-type(3)
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div.css-domd8m:nth-of-type(4)
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div.css-domd8m:nth-of-type(5)
-fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div:has(> div > a[href^="https://www.idn.app"] > div > h2)
+fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div:has(> div > a[href^="https://idn.app"] > div > h2)
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com,yummy.co.id##.wrapper-ads
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com,yummy.co.id##[id^="IDN_"]
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com,yummy.co.id##[id^="wrapper-ads-"]
@@ -10881,6 +10883,7 @@ grid.id##.nkt__stick
 grid.id##.relative.below_photo
 grid.id##.skin_ads
 grid.id##.title__default
+grid.id##.top_banner-wrapper
 grid.id,gridoto.com##.kgnowGate.video-box-wrap
 grid.id,gridpop.id###bottom-banner
 grid.id,gridpop.id##.giant_1-wrapper.relative
@@ -11308,11 +11311,15 @@ inilah.com##.MuiStack-root:has(> span:has-text(/adv/i))
 inilah.com##.bt-g1.b-g3.wb-300x100
 inilah.com##.bt-g1.b-g3.wb-300x250
 inilah.com##.mui-style-1q8992d.MuiList-padding.MuiList-root > div.mui-style-0.MuiBox-root
+inilah.com##.mui-style-1rmkmd1.MuiStack-root
 inilah.com##.mui-style-1tl651l.MuiStack-root
 inilah.com##.mui-style-46fqhp.MuiStack-root
 inilah.com##.mui-style-9iqj81.MuiStack-root
+inilah.com##.mui-style-deyln5.MuiBox-root
 inilah.com##.mui-style-fg8iht.MuiStack-root
 inilah.com##.mui-style-jsgj5i.MuiStack-root
+inilah.com##.mui-style-kdj7fd.MuiStack-root
+inilah.com##.mui-style-nl32si.MuiStack-root
 inilah.com##.mui-style-za8aav
 inilah.com##div.mui-style-b34tjk
 inilah.com##div[style="height: 278px; width: 100%; background-color: rgb(239, 239, 239); display: flex; align-items: center; justify-content: center; gap: 1px;"]
@@ -13585,6 +13592,7 @@ wowkeren.com##.sidebar-box[style]
 wowkeren.com##article div:matches-css(display: inline-block):has(> script)
 wowkeren.com##div[style*="width:300px;min-height:250px"]
 wtools.io###adsright_vertical
+www.detik.com##div[style*="width: 970px"][style*="height: 250px"]
 www.patreon.com##.colorSystemContainer-8000d1-default.token-modes-module__i10qXa__colorAuto > .token-modes-module__i10qXa__screenAuto.token-modes-module__i10qXa__colorAuto
 www.reddit.com##+js(aeld, touchmove, preventDefault)
 www.reddit.com##+js(rc, rpl-scroll-lock|scroll-is-blocked, body, stay)

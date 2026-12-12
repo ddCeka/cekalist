@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 11 Dec 2026 22:11 (updated regularly)
+! Last modified: 12 Dec 2026 15:20 (updated regularly)
 
 0.0.0.0 0-ilxrc-w285.p9bckp.sbs
 0.0.0.0 0-lix-a8sbqnxt.d1cdej.top
@@ -2151,6 +2151,7 @@
 0.0.0.0 fcitantibot.pro
 0.0.0.0 fd.v2downf.shop
 0.0.0.0 fd1c90.lovessparkle.com
+0.0.0.0 fd2.eu
 0.0.0.0 fda.news
 0.0.0.0 fdahealthnews.com
 0.0.0.0 fdareporter.com
@@ -2270,6 +2271,7 @@
 0.0.0.0 foxnews.com.ssl.d1.sc.omtrdc.net
 0.0.0.0 foxnews.hb.omtrdc.net
 0.0.0.0 foxnewsinternational.com
+0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fprnradio.com
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 fr.minghui.org
@@ -4412,6 +4414,7 @@
 0.0.0.0 research.news
 0.0.0.0 reserve-night-here.com
 0.0.0.0 resett.no
+0.0.0.0 reshade.lol
 0.0.0.0 reshow35.com
 0.0.0.0 resistthemainstream.com
 0.0.0.0 responsiveads.com
@@ -4493,6 +4496,7 @@
 0.0.0.0 rollhop.bessts-diplomas.com
 0.0.0.0 romeopirlanta.com
 0.0.0.0 romereporter.com
+0.0.0.0 romulti.me
 0.0.0.0 ronpaulinstitute.org
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rossaprimavera.ru
@@ -4679,6 +4683,7 @@
 0.0.0.0 secondamendment.news
 0.0.0.0 secondamendmentdaily.com
 0.0.0.0 seconnnews.com
+0.0.0.0 securefileproof.date
 0.0.0.0 sedallasnews.com
 0.0.0.0 sedenvernews.com
 0.0.0.0 segeorgianews.com
@@ -5126,9 +5131,11 @@
 0.0.0.0 swvirginianews.com
 0.0.0.0 swwisconsinnews.com
 0.0.0.0 swwyomingnews.com
+0.0.0.0 syncpopcorn.com
 0.0.0.0 synergyconsulting.us
 0.0.0.0 synopsis-olsen.blogspot.com
 0.0.0.0 syracusesun.com
+0.0.0.0 syscore.sbs
 0.0.0.0 szcientologia.org.hu
 0.0.0.0 szmm.substack.com
 0.0.0.0 t.appsflyer.com
@@ -5740,6 +5747,7 @@
 0.0.0.0 vungle.com
 0.0.0.0 vurigmonerix.click
 0.0.0.0 w3school.com
+0.0.0.0 w5q.eu
 0.0.0.0 wabusinessdaily.com
 0.0.0.0 wacoreporter.com
 0.0.0.0 wadeviewparknews.com

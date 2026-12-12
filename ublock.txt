@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 11 Dec 2026 22:11 (updated regularly)
+! Last modified: 12 Dec 2026 15:20 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -8933,8 +8933,9 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 /ratulotto.$image,third-party
 /ratuqq.$image,third-party
 /ratuqq.gif$image
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|shop|skin|study|top|vip|website|xyz|yachts)/##*:style(scrollbar-width: thin!important;)
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|shop|skin|study|top|vip|website|xyz|yachts)/##.czlll-rlselse
+/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##*:style(scrollbar-width: thin!important;)
+/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##.czlll-rlselse
+/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##[class^="nav-"] a.item:not([href])
 /rctiqq.$image,third-party
 /rdomino.$image,third-party
 /rejekibet.$image,third-party
@@ -10680,7 +10681,7 @@ farah.id##.banner_wrap
 fastdrama.co###myModal
 fastdrama.co,hkfree.co###modal
 favo.id##:matches-path(/blog) .main-banner
-fctv33.*,fctv33go.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*,rbtvplus.*##*:style(scrollbar-width: thin!important;)
+fctv33.*,fctv33go.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*,rbtvplus.*,superabbit77hd.*##*:style(scrollbar-width: thin!important;)
 fctv33.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*##:matches-path(/id) div:matches-css(position: fixed):has(> img)
 fctv33.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*##:matches-path(/id) div:matches-css(position: relative):has(> img + div:matches-css(position: absolute))
 fctv33.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*##:matches-path(/id) iframe + div:matches-css(position: absolute):has(> img)
@@ -12004,6 +12005,8 @@ legacynews.id##.mh-widget > .wp-block-image > figure > img
 legacynews.id##.mh-widget > .wp-block-image > img
 legacynews.id##img[width="750"][height="150"]
 lemaripojok.com##.widget:has(.widget-content > iframe)
+lendirmania.com##.happy-section a:has(> img)
+lendirmania.com##.video-block-happy a:has(> img)
 lendirpedia.*,pascol.*##.teaser3
 lendirqu.*##.popup-banner
 lensaindonesia.com###idcomboard1.com-728x90

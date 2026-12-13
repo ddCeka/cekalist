@@ -8,12 +8,12 @@ Saya mengumpulkan list ini untuk penggunaan pribadi dan kelompok pribadi saya, b
 &nbsp;
 <div align="center">
   <a href="https://github.com/ddCeka/CekaList" >
-    <img src="https://img.shields.io/badge/Updated%20Hosts-12/Dec/2026-004F4F" >
+    <img src="https://img.shields.io/badge/Updated%20Hosts-13/Dec/2026-004F4F" >
     <img src="https://img.shields.io/github/last-commit/ddCeka/CekaList?label=Last%20Commit&color=5F8787" alt="last commit" >
     <img src="https://img.shields.io/github/repo-size/ddCeka/CekaList?label=Repo%20Size&color=1c1c39" alt="repo size" >
     <img src="https://img.shields.io/badge/Maintained-yes-blue" >
     <img src="https://img.shields.io/github/license/ddCeka/CekaList?label=License&color=green" alt="license" >
-  <a/>
+  </a>
 </div>
 &nbsp;
 &nbsp;
@@ -21,7 +21,7 @@ Saya mengumpulkan list ini untuk penggunaan pribadi dan kelompok pribadi saya, b
 
 ## <ins>Daftar Isi</ins>
 
-- [Link file blokir](#link-filter-blokir)
+- [Link filter blokir](#link-filter-blokir)
 - [Cara Penggunaan?](#cara-penggunaan)
 - [Alternatif Lain Untuk Android](#alternatif-lain-untuk-android)
 - [Setting DNS](#setting-dns)
@@ -112,7 +112,7 @@ Custom DNS untuk Android 9.0+ [Non-Root] contoh dari cara di atas
 ## <ins>Disclaimer</ins>
 
 <div align="left">
-   <h5>Pengguna bertanggung jawab atas keamanan perangkat pengguna sendiri, karma sendiri, dosa sendiri, atas tindakannya sendiri dan segala hal yang dapat melanggar hukum. Jika pengguna mengacaukan sesuatu atau melanggar hukum apa pun saat menggunakan proyek ini, itu adalah kesalahan pengguna.</h3>
+   <h5>Pengguna bertanggung jawab atas keamanan perangkat pengguna sendiri, karma sendiri, dosa sendiri, atas tindakannya sendiri dan segala hal yang dapat melanggar hukum. Jika pengguna mengacaukan sesuatu atau melanggar hukum apa pun saat menggunakan proyek ini, itu adalah kesalahan pengguna.</h5>
 </div>
 &nbsp;
 

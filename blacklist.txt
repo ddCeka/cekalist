@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 9 Dec 2026 22:32 (updated regularly)
+! Last modified: 13 Dec 2026 09:29 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -3088,6 +3088,8 @@
 0.0.0.0 cdn.assetcsn.site
 0.0.0.0 cdn.batmobi.net
 0.0.0.0 cdn.jampp.com
+0.0.0.0 cdn.warna-cloudinary.org
+0.0.0.0 cdn.warnamedia.club
 0.0.0.0 cdn4ads.com
 0.0.0.0 cdnappicons.appsflyer.com
 0.0.0.0 cdnasiaclub.com
@@ -3465,6 +3467,7 @@
 0.0.0.0 dc.di.atlas.samsung.com
 0.0.0.0 dc.dqa.samsung.com
 0.0.0.0 dc.oppomobile.com
+0.0.0.0 dc.reaveryreplan.com
 0.0.0.0 dcql777.com
 0.0.0.0 ddf88.org
 0.0.0.0 ddzmacau.com
@@ -6647,6 +6650,7 @@
 0.0.0.0 omni-ads.omni.news
 0.0.0.0 omnicasino.com
 0.0.0.0 on-line-backgammon.com
+0.0.0.0 onaudience.com
 0.0.0.0 onbling-casino.com
 0.0.0.0 onbling.com
 0.0.0.0 onclinic24.com
@@ -9606,6 +9610,7 @@
 0.0.0.0 xdrig.com
 0.0.0.0 xed02.com
 0.0.0.0 xed08.com
+0.0.0.0 xg.maidismsnackle.com
 0.0.0.0 xgdata.xoyo.games
 0.0.0.0 xh0000.com
 0.0.0.0 xh578.com

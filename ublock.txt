@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 12 Dec 2026 15:20 (updated regularly)
+! Last modified: 13 Dec 2026 09:30 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -9518,7 +9518,7 @@ animekompi.*###floatAdOverlay
 animekompi.*##+js(abort-on-property-write, MutationObserver)
 animekompi.*##.float-ad-overlay
 animekompi.*##.promo-grid
-animekompi.*,artisbokep.*,artisbokep.online,doujin.desu.xxx,filmnikmat.bar,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.bar,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
+animekompi.*,artisbokep.*,artisbokep.online,doujin.desu.xxx,filmnikmat.bar,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
 animekompi.*,komikcast.*,komikdewasa.*,kuronime.sbs##div[id^="teaser"]
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 animekompi.sbs##.ays-pb-modals
@@ -9647,6 +9647,12 @@ ayojatim.com,narasi.tv,novelgo.id,otospeedcar.com,paraedu.id,radarlombok.co.id##
 ayoqq.gif|$image
 azhan.co,mediahiburan.my##+js(acis, disableSelection, reEnable)
 babelhebat.com,balipolitika.com,barometerbali.com,beritamujizat.com,beritanasional.id,bisnisbanten.com,bogornetwork.com,bumntrack.co.id,dekade.id,detiksultra.com,dialognews.id,difanews.com,djawaranews.com,eljabar.com,elmitra95fm.com,gakorpan.com,gamingonphone.com,gempurnews.com,hasanah.id,infosumut.id,inilahjateng.com,inlens.id,jejaringpos.com,kabaraktualita.com,kabardesa.co.id,kanalntb.co,kapabar.com,kendarikini.com,kerincitime.co.id,kliksamarinda.com,koranprogresif.id,kronikkaltim.id,manuntungnews.com,matadewata.com,matakota.com,mediaberitalampung.co.id,metrobanten.co.id,mitraenamdua.com,muaraenimnews.com,muslimafiyah.com,newsurban.id,ntbsatu.com,pancarpos.com,pcnucilacap.com,pelitarakyat.com,potretmaluku.id,radarkarawang.id,radarmanadoonline.com,rakyatbicara.id,rumaysho.com,suarabhinneka.com,suaraislam.id,sumselmedia.com,topkonstruksi.com,upnews.id,wartabalionline.com,wartakotanews.id,wartausaha.com,zetizens.id##img[width="728"][height="91"]
+bacakomik.pics###floating-bottom-banner
+bacakomik.pics###native-teaser-grid
+bacakomik.pics##.bonus-btn
+bacakomik.pics##.chapter-banner
+bacakomik.pics##.mid-home-banner
+bacakomik.pics##.series-mid-banner
 bacakoran.co##.sidebnr-stick
 bacakoran.co##a[alt*="iklan" i]:has(> img)
 bacamanga.io##.bm-ad
@@ -9965,14 +9971,14 @@ bokepi.com##div:has(> a[href^="https://tuanmuda88baja.com/"]):style(display: non
 bokepinaja.com##.happy-footer-mobile
 bokepinaja.com##.simple-banner
 bokepinaja.com,dewaporn.*,video.pejuanglendir.site##.happy-sidebar
+bokepinaja.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
 bokepinaja.com,pojokan18.*,video.pejuanglendir.site##.happy-under-player-mobile
-bokepinaja.com,video.pejuanglendir.site##.happy-under-player
 bokepindo.*##.pos-bottom.widget-float
 bokepindo.*##.pos-top.widget-float
 bokepindo.*##.widget-float
 bokepindo21.*###popup
 bokepindo21.*,colflix.com###popupOverlay
-bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,kingbokep.media,videyindo.space##+js(nowoif)
+bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,kingbokep.media,morencius.com,videyindo.space##+js(nowoif)
 bokepvir.*###sticky-banner
 bokepvir.*###sticky-banner-footer
 bokepvir.*##.banner-place-footer
@@ -10058,8 +10064,8 @@ borobudurnews.com##aside .widget:has(> .adsbygoogle)
 borobudurnews.com,nekopencil.com##div[itemtype="https://schema.org/WPAdBlock"]:has(> script)
 boscinema21.asia,bosku21-1.help,dramaserial21.bar,filmonline.bar,indofilmdewasa.bar,newfilm21.hair,nontonfilmnikmat.bar,semikeren.site###fadeinbox
 boscinema21.asia,bosku21-1.help,dramaserial21.bar,filmonline.bar,indofilmdewasa.bar,newfilm21.hair,nontonfilmnikmat.bar,semikeren.site##a[target*="blank"]:has(> img)
-bosku21.help,sangetods.net##.active.adde_modal-overlay
-bosku21.help,sangetods.net##.adde_modal_detector-show.adde_modal_detector
+bosku21.help,lendirmania.com,sangetods.net##.active.adde_modal-overlay
+bosku21.help,lendirmania.com,sangetods.net##.adde_modal_detector-show.adde_modal_detector
 brainacademy.id##.banner-product
 brainacademy.id##:matches-path(/blog) .side-banner-desktop
 brainacademy.id##:matches-path(/blog) .side-banner-mobile
@@ -10266,6 +10272,7 @@ cnnindonesia.com##.detail_ads
 cnnindonesia.com##.inbetween_ads
 cnnindonesia.com##.mr3:has([id^="div-gpt-ad"])
 cnnindonesia.com##.relative.w-\[300px\].flex-none > center
+cnnindonesia.com##.social-open-menu
 cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
 cnnindonesia.com##article .picdetail > .inbetween:has(> amp-ad)
 cnnindonesia.com##body:style(padding-top: 0 !important;)
@@ -10491,9 +10498,9 @@ dicrotin.*##.bx_wrap
 dicrotin.*,kampungbokep.site,nokephub.*,pojokan69.com##+js(aopr, SGPB_POPUP_PARAMS)
 dicrotin.*,nokephub.*##+js(abort-on-property-read, SGPB_POPUP_PARAMS)
 dicrotin.fun##.bulletinwp-bulletin-item
-dicrotin.fun##.happy-section
-dicrotin.fun##.video-block-happy
-dicrotin.fun##.video-block-happy-absolute
+dicrotin.fun,lendirmania.com##.happy-section
+dicrotin.fun,lendirmania.com##.video-block-happy
+dicrotin.fun,lendirmania.com##.video-block-happy-absolute
 dictionary.cambridge.org##.am-default_moreslots
 dinaspajak.com###adsmabur
 disway.id,idgameware.com,nusantaratv.com##.ads-slot
@@ -11079,6 +11086,8 @@ i-jav.space##[href*="situsdepe4d"]
 i-jav.space##[href*="t.ly/depe4d"]
 i-jav.space,pemersatu.*##+js(aopw, document.body.innerHTML)
 iberita.com##[style="float:right; margin:7px 0 10px 10px;"] > small
+iceporn.com,iceporn.net##.drt-spot-bottom-box
+iceporn.com,iceporn.net##.drt-spot-box
 id.alongwalker.co##.ads_fullbox
 id.mashable.com##.topadv
 id.quora.com##.q-box:has(> .q-flex > .dom_annotate_google_ad)
@@ -11516,7 +11525,11 @@ juraganfilm.icu##.mfp-inline-holder.mfp-s-ready.mfp-container
 juraganfilm.icu##.mfp-ready.mfp-with-zoom.mfp-no-margins.mfp-img-mobile
 jurnalborneo.com##.elementor-widget-container > a:has(> img[loading="lazy"])
 jurnalfaktual.id##.ad-wrap
+jurnalfaktual.id##.elementor-widget-foxiz-ad-script
 jurnalfaktual.id##.f-slideup
+jurnalfaktual.id##.top-site-ad
+jurnalfaktual.id##.widget-ad-script
+jurnalfaktual.id##google_ads_iframe_test:style(display: block !important;)
 jurnalfaktual.id,kotakgame.com##+js(aopr, $.magnificPopup.open)
 jurnalisindonesia.id##.nkt__stick
 jurnalispost.online##img[width="796"][height="139"]
@@ -11566,9 +11579,9 @@ kaltimfolks.com##[class^="menuAdsDown_"]
 kaltimfolks.com##[class^="menuAdsUp_"]
 kampiunnews.com##img[width="1150"][height="600"]
 kampiunnews.com,otodiva.id,surabayaonline.co##.a-wrap
-kampungbokep.*##.happy-player-beside
 kampungbokep.*##.widget_media_image
 kampungbokep.*##div[id^="wp5hpr_"][id$="_overlay"]
+kampungbokep.*,lendirmania.com##.happy-player-beside
 kamusbahasaindonesia.org###rdbanner
 kanalbali.id##img[width="1024"][height="195"]
 kanalinspirasi.com##.widget .funds
@@ -11648,7 +11661,7 @@ kingbokep.*###floating-bottom, #float-bot
 kingbokep.*###floating-top, #float-top
 kingbokep.*##+js(acis, checkAdsStatus)
 kingbokep.*##[data-dgazzbdbfcbzagfz]
-kingbokep.*##[style^="height:"]:has(> img)
+kingbokep.*##[style^="height:"]:has(img)
 kingbokep.*##img[src*=".gif"]:not(div[class*="video"] > img)
 kingbokep.*##video[src*=".webm"]:not(div[class*="video"] > img)
 kingbokep.bio,kingbokep.one##+js(acis, checkAdsStatus)
@@ -11940,7 +11953,7 @@ kuronime.sbs##a[rel~="sponsored"]
 kuronime.sbs##aside[aria-label="Sponsor"]
 kuronime.sbs##div[id^="teaser"]
 kuronime.sbs##div[role="dialog"][aria-label="Sponsor"]
-kuronime.sbs,reborn.layarwibu.com##a[rel~="sponsored"]
+kuronime.sbs,pusatfilm21info.com,reborn.layarwibu.com##a[rel~="sponsored"]
 kutipan.co##.ad-wrap
 kutipan.co##[width="100%"][height="90"]
 kutipan.co##img[width="1600"][height="266"]
@@ -11997,6 +12010,9 @@ layarkaca21.*###fbanner
 layarkaca21.*###fbbanner
 layarkaca21.*###pbanner
 layarkaca21.*,lk21.org###hbanner
+layarwarna21.se###bannerplayer-wrap
+layarwarna21.se,sobatmov.xyz##.idmuvi-floatbanner
+layarwarna21.se,sobatmov.xyz##.idmuvi-topbanner-aftermenu
 layarxxi.*###top-banner-content
 lazone.id##.post-header-banner
 leeapk.com###antiAdBlock
@@ -12005,6 +12021,8 @@ legacynews.id##.mh-widget > .wp-block-image > figure > img
 legacynews.id##.mh-widget > .wp-block-image > img
 legacynews.id##img[width="750"][height="150"]
 lemaripojok.com##.widget:has(.widget-content > iframe)
+lendirmania.com###dclm_modal_content
+lendirmania.com###dclm_modal_screen
 lendirmania.com##.happy-section a:has(> img)
 lendirmania.com##.video-block-happy a:has(> img)
 lendirpedia.*,pascol.*##.teaser3
@@ -12188,6 +12206,7 @@ medcom.id##.footer_sticky_inside
 medcom.id##.leaderboard
 medcom.id##.mid_content div.box_7_ct:nth-of-type(4):style(margin-bottom:0!important;)
 medcom.id##.parallax_ads
+medcom.id##.right.floating-video
 medcom.id##.sticky_bottom:has([id*="div-gpt-ad-"])
 medcom.id##.widebanner.banner
 medcom.id##[id^="Ads_" i]
@@ -12986,6 +13005,7 @@ sekedus.com##body > .main-container > div:matches-css(position: fixed):has-text(
 sekedus.com##body > div:matches-css(position: fixed):has-text(/adblock/i)
 sekitarjambi.com##img[width="2048"][height="338"]
 semarangkota.com##a.thirstylink
+semikeren.site###filmoncereklam
 semprot.com##+js(abort-current-script, Math.random, arv_24)
 semprot.com##.jual_tetek
 semprot.com##.semprotnenenmontok_2
@@ -13084,8 +13104,6 @@ smartizen.my.id##.smart-ads-sidebar
 smartphoneku.com##.margin-right-40.left.pullquotes
 smartphoneku.com##div.ad-before
 sobatmov.xyz##.idmuvi-banner-aftercontent
-sobatmov.xyz##.idmuvi-floatbanner
-sobatmov.xyz##.idmuvi-topbanner-aftermenu
 softfamous.com##.container_ads
 sokuja.uk###OmgjLQi
 sokuja.uk###UeEwLuh
@@ -13462,18 +13480,22 @@ tvonenews.com###btt
 tvonenews.com##.giant-banner-container
 tvonenews.com##.slotiklan-320x100
 tvonenews.com,viva.co.id##.slotiklan-custom-desktop
+tvri.go.id##.p-5.shadow-black\/40.shadow-2xl.rounded-2xl.border-\[\#3091f4\]\/20.border.backdrop-blur-xl.bg-\[\#0a1f33\]\/95
 tvrijakartanews.com##.fix-ads
 tvrinews.com##.ad-wing
 tvrinews.com##.ad-wing-left.ad-wing
 tvrinews.com##.ad-wing-right.ad-wing
+tvrinews.com##.border-gray-100.border-b.bg-white.py-2.justify-center.flex
 tvrinews.com##.bottom_sticky-ads
 tvrinews.com##.breaking-news-popup
 tvrinews.com##.fixed.left-0
 tvrinews.com##.fixed.right-0
 tvrinews.com##.lg_ads
+tvrinews.com##.overflow-hidden.shadow-2xl.rounded-lg.text-white.bg-\[\#0a1628\].w-80.z-50.right-4.bottom-4.fixed
 tvrinews.com##.p-2.row
 tvrinews.com##.sidebar_right_ads
 tvrinews.com##[class*="bg-gray"]:has(> [class*="bg-gray"]:has-text(/adv/i))
+tvrinews.com##div.overflow-hidden.rounded-xl.bg-gray-100
 tvrinews.com##img[alt="Iklan"]
 ulamanusantaracenter.com##.site-ads-width
 ulasan.co##.inner-floatleft
@@ -14323,6 +14345,7 @@ zooba.id##.infeedads
 ||blokbojonegoro.com^*/banners/
 ||bloktuban.com^*/banners/
 ||bloombergtechnoz.com^*/banner/
+||bmadss.com^
 ||bmwpoker.$popup
 ||bnipoker.$image,third-party
 ||bnipoker.$popup
@@ -14471,6 +14494,8 @@ zooba.id##.infeedads
 ||cdn.detik.net.id/detik2/mobile/js/it.mobile.js$script
 ||cdn.kaskus.com/img/skin/*.gif$image
 ||cdn.teknolur.eu.org^$image,domain=kingbokep.media
+||cdn.warna-cloudinary.org^$third-party
+||cdn.warnamedia.club^$third-party
 ||cdn4ads.com^$third-party
 ||cdnasiaclub.$popup
 ||cdnasiaclub.com^$third-party
@@ -14528,6 +14553,7 @@ zooba.id##.infeedads
 ||coinvestasi.com^*_AdsPromo-$image
 ||collaborator.pro/images/referral/$3p
 ||colorfulculture.click^
+||colyoneabassin.com^
 ||comotin.com/wp-content/uploads/*.gif$image
 ||conan.id/wp-content/uploads/2018/*.gif$image
 ||coolhandpoker.com^$third-party
@@ -14590,6 +14616,7 @@ zooba.id##.infeedads
 ||data.masbulo.com^$third-party
 ||datukqq.$image,third-party
 ||dbl.id/img/banners/
+||dc.reaveryreplan.com^$third-party
 ||debridleech.com^
 ||decafeligiblyhad.com^$popup
 ||deepend.id^*/iklan-$image
@@ -15640,6 +15667,7 @@ zooba.id##.infeedads
 ||kokitogel.$image,third-party
 ||kokoqq.$image,third-party
 ||komikcast.*/wp-content/uploads/*.gif$image,~third-party
+||komikdoujin.com^
 ||komisiqq.$image,third-party
 ||komisiqq.$popup
 ||komopoker.$image,third-party
@@ -16204,6 +16232,7 @@ zooba.id##.infeedads
 ||omsakong.$image,third-party
 ||omsakong.$popup
 ||omsenang.$popup
+||onaudience.com^$third-party
 ||onclinic24.$image,third-party
 ||onclinic24.$popup
 ||onesbet.$image,third-party
@@ -17551,6 +17580,7 @@ zooba.id##.infeedads
 ||wsmwidget.mediaprimalabs.com^$domain=bharian.com.my|hmetro.com.my
 ||wwwsgopoker.$image,third-party
 ||wwwsgopoker.$popup
+||xg.maidismsnackle.com^$third-party
 ||xjudi.com^$third-party
 ||xuzor.com/wgfilm21/sponsor-$3p,media,redirect=noopmp4-1s
 ||xys*-jadwal.pages.dev/adblock.js

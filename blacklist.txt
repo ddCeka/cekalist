@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 13 Dec 2026 09:29 (updated regularly)
+! Last modified: 13 Dec 2026 22:09 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -4652,7 +4652,6 @@
 0.0.0.0 https-filtering-check.adtidy.org
 0.0.0.0 hubapi.my.id
 0.0.0.0 huge-odds.com
-0.0.0.0 hungry-exit.com
 0.0.0.0 huntfishbrag.store
 0.0.0.0 huntmad.com
 0.0.0.0 huttelkomsel18.com
@@ -9181,7 +9180,6 @@
 0.0.0.0 u-on.eu
 0.0.0.0 u16822.com
 0.0.0.0 u1win.com
-0.0.0.0 uadexchange.com
 0.0.0.0 uaid.vtwenty.com
 0.0.0.0 uangkusmart.com
 0.0.0.0 ub-xjp.vvbrd.com

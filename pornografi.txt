@@ -1,7 +1,7 @@
 ! Title: Cekalist pornografi
 ! Description: Host file anti situs pornografi
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 13 Dec 2026 09:30 (updated regularly)
+! Last modified: 14 Dec 2026 21:14 (updated regularly)
 
 0.0.0.0 00-44.net
 0.0.0.0 00.mn
@@ -35,6 +35,7 @@
 0.0.0.0 001londonescorts.com
 0.0.0.0 001mh.cc
 0.0.0.0 001ppp.com
+0.0.0.0 001qz.com
 0.0.0.0 001seks.com
 0.0.0.0 001sucai.com
 0.0.0.0 001xnxxdesitape.com
@@ -5405,6 +5406,7 @@
 0.0.0.0 311xd.com
 0.0.0.0 311xx.com
 0.0.0.0 311yu.com
+0.0.0.0 312657411.xyz
 0.0.0.0 312ee.com
 0.0.0.0 312gg.com
 0.0.0.0 312kk.com
@@ -18132,9 +18134,11 @@
 0.0.0.0 allgayteen.com
 0.0.0.0 allgayteenboys.com
 0.0.0.0 allgaytoons.com
+0.0.0.0 allgayvideos.click
 0.0.0.0 allgayvids.com
 0.0.0.0 allgayvod.com
 0.0.0.0 allgayxxx.cc
+0.0.0.0 allgayxxxmovies.click
 0.0.0.0 allgfpics.com
 0.0.0.0 allgirlannihilation.net
 0.0.0.0 allgirlmassage.com
@@ -35230,6 +35234,7 @@
 0.0.0.0 bokep.rest
 0.0.0.0 bokep.uno
 0.0.0.0 bokep.wiki
+0.0.0.0 bokep.ws
 0.0.0.0 bokep1.com
 0.0.0.0 bokep13.com
 0.0.0.0 bokep18.pro
@@ -41323,12 +41328,14 @@
 0.0.0.0 camwhores.one
 0.0.0.0 camwhores.online
 0.0.0.0 camwhores.place
+0.0.0.0 camwhores.productions
 0.0.0.0 camwhores.pub
 0.0.0.0 camwhores.red
 0.0.0.0 camwhores.rest
 0.0.0.0 camwhores.rip
 0.0.0.0 camwhores.ru.com
 0.0.0.0 camwhores.run
+0.0.0.0 camwhores.services
 0.0.0.0 camwhores.shop
 0.0.0.0 camwhores.show
 0.0.0.0 camwhores.social
@@ -41336,6 +41343,7 @@
 0.0.0.0 camwhores.stream
 0.0.0.0 camwhores.studio
 0.0.0.0 camwhores.sucks
+0.0.0.0 camwhores.support
 0.0.0.0 camwhores.tips
 0.0.0.0 camwhores.today
 0.0.0.0 camwhores.tools
@@ -41384,29 +41392,38 @@
 0.0.0.0 camwhoresbay.tv
 0.0.0.0 camwhoresbay.webcam
 0.0.0.0 camwhoresbay.wtf
+0.0.0.0 camwhorescasting.com
+0.0.0.0 camwhorescasting.tv
+0.0.0.0 camwhorescloud.biz
 0.0.0.0 camwhorescloud.com
 0.0.0.0 camwhorescloud.net
 0.0.0.0 camwhorescloud.org
 0.0.0.0 camwhorescloud.tv
 0.0.0.0 camwhoresex.com
+0.0.0.0 camwhoresgonewild.com
 0.0.0.0 camwhoreshd.com
 0.0.0.0 camwhoreshome.com
 0.0.0.0 camwhoreshouse.com
 0.0.0.0 camwhoreshq.com
 0.0.0.0 camwhoreshub.me
 0.0.0.0 camwhoreshub.tv
+0.0.0.0 camwhoresland.com
 0.0.0.0 camwhoreslive.tv
+0.0.0.0 camwhoreslive.wtf
 0.0.0.0 camwhoreslivesex.com
 0.0.0.0 camwhoresluts.com
+0.0.0.0 camwhorespeaks.com
 0.0.0.0 camwhoresplace.com
 0.0.0.0 camwhoresporn.tv
 0.0.0.0 camwhorespy.com
+0.0.0.0 camwhorestube.com
 0.0.0.0 camwhorestv.cc
 0.0.0.0 camwhorestv.co
 0.0.0.0 camwhorestv.com
 0.0.0.0 camwhorestv.live
 0.0.0.0 camwhorestv.org
 0.0.0.0 camwhorestv.tv
+0.0.0.0 camwhoresvideos.com
 0.0.0.0 camwhoresworld.com
 0.0.0.0 camwhorevids.com
 0.0.0.0 camwhorevidsmobile.com
@@ -48900,6 +48917,7 @@
 0.0.0.0 cumass.xyz
 0.0.0.0 cumaster.com
 0.0.0.0 cumbakery.com
+0.0.0.0 cumballs.com
 0.0.0.0 cumbanana.com
 0.0.0.0 cumbang.com
 0.0.0.0 cumbeach.com
@@ -82087,6 +82105,7 @@
 0.0.0.0 goonadatenow.com
 0.0.0.0 goonblins.com
 0.0.0.0 goonbuds.com
+0.0.0.0 goonbuds.live
 0.0.0.0 goondesi.co
 0.0.0.0 gooner.biz
 0.0.0.0 gooners.tv
@@ -83936,6 +83955,7 @@
 0.0.0.0 gz75dj.com
 0.0.0.0 gz88fb.com
 0.0.0.0 gz998.com
+0.0.0.0 gzaishang.com
 0.0.0.0 gzalc.com
 0.0.0.0 gzashj.com
 0.0.0.0 gzbosd.com
@@ -85637,6 +85657,7 @@
 0.0.0.0 haykakan.love
 0.0.0.0 hayleex.com
 0.0.0.0 hayleex.nl
+0.0.0.0 hayleexx.com
 0.0.0.0 hayleyssecrets.com
 0.0.0.0 haylinkgame.com
 0.0.0.0 haymanaescort.com
@@ -88966,6 +88987,7 @@
 0.0.0.0 hlwxxx.cc
 0.0.0.0 hlwyk.wiki
 0.0.0.0 hlxhm.com
+0.0.0.0 hlyw.cc
 0.0.0.0 hlznltv.com
 0.0.0.0 hlzxxx.wiki
 0.0.0.0 hm0007.com
@@ -90239,6 +90261,7 @@
 0.0.0.0 hot-india.com
 0.0.0.0 hot-indian-pussy.com
 0.0.0.0 hot-japanporn.com
+0.0.0.0 hot-japanvideos.com
 0.0.0.0 hot-ladyboy-sex.com
 0.0.0.0 hot-ladyboy.com
 0.0.0.0 hot-ladys.net
@@ -90940,6 +90963,7 @@
 0.0.0.0 hothornymoms.com
 0.0.0.0 hothothot.pro
 0.0.0.0 hothouse.com
+0.0.0.0 hothouselive.com
 0.0.0.0 hothousewivessexcams.com
 0.0.0.0 hothunkmovies.com
 0.0.0.0 hothyderabadescort.com
@@ -90974,6 +90998,7 @@
 0.0.0.0 hotixxx.net
 0.0.0.0 hotjapaneseescorts.com
 0.0.0.0 hotjapanesexxx.com
+0.0.0.0 hotjapansexvideos.click
 0.0.0.0 hotjavporn.com
 0.0.0.0 hotjavpornstars.com
 0.0.0.0 hotjepang.icu
@@ -91126,6 +91151,7 @@
 0.0.0.0 hotmilfs.org
 0.0.0.0 hotmilfs.pics
 0.0.0.0 hotmilfs69.com
+0.0.0.0 hotmilfsex.click
 0.0.0.0 hotmilfsexpics.com
 0.0.0.0 hotmilfsextube.com
 0.0.0.0 hotmilfsexvideos.com
@@ -102585,6 +102611,7 @@
 0.0.0.0 kamport.ru
 0.0.0.0 kampusbokep.com
 0.0.0.0 kamrad.su
+0.0.0.0 kams.live
 0.0.0.0 kams2.com
 0.0.0.0 kams4club.com
 0.0.0.0 kamsex.hu
@@ -103153,6 +103180,7 @@
 0.0.0.0 kcamlive.com
 0.0.0.0 kcams.net
 0.0.0.0 kcams.org
+0.0.0.0 kcamtv.com
 0.0.0.0 kcao.net
 0.0.0.0 kcgxefag.cc
 0.0.0.0 kckc9.com
@@ -123768,6 +123796,7 @@
 0.0.0.0 mrnudist.com
 0.0.0.0 mro-b.com
 0.0.0.0 mroow.com
+0.0.0.0 mrou.cc
 0.0.0.0 mrparlor.com
 0.0.0.0 mrpay9pornn.com
 0.0.0.0 mrpeepers.net
@@ -124692,6 +124721,7 @@
 0.0.0.0 my-teen-boobs.info
 0.0.0.0 my-wife-exposed.com
 0.0.0.0 my-wife-sex.com
+0.0.0.0 my-x.site
 0.0.0.0 my-xxx.cloud
 0.0.0.0 my-xxx.com
 0.0.0.0 my-xxxmovies.com
@@ -129303,6 +129333,7 @@
 0.0.0.0 niceporn.me
 0.0.0.0 niceporn.ru
 0.0.0.0 niceporn.tv
+0.0.0.0 nicepornbox.click
 0.0.0.0 nicepornmovies.click
 0.0.0.0 nicepornosites.top
 0.0.0.0 nicepornphotos.com
@@ -129352,6 +129383,7 @@
 0.0.0.0 nicewhitepussy.com
 0.0.0.0 nicexgirl.com
 0.0.0.0 nicexxx.click
+0.0.0.0 nicexxxfilms.click
 0.0.0.0 nicexxxtube.com
 0.0.0.0 nicexxxvideos.click
 0.0.0.0 nicexxxvideos.xyz
@@ -134339,7 +134371,9 @@
 0.0.0.0 onlyfansfreeaccounts.de
 0.0.0.0 onlyfansfreetrials.com
 0.0.0.0 onlyfansfuck.com
+0.0.0.0 onlyfansgratis.mx
 0.0.0.0 onlyfansheaven.com
+0.0.0.0 onlyfanshots.com
 0.0.0.0 onlyfanskit.com
 0.0.0.0 onlyfansleak.vip
 0.0.0.0 onlyfansleaked.de

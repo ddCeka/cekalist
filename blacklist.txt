@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 13 Dec 2026 22:09 (updated regularly)
+! Last modified: 15 Dec 2026 22:19 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -2464,6 +2464,7 @@
 0.0.0.0 bluesq.com
 0.0.0.0 bluewaffle.biz
 0.0.0.0 bluewaffle.com
+0.0.0.0 bmbg.web.id
 0.0.0.0 bmcshopping.com
 0.0.0.0 bmepainolympics2.com
 0.0.0.0 bmnet-ads.com
@@ -7274,6 +7275,7 @@
 0.0.0.0 prolapseman.com
 0.0.0.0 promo-images.ttpsdk.info
 0.0.0.0 promo-murah.com
+0.0.0.0 promo.psvgamestudio.com
 0.0.0.0 promobagus.com
 0.0.0.0 promobetwin188.com
 0.0.0.0 promodewa.com
@@ -9750,6 +9752,7 @@
 0.0.0.0 zt2013.com
 0.0.0.0 ztevents.zaloapp.com
 0.0.0.0 zunjue88.com
+0.0.0.0 zxclan.com
 0.0.0.0 zxphiz.tech
 0.0.0.0 zzhengre.com
 0.0.0.0 zzun88.com

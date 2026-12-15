@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 15 Dec 2026 10:59 (updated regularly)
+! Last modified: 15 Dec 2026 22:19 (updated regularly)
 
 0.0.0.0 0-ilxrc-w285.p9bckp.sbs
 0.0.0.0 0-lix-a8sbqnxt.d1cdej.top
@@ -118,7 +118,6 @@
 0.0.0.0 0chlnkvip.shop
 0.0.0.0 0e03e3eb99.nxcli.io
 0.0.0.0 0e37e6ed-727f-469f-8fd4-4e262b9cdc59.s3.us-west-2.amazonaws.com
-0.0.0.0 0e86kc.atoms.world
 0.0.0.0 0ferta08921.sbs
 0.0.0.0 0ferta289761.cfd
 0.0.0.0 0ferta8612313.sbs
@@ -137,7 +136,6 @@
 0.0.0.0 0i1vct.turpayaliprime.com
 0.0.0.0 0i1x-zs2f.y4cfcc.sbs
 0.0.0.0 0i31xint-xo67.tg4eje.casa
-0.0.0.0 0i3n894u-dpwyvwoituy1.edgeone.dev
 0.0.0.0 0i4lx-modbd4w.h4ctni.qpon
 0.0.0.0 0iiox-app-4p85.il5zsw.top
 0.0.0.0 0ilxmodka96.o4llzg.sbs
@@ -425,7 +423,6 @@
 0.0.0.0 19vierundachtzig.com
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
-0.0.0.0 1f2t2yty.rest
 0.0.0.0 1tv.com
 0.0.0.0 1tv.ru
 0.0.0.0 1wvfp73huh.ufs.sh
@@ -766,7 +763,9 @@
 0.0.0.0 allegrolokalnie.esmart-oferta.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
+0.0.0.0 allegrolokalnie.id812dn23yf327239fbsd.sbs
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
+0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 0.0.0.0 allegrolokalnie.lokalna-ofeta56438769712.shop
 0.0.0.0 allegrolokalnie.oferta-21147874.cfd
 0.0.0.0 allegrolokalnie.oferta0409394245332.cfd
@@ -786,6 +785,7 @@
 0.0.0.0 allendostmen.com
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 allianceofindigenousnations.org
+0.0.0.0 allmediasuppliesinc.com
 0.0.0.0 allnewspipeline.com
 0.0.0.0 allropeaccess.com
 0.0.0.0 allscripturebaptist.com
@@ -922,6 +922,7 @@
 0.0.0.0 app-analytics-v2.snapchat.com
 0.0.0.0 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 0.0.0.0 app.appzcvb.com
+0.0.0.0 appfor88.org
 0.0.0.0 appliedscholastics.org
 0.0.0.0 appliedscholasticsonline.com
 0.0.0.0 applovin.com
@@ -944,7 +945,6 @@
 0.0.0.0 archived.moe
 0.0.0.0 archiveofsins.com
 0.0.0.0 ardguisser.com
-0.0.0.0 aregicide.com
 0.0.0.0 areyouasleep.com
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
@@ -956,7 +956,6 @@
 0.0.0.0 aroostooknews.com
 0.0.0.0 arutzshevatuzarapost.substack.com
 0.0.0.0 arvobrief.com
-0.0.0.0 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
 0.0.0.0 asamericanasapplepie.org
 0.0.0.0 ascensionwithearth.com
 0.0.0.0 asheepnomore.net
@@ -1079,6 +1078,7 @@
 0.0.0.0 beginningandend.com
 0.0.0.0 beinverontrade.com
 0.0.0.0 belaaz.com
+0.0.0.0 belloneparneve-ai.live
 0.0.0.0 belstat.nl
 0.0.0.0 benmeammin.store
 0.0.0.0 bennyjohnson.com
@@ -1135,6 +1135,7 @@
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
 0.0.0.0 bitnera-ai.com
+0.0.0.0 bittomorena.pro
 0.0.0.0 bixbyguide.com
 0.0.0.0 bizographics.com
 0.0.0.0 bizpacreview.com
@@ -1204,6 +1205,7 @@
 0.0.0.0 boulderleader.com
 0.0.0.0 bounceexchange.com
 0.0.0.0 boundingintocomics.com
+0.0.0.0 bov-signin.web.app
 0.0.0.0 bowlinggreentoday.com
 0.0.0.0 boxcast.tv
 0.0.0.0 boyervalleynews.com
@@ -1228,6 +1230,7 @@
 0.0.0.0 breggin.com
 0.0.0.0 breitbart.com
 0.0.0.0 brelzunki.net
+0.0.0.0 bremasor.com
 0.0.0.0 brevardsun.com
 0.0.0.0 briannacorporation.com
 0.0.0.0 briarwood.org
@@ -1441,7 +1444,6 @@
 0.0.0.0 chippewavalleytimes.com
 0.0.0.0 chiptune.com
 0.0.0.0 chivukuvuku.com
-0.0.0.0 chmiwgge.shop
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chocolate.news
 0.0.0.0 choosing-him.blogspot.com
@@ -1494,7 +1496,6 @@
 0.0.0.0 cleanmypc.com
 0.0.0.0 cleanwater.news
 0.0.0.0 clearbird.org
-0.0.0.0 cleartrackautoglass.net
 0.0.0.0 clearwisdom.net
 0.0.0.0 clermonttimes.com
 0.0.0.0 clevelandreporter.com
@@ -1522,7 +1523,6 @@
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 clubdetiroelpicarcho.com
-0.0.0.0 cmd-autenticar-govpt.online
 0.0.0.0 cmir.mx
 0.0.0.0 cn.unionlever.com
 0.0.0.0 cnews.fr
@@ -2316,6 +2316,7 @@
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio2-ea6.sbs
+0.0.0.0 fisio9-in8.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fiveareaguide.com
@@ -2485,7 +2486,6 @@
 0.0.0.0 gaenterprises.in
 0.0.0.0 gaia.com
 0.0.0.0 galacticconnection.com
-0.0.0.0 galaxplaza.com
 0.0.0.0 galeri3.arkitera.com
 0.0.0.0 galerisenimutiara.com
 0.0.0.0 galesburgreporter.com
@@ -2888,6 +2888,7 @@
 0.0.0.0 infowarriorsofnorway.com
 0.0.0.0 infowars.com
 0.0.0.0 infowars.net
+0.0.0.0 ingegdisgr.online
 0.0.0.0 ingredients.news
 0.0.0.0 inmobi.com
 0.0.0.0 inner-active.com
@@ -3271,6 +3272,7 @@
 0.0.0.0 linktarget.com
 0.0.0.0 linncountyguide.com
 0.0.0.0 lionelmedia.com
+0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 litchfieldhillstoday.com
 0.0.0.0 literallyunbelievable.org
@@ -3459,7 +3461,6 @@
 0.0.0.0 mercedtimes.com
 0.0.0.0 mercertimes.com
 0.0.0.0 mercola.com
-0.0.0.0 mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev
 0.0.0.0 merequartz.com
 0.0.0.0 merrimackvalleynews.com
 0.0.0.0 mersped.mycpanel.rs
@@ -3602,6 +3603,7 @@
 0.0.0.0 msgulfnews.com
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 msnbc.website
+0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 mtbusinessdaily.com
 0.0.0.0 mtenterprisetoday.com
 0.0.0.0 mtpleasantguide.com
@@ -3757,6 +3759,7 @@
 0.0.0.0 newenergyreport.com
 0.0.0.0 newisconsinnews.com
 0.0.0.0 newkey.co.kr
+0.0.0.0 newly2-sequi23.cfd
 0.0.0.0 newly6-dolore89.cfd
 0.0.0.0 newnet.qsrch.com
 0.0.0.0 newobserveronline.com
@@ -4073,6 +4076,7 @@
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-577125.lat
 0.0.0.0 olx.pi-off858158512.lat
+0.0.0.0 olx.pl-23467asdgyui.sbs
 0.0.0.0 olx.pl-438392.sbs
 0.0.0.0 olx.pl-numerbiletu92930.sbs
 0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
@@ -4214,7 +4218,6 @@
 0.0.0.0 paulcraigroberts.org
 0.0.0.0 paulingrassia.substack.com
 0.0.0.0 pay.aqiu6.com
-0.0.0.0 payemoda.com
 0.0.0.0 pbterra.com
 0.0.0.0 pcgamingwiki-com.translate.goog
 0.0.0.0 pcgamingwiki.com
@@ -4247,6 +4250,7 @@
 0.0.0.0 perfectaudience.com
 0.0.0.0 perfiliate.com
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
+0.0.0.0 perluheumi.store
 0.0.0.0 perrystone.org
 0.0.0.0 persecutes.com
 0.0.0.0 personalfinance-guard.live
@@ -4270,6 +4274,7 @@
 0.0.0.0 physics.news
 0.0.0.0 pi-news.net
 0.0.0.0 pi-ofeta874231.sbs
+0.0.0.0 pi-zamowienie135135.cfd
 0.0.0.0 pictureurl.com
 0.0.0.0 piercetoday.com
 0.0.0.0 pinaltoday.com
@@ -4348,6 +4353,7 @@
 0.0.0.0 popupnation.com
 0.0.0.0 popuptraffic.com
 0.0.0.0 portagetimes.com
+0.0.0.0 portal-gerentepj.online
 0.0.0.0 portbitsolution.com
 0.0.0.0 portlandcourant.com
 0.0.0.0 portlandmainenews.com
@@ -4464,6 +4470,7 @@
 0.0.0.0 quantserve.com
 0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
+0.0.0.0 quantum-rise.pro
 0.0.0.0 quartercrusade.com
 0.0.0.0 querdenken-711.de
 0.0.0.0 questioningcovid.com
@@ -4614,7 +4621,6 @@
 0.0.0.0 rheddh.com
 0.0.0.0 rhythmone.com
 0.0.0.0 ria.ru
-0.0.0.0 riadarfin-dpv9rk3ezc36.edgeone.dev
 0.0.0.0 riafan.ru
 0.0.0.0 ribusinessdaily.com
 0.0.0.0 richardpan.news
@@ -4636,6 +4642,7 @@
 0.0.0.0 rinf.com
 0.0.0.0 ringgolddecaturnews.com
 0.0.0.0 ringrchitc.store
+0.0.0.0 riparano.com
 0.0.0.0 ripostelaique.com
 0.0.0.0 risk.news
 0.0.0.0 ritualsonline.shop
@@ -4659,6 +4666,7 @@
 0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-executr.com
 0.0.0.0 robodashtron.site
+0.0.0.0 robotechbsb-dpv6dhakxpnv.edgeone.dev
 0.0.0.0 robotics.news
 0.0.0.0 robotrefinery.com
 0.0.0.0 robots.news
@@ -4989,6 +4997,7 @@
 0.0.0.0 slaynews.com
 0.0.0.0 slctimes.com
 0.0.0.0 slender.news
+0.0.0.0 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 0.0.0.0 sloreporter.com
 0.0.0.0 smart-ai-pl.com
 0.0.0.0 smart-data-systems.com
@@ -5140,6 +5149,7 @@
 0.0.0.0 spectator.com.au
 0.0.0.0 spectator.org
 0.0.0.0 spectator.us
+0.0.0.0 spectertrades.net
 0.0.0.0 speedupmypc.com
 0.0.0.0 speisa.com
 0.0.0.0 spellingthoughts.com
@@ -5280,7 +5290,6 @@
 0.0.0.0 superfoods.news
 0.0.0.0 supersonicads.com
 0.0.0.0 supertop100.com
-0.0.0.0 supocemu.blog
 0.0.0.0 supplementsreport.com
 0.0.0.0 support.clz.kr
 0.0.0.0 supportamericanhero.com
@@ -5662,7 +5671,6 @@
 0.0.0.0 trendcounter.com
 0.0.0.0 trendingpoliticsnews.com
 0.0.0.0 trendingviews.co
-0.0.0.0 trendyolinc.com
 0.0.0.0 trenqorforge.shop
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
@@ -5912,6 +5920,7 @@
 0.0.0.0 vine-linen.com
 0.0.0.0 vinted.120029hdf.xyz
 0.0.0.0 vinted.etnie-okazje6271392.shop
+0.0.0.0 vinted.id-tbdh4kf9.rest
 0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pi-oferta8975127.lat
@@ -6042,7 +6051,6 @@
 0.0.0.0 webcounter.cz
 0.0.0.0 webcounter.goweb.de
 0.0.0.0 webertimes.com
-0.0.0.0 webmagnetmarketing.com
 0.0.0.0 websdwersfidufsdposfl.site
 0.0.0.0 websenorllc.com
 0.0.0.0 webseoanalytics.com
@@ -6053,6 +6061,7 @@
 0.0.0.0 wegrowcoaching.com
 0.0.0.0 wehrbedarf.de
 0.0.0.0 wehrvergabe.de
+0.0.0.0 weird-sapphire-41bic7al-dpdig9iwrf2e.edgeone.dev
 0.0.0.0 weirdsciencenews.com
 0.0.0.0 wellversedworld.org
 0.0.0.0 wellversedworld.podbean.com
@@ -6370,6 +6379,7 @@
 0.0.0.0 www.libertyvideos.com
 0.0.0.0 www.lifezette.com
 0.0.0.0 www.liftable.com
+0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.lushforlife.com
 0.0.0.0 www.ly-facebook.blogspot.com
 0.0.0.0 www.mercola.com
@@ -6512,7 +6522,6 @@
 0.0.0.0 xenonclient.com
 0.0.0.0 xertive.com
 0.0.0.0 xfer.micasoft.co
-0.0.0.0 xfmobile-mail.weebly.com
 0.0.0.0 xiaozzz.oss-me-east-1.aliyuncs.com
 0.0.0.0 xinhuanet.com
 0.0.0.0 xiti.com

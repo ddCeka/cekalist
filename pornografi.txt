@@ -1,7 +1,7 @@
 ! Title: Cekalist pornografi
 ! Description: Host file anti situs pornografi
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 15 Dec 2026 10:59 (updated regularly)
+! Last modified: 15 Dec 2026 22:19 (updated regularly)
 
 0.0.0.0 00-44.net
 0.0.0.0 00.mn
@@ -18618,6 +18618,7 @@
 0.0.0.0 alltrans.tube
 0.0.0.0 alltube.online
 0.0.0.0 alltwinksgallery.com
+0.0.0.0 alltwinkxxxvideos.click
 0.0.0.0 allunitconverters.com
 0.0.0.0 allupskirts.com
 0.0.0.0 alluracentre.com
@@ -37816,6 +37817,7 @@
 0.0.0.0 brutelos.com
 0.0.0.0 bruthasinc.com
 0.0.0.0 brwnpytj.cc
+0.0.0.0 brwnyxxx.com
 0.0.0.0 brwrmrx.xyz
 0.0.0.0 bryanockert.com
 0.0.0.0 bryansk-dd.com
@@ -51913,6 +51915,7 @@
 0.0.0.0 denizlirehberim.com
 0.0.0.0 denizliyirmi.net
 0.0.0.0 denkenurandich.com
+0.0.0.0 denmaoh.com
 0.0.0.0 denmarksexdoll.top
 0.0.0.0 denmarksexshop.com
 0.0.0.0 denmo.tv
@@ -64450,6 +64453,7 @@
 0.0.0.0 f-freunde.ch
 0.0.0.0 f-guides.com
 0.0.0.0 f-kagayaki.com
+0.0.0.0 f-opera.com
 0.0.0.0 f-static-cdn.com
 0.0.0.0 f-tan.jp
 0.0.0.0 f0.pics
@@ -65862,6 +65866,7 @@
 0.0.0.0 fapnadocams.com
 0.0.0.0 fapnadolive.com
 0.0.0.0 fapnazad.com
+0.0.0.0 fapnazad.online
 0.0.0.0 fapnchill.com
 0.0.0.0 fapnest.qzz.io
 0.0.0.0 fapnfuck.com
@@ -66617,6 +66622,7 @@
 0.0.0.0 felinesescort.com
 0.0.0.0 felipeensaios.com.br
 0.0.0.0 felishiablackonblackcrime.com
+0.0.0.0 felixporn.com
 0.0.0.0 felixtheworm.com
 0.0.0.0 fellatio-japan.net
 0.0.0.0 fellatio.gallery
@@ -69561,6 +69567,7 @@
 0.0.0.0 fiterotic.com
 0.0.0.0 fitfucker.com
 0.0.0.0 fitgirlporn.com
+0.0.0.0 fithotties.com
 0.0.0.0 fitmaturetube.com
 0.0.0.0 fitnakedgirls.com
 0.0.0.0 fitnakedguys.com
@@ -69588,6 +69595,7 @@
 0.0.0.0 fitting-room.com
 0.0.0.0 fitting-room.rocks
 0.0.0.0 fittor.org
+0.0.0.0 fittor24.com
 0.0.0.0 fitxxxsandy.net
 0.0.0.0 fitxxxvideos.com
 0.0.0.0 fityoungmales.com
@@ -74338,6 +74346,7 @@
 0.0.0.0 fuckfriend.org
 0.0.0.0 fuckfriends.org
 0.0.0.0 fuckfuck.net
+0.0.0.0 fuckfuckfuckx.com
 0.0.0.0 fuckfun.com
 0.0.0.0 fuckfuns.com
 0.0.0.0 fuckfuq.com
@@ -88257,6 +88266,7 @@
 0.0.0.0 hevia.ro
 0.0.0.0 hewotv.cc
 0.0.0.0 hewxbdrd.cc
+0.0.0.0 hexedmedia.com
 0.0.0.0 hexumov.cc
 0.0.0.0 hexxx18landdsta.shop
 0.0.0.0 hey-chat.com
@@ -91972,6 +91982,7 @@
 0.0.0.0 hotwifetaylorleigh.com
 0.0.0.0 hotwifetube.com
 0.0.0.0 hotwifex.com
+0.0.0.0 hotwifexxx.app
 0.0.0.0 hotwifexxx.com
 0.0.0.0 hotwives.cc
 0.0.0.0 hotwivesandgirlfriends.com
@@ -101120,6 +101131,7 @@
 0.0.0.0 jnsexshop.com.br
 0.0.0.0 jnstong.com
 0.0.0.0 jnsujie.com
+0.0.0.0 jnsutong.com
 0.0.0.0 jnu2004p.com
 0.0.0.0 jnwzhy.com
 0.0.0.0 jnxthw.com
@@ -124099,6 +124111,7 @@
 0.0.0.0 msf-usa.com
 0.0.0.0 msfellatiomasterxxx.com
 0.0.0.0 msfemdom.com
+0.0.0.0 msfreya.co.uk
 0.0.0.0 msg-080.com
 0.0.0.0 msg-123.com
 0.0.0.0 msg-168.com
@@ -136883,7 +136896,9 @@
 0.0.0.0 pasteleria-erotica.com
 0.0.0.0 pastelgoddess.com
 0.0.0.0 pastic.ru
+0.0.0.0 pastisibiza.com
 0.0.0.0 pasukankakek.fun
+0.0.0.0 pat.com
 0.0.0.0 patap.org.ua
 0.0.0.0 patches.net
 0.0.0.0 path-ways.eu
@@ -147453,6 +147468,7 @@
 0.0.0.0 pornozvezde.net
 0.0.0.0 pornozvideos.com
 0.0.0.0 pornp.info
+0.0.0.0 pornpablo.com
 0.0.0.0 pornpac.com
 0.0.0.0 pornpack.shop
 0.0.0.0 pornpackr.com
@@ -176927,6 +176943,7 @@
 0.0.0.0 shopthimau.com
 0.0.0.0 shopthoaman.com
 0.0.0.0 shoptinhyeu.org
+0.0.0.0 shoptour.co.uk
 0.0.0.0 shoptoy69.com
 0.0.0.0 shoptraicam.com
 0.0.0.0 shopvelvetbox.com

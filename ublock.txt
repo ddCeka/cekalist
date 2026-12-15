@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 13 Dec 2026 22:09 (updated regularly)
+! Last modified: 15 Dec 2026 22:19 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -9550,11 +9550,11 @@ apkmody.io###above-the-fold-ad
 arahnews.com,bisnisnews.com,businesstoday.id,ekbisindonesia.com,ekonominews.com,fokussiber.com,haibisnis.com,halloidn.com,hallopresiden.com,haloagro.com,harianekonomi.com,harianinvestor.com,heisport.com,infoekbis.com,infokumkm.com,infoseru.com,infotelko.com,infoups.com,jatimraya.com,kilasnews.com,kontenberita.com,lingkarin.com,mediaagri.com,nusraraya.com,pangannews.com,sawitpost.com##img[width="1024"][height="119"]
 arahpandang.com##.ads--stick-parent
 arahpandang.com##.ads--stick-parent-250px
-areakomik.com###float-ads
 areakomik.com##.komik-card.native-ad-slot
 areakomik.com##.lin-ad-img
 areakomik.com##.lin-header-ad-container
 areakomik.com##.lin-native-item.lin-ad-link
+areakomik.com,komikdoujin.com###float-ads
 arenagadget.id##.parallaxindetail
 arenalte.com##.super_leaderboard_ads
 arenalte.com,kuatbaca.com,laduni.id,lentera24.com,pedomanbengkulu.com,salampapua.com,telusur.co.id##.advertisement
@@ -10451,7 +10451,9 @@ detik.com##.teads-player
 detik.com##.top_banner_bar
 detik.com##body > div:matches-css(min-height: 150px):has(> center > [id^="div-gpt-ad-"])
 detik.com##body > div[id^="div-gpt-ad-"]
+detik.com##body { padding-top: 0px !important; }
 detik.com##body.hasBillboard:style(padding-top:0 !important;)
+detik.com##detik-stream
 detik.com##div:matches-css(width: 300px):matches-css(min-height:250px):has(script)
 detik.com##div:matches-css(width: 970px):matches-css(height: 250px):has(center > [id^="div-gpt-ad-"])
 detik.com##div[data-ads]
@@ -11824,6 +11826,7 @@ kompasiana.com##.align-center.floatingWrap
 kompasiana.com##.banner-center
 kompasiana.com##.banner-mgid
 kompasiana.com##.banner-top
+kompasiana.com##.infoTooltip__backdrop--visible.infoTooltip__backdrop
 kompasiana.com,modifikasi.com##.banner-top
 kompasiana.com,sonora.id##.banner
 kompasiana.com,tribunnews.com##.popupbb-overlay
@@ -12130,6 +12133,7 @@ mamikos.com###footer_stickyexp
 mamikos.com##.room-list__card:has(.rc-photo__icon--promo)
 mamikos.com##[class$="-item__room"]:has(.rc-photo__icon--promo)
 mamikos.com##[data-testid="miniKostRoomCard"]:has(.rc-photo__icon--promo)
+mamsflix.my.id##+js(aost, document.createElement, /runBreak|runAd/)
 manaberita.com##.ads-fix
 manadobaswara.com##.manado-widget
 mandalikapost.com##.widget-content:has(> center > a > img)
@@ -12552,9 +12556,12 @@ okezone.com##.iframe-banner:remove()
 okezone.com##.rc-ad-300x250
 okezone.com##.skyscrapper
 okezone.com##.sponsored-belt468x60
+okezone.com##.sticky-backtop
 okezone.com##.title-ads
 okezone.com##.title-ads-mega
+okezone.com##.to-top
 okezone.com##[id^="div-gpt-ad-"]:upward(.center-paralax)
+okezone.com##body > * { margin-top: 0px !important; }
 olx.co.id###baxter-ads-details-bottom
 olx.co.id###baxter-ads-details-left
 olx.co.id###baxter-ads-details-middle
@@ -14330,6 +14337,7 @@ zooba.id##.infeedads
 ||bloktuban.com^*/banners/
 ||bloombergtechnoz.com^*/banner/
 ||bmadss.com^
+||bmbg.web.id^$third-party
 ||bmwpoker.$popup
 ||bnipoker.$image,third-party
 ||bnipoker.$popup
@@ -15643,7 +15651,7 @@ zooba.id##.infeedads
 ||kokitogel.$image,third-party
 ||kokoqq.$image,third-party
 ||komikcast.*/wp-content/uploads/*.gif$image,~third-party
-||komikdoujin.com^
+||komikdoujin.com^$third-party
 ||komisiqq.$image,third-party
 ||komisiqq.$popup
 ||komopoker.$image,third-party
@@ -17590,6 +17598,7 @@ zooba.id##.infeedads
 ||zonautara.com^*/banner-$image
 ||zonawin.$image,third-party
 ||zonawin.$popup
+||zxclan.com^$third-party
 ||zynga365.$image,third-party
 ||zyngaqq.$image,third-party
 ||zzuolmapj.com^$popup

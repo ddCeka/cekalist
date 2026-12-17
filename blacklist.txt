@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 15 Dec 2026 22:19 (updated regularly)
+! Last modified: 17 Dec 2026 14:17 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -3643,6 +3643,7 @@
 0.0.0.0 downloadshi.b-cdn.net
 0.0.0.0 doxxbet.com
 0.0.0.0 doyankiu.com
+0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 dpbet.com
 0.0.0.0 dragate-in-dc.heytapmobile.com
 0.0.0.0 dragate.dc.oppomobile.com
@@ -3896,6 +3897,7 @@
 0.0.0.0 everypoker.com
 0.0.0.0 eviltracker.net
 0.0.0.0 evt.mxplay.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 ewalletcasinobonus.com
 0.0.0.0 ewetot.com
 0.0.0.0 ex-ample.org,from=ex-ample.com
@@ -5705,6 +5707,7 @@
 0.0.0.0 log.down61.com
 0.0.0.0 log.dramaboxdb.com
 0.0.0.0 log.easy39.com
+0.0.0.0 log.elementagames.com
 0.0.0.0 log.espn.com
 0.0.0.0 log.estand.jp
 0.0.0.0 log.eufylife.com

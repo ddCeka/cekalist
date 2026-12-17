@@ -1,7 +1,7 @@
 ! Title: Cekalist pornografi
 ! Description: Host file anti situs pornografi
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 16 Dec 2026 15:46 (updated regularly)
+! Last modified: 17 Dec 2026 14:17 (updated regularly)
 
 0.0.0.0 00-44.net
 0.0.0.0 00.mn
@@ -20881,6 +20881,7 @@
 0.0.0.0 ananasike.com
 0.0.0.0 anandaescorts.com
 0.0.0.0 ananlive.com
+0.0.0.0 ananokami.com
 0.0.0.0 anantstore.com
 0.0.0.0 anany.info
 0.0.0.0 ananyabasu.net
@@ -52220,6 +52221,7 @@
 0.0.0.0 desipapasex.pro
 0.0.0.0 desiporn.best
 0.0.0.0 desiporn.click
+0.0.0.0 desiporn.com.co
 0.0.0.0 desiporn.fans
 0.0.0.0 desiporn.it.com
 0.0.0.0 desiporn.kim
@@ -52328,6 +52330,7 @@
 0.0.0.0 desisekasi.com
 0.0.0.0 desisex.cc
 0.0.0.0 desisex.click
+0.0.0.0 desisex.cloud
 0.0.0.0 desisex.it.com
 0.0.0.0 desisex.kim
 0.0.0.0 desisex.one
@@ -82195,6 +82198,7 @@
 0.0.0.0 goodmorningsex.com
 0.0.0.0 goodmpeg.com
 0.0.0.0 goodmuz.com
+0.0.0.0 goodnans.com
 0.0.0.0 goodnight.io
 0.0.0.0 goodnightsex.com
 0.0.0.0 goodnudegirls.com
@@ -162212,6 +162216,7 @@
 0.0.0.0 sejiedaohang.com
 0.0.0.0 sejiejie.site
 0.0.0.0 sejiu03.click
+0.0.0.0 sejiu770.click
 0.0.0.0 sejogasexshop.com.br
 0.0.0.0 sejuai.com
 0.0.0.0 sekaikomik.icu

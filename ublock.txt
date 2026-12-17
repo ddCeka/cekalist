@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 15 Dec 2026 22:19 (updated regularly)
+! Last modified: 18 Dec 2026 02:56 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -9196,7 +9196,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 103.70.114.35,109.234.34.246,193.142.147.230,layardrama21.*#@#.idmuvi-topbanner-aftermenu
 11.shinigami.asia,shinigami.mx##.bg-base-bg.bottom-0.px-16.fixed.left-0.w-screen.lg:hidden.z-\[201\]:has-text(/Sekarang kamu gak perlu login untuk membaca chapter\./)
 11.shinigami.asia,shinigami.mx##.bg-base-bg.p-24.fixed.top-100.left-0.w-full.z-\[208\]:has-text(/Sekarang kamu gak perlu login untuk membaca chapter\./)
-123av.com,anichin.moe,anichin.top,bokepindo69.*,brobokep.org,cosmicscans.*,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,westmanga.*##+js(nowoif)
+123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
 180.*,chugoku-np.co.jp##.social
 18subindo.com##.banner-float
 18subindo.com##.banner-float-left
@@ -9515,7 +9515,7 @@ animekompi.*###floatAdOverlay
 animekompi.*##+js(abort-on-property-write, MutationObserver)
 animekompi.*##.float-ad-overlay
 animekompi.*##.promo-grid
-animekompi.*,artisbokep.*,artisbokep.online,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
+animekompi.*,artisbokep.*,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
 animekompi.*,komikcast.*,komikdewasa.*,kuronime.sbs##div[id^="teaser"]
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 animekompi.sbs##.ays-pb-modals
@@ -9975,7 +9975,6 @@ bokepindo.*##.pos-top.widget-float
 bokepindo.*##.widget-float
 bokepindo21.*###popup
 bokepindo21.*,colflix.com###popupOverlay
-bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,morencius.com,videyindo.space##+js(nowoif)
 bokepvir.*###sticky-banner
 bokepvir.*###sticky-banner-footer
 bokepvir.*##.banner-place-footer
@@ -10533,7 +10532,6 @@ doroni.me,emitennews.com##ins.adsbygoogle
 doujin.desu.xxx##+js(aeld, contextmenu)
 doujin.desu.xxx##.partner-slot-frame
 doujin.desu.xxx##[href^="https://klik.best/"]
-doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
 doujin.desu.xxx,igo.desu.xxx##[href^="https://klik.top/"]
 doujin.desu.xxx,igo.desu.xxx##img[src*="pic.desu.xxx/content/banner/"]
 doujindesu.tv##a[href][target="_blank"] > img
@@ -13744,13 +13742,11 @@ zooba.id##.infeedads
 ||99poker.$image,third-party
 ||9bet.$image,third-party
 ||9eb10b7a3d04a.com^$popup,third-party
-||a-ads.com^$third-party,domain=mirrorkomik.info
 ||abgqq.$image,third-party
 ||abgqq.$popup
 ||abgqq88.$image,third-party
 ||abgqqnew.$image,third-party
 ||aboutsemarang.id^*/iklan-$image
-||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
 ||accesstrade.co.id^$third-party
 ||acehekspres.com/files/sewaan/
 ||acehportal.com^*/banners/
@@ -13762,7 +13758,6 @@ zooba.id##.infeedads
 ||acmbet.$popup
 ||acquaintjokinglyscoring.com^
 ||acquaintjokinglyscoring.com^$popup
-||acrossexterminatorfoggy.com^$third-party
 ||actionpoker.com^$third-party
 ||ad-loupe.com^$third-party
 ||adainfo.id^*/web-banner-
@@ -14228,7 +14223,6 @@ zooba.id##.infeedads
 ||beliqq.$image,third-party
 ||beliqq.$popup
 ||belitogel.com^$third-party
-||bellsgirdles.com^$third-party
 ||bendera-bet.$image,third-party
 ||benderabet.$image,third-party
 ||benderapoker.$image,third-party
@@ -14345,7 +14339,6 @@ zooba.id##.infeedads
 ||bogorchannel.id^*/iklan-$image
 ||bogordaily.net^*-banner-$image
 ||bogordaily.net^*/banner-$image
-||boingbroggle.qpon^$third-party
 ||bojo.rajatravel.online^$third-party
 ||bokep.work/*.gif
 ||bola168.$image,third-party
@@ -14487,7 +14480,6 @@ zooba.id##.infeedads
 ||cdn.kaskus.com/img/skin/*.gif$image
 ||cdn.warna-cloudinary.org^$third-party
 ||cdn.warnamedia.club^$third-party
-||cdn4ads.com^$third-party
 ||cdnasiaclub.$popup
 ||cdnasiaclub.com^$third-party
 ||cdnfgo.xyz/wp-content/uploads/*.gif|$domain=komiktap.info
@@ -14688,7 +14680,6 @@ zooba.id##.infeedads
 ||dinastybet.$popup
 ||dinastybet88.$image,third-party
 ||dirastore.com/delikwp/wp-content/uploads/$3p,image
-||directyp.org^$third-party
 ||dirmanews.com^*/iklan-
 ||diskonqq.$image,third-party
 ||diskusiwebhosting.com/adx/
@@ -14753,7 +14744,6 @@ zooba.id##.infeedads
 ||dreamers.id/img_ads/
 ||driverhugoverblown.com^
 ||ds3.aws-ec2.com/static/ads/$image
-||dtscout.com^$third-party
 ||duapoker.$image,third-party
 ||duapoker.$popup
 ||dufanqq.$image,third-party
@@ -14868,7 +14858,6 @@ zooba.id##.infeedads
 ||formulabisnis.$popup
 ||forumiklan.com^$third-party
 ||fotografer.net^*/ads/
-||fozekikikiminu.com^$third-party
 ||franchiseglobal.com/images/banners/
 ||fulahunslack.com^$third-party
 ||fullbet.$image,third-party
@@ -14951,7 +14940,6 @@ zooba.id##.infeedads
 ||globalbusiness.id^*/banner-$image
 ||globalriau.com/photo/banner-$image
 ||gnfi.net/gnfi/uploads/banners/$3p
-||go.greentrafsa.com/smartpop/
 ||go88sbo.$image,third-party
 ||gobengkulu.com^*/banner-
 ||gohbet.$image,third-party
@@ -14978,7 +14966,6 @@ zooba.id##.infeedads
 ||goriau.com/assets/imgbank/*/ads-$image
 ||goshort.info^$all,domain=jepangbasah.com|jepangkawai.com|jepangmaniak.com|jepangmantap.com
 ||gosulsel.com^*/banner-$image
-||greentrafsa.com^$third-party
 ||gudangbanner.com^$third-party
 ||gudangmovies21.*/wp-content/uploads/*.gif$image
 ||gudangpoker.$image,third-party
@@ -15440,7 +15427,6 @@ zooba.id##.infeedads
 ||jpbet.$image,third-party
 ||jppoker.$image,third-party
 ||jppoker.$popup
-||jsc.mgid.com^$third-party
 ||jtogel.com^$third-party
 ||jtvmadiun.com/wp-content/uploads/*/promo-
 ||juara855.$image,third-party
@@ -15500,9 +15486,8 @@ zooba.id##.infeedads
 ||juditogel.$image,third-party
 ||juditogelaman.$image,third-party
 ||juditogelonline.$image,third-party
+||juicyads.com^$domain=bokepi.com|kurakura21.net
 ||juicyads.com^$third-party
-||juicyads.com^,domain=bokepi.com
-||juicyads.com^,domain=kurakura21.net
 ||juragan21.*/wp-content/uploads/*.gif$image
 ||jurnalbengkulu.com^*/banner_
 ||jurnalbengkulu.com^*/promo_
@@ -16346,7 +16331,6 @@ zooba.id##.infeedads
 ||pialabet.$image,third-party
 ||pialaqq.$image,third-party
 ||pialasports.$image,third-party
-||pic.desu.xxx/content/banner/$image
 ||pijarnews.com^*/banner-
 ||pilar.id^*/banner-$image
 ||pilar.id^*/iklan-$image
@@ -16869,7 +16853,6 @@ zooba.id##.infeedads
 ||serbupoker.$image,third-party
 ||sergaplampung.com^*/banner-$image
 ||serunonton.*/wp-content/uploads/*.gif$image
-||servedby.mgid.com^$third-party
 ||serverx16.online/hls/
 ||serverx16.online/hls/$media,redirect=noopmp4-1s
 ||serverx16.online/hls/$media,rewrite=abp-resource:blank-mp4,domain=simontokx.tv

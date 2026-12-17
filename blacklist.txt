@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 17 Dec 2026 14:17 (updated regularly)
+! Last modified: 18 Dec 2026 02:56 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -390,7 +390,6 @@
 0.0.0.0 acmbet.com
 0.0.0.0 acmbet.net
 0.0.0.0 acquaintjokinglyscoring.com
-0.0.0.0 acrossexterminatorfoggy.com
 0.0.0.0 actionpoker.com
 0.0.0.0 activator-kmspico.net
 0.0.0.0 activators.pro
@@ -1607,6 +1606,7 @@
 0.0.0.0 api.fusepowered.com
 0.0.0.0 api.gameanalytics.com
 0.0.0.0 api.gimbal.com
+0.0.0.0 api.haobird.site
 0.0.0.0 api.itpub.cloud
 0.0.0.0 api.kickoffo.site
 0.0.0.0 api.learnings.ai
@@ -2114,7 +2114,6 @@
 0.0.0.0 belanja99elektro.com
 0.0.0.0 belitogel.com
 0.0.0.0 bellaads.com
-0.0.0.0 bellsgirdles.com
 0.0.0.0 benderapoker.net
 0.0.0.0 benidormbingo.com
 0.0.0.0 bepolite.eu
@@ -2464,6 +2463,7 @@
 0.0.0.0 bluesq.com
 0.0.0.0 bluewaffle.biz
 0.0.0.0 bluewaffle.com
+0.0.0.0 bmadss.com
 0.0.0.0 bmbg.web.id
 0.0.0.0 bmcshopping.com
 0.0.0.0 bmepainolympics2.com
@@ -2477,7 +2477,6 @@
 0.0.0.0 bodog88.net
 0.0.0.0 bodog888.com
 0.0.0.0 boi.netai.net
-0.0.0.0 boingbroggle.qpon
 0.0.0.0 bojo.rajatravel.online
 0.0.0.0 bojue06.com
 0.0.0.0 bojue09.com
@@ -3091,7 +3090,6 @@
 0.0.0.0 cdn.jampp.com
 0.0.0.0 cdn.warna-cloudinary.org
 0.0.0.0 cdn.warnamedia.club
-0.0.0.0 cdn4ads.com
 0.0.0.0 cdnappicons.appsflyer.com
 0.0.0.0 cdnasiaclub.com
 0.0.0.0 cdnfgo.xyz
@@ -3256,6 +3254,7 @@
 0.0.0.0 colosseumcasino.com
 0.0.0.0 coltpoker.com
 0.0.0.0 colusacasino.com
+0.0.0.0 colyoneabassin.com
 0.0.0.0 combinacionganadora.com
 0.0.0.0 combo-bets.com
 0.0.0.0 come2vc.com
@@ -3565,7 +3564,6 @@
 0.0.0.0 dinastyshop.com
 0.0.0.0 direct-collect.dy-api.com
 0.0.0.0 direct-collect.dy-api.eu
-0.0.0.0 directyp.org
 0.0.0.0 dirgaelektroshop.com
 0.0.0.0 dirty2.com
 0.0.0.0 dispatcher.upmc.uc.cn
@@ -3654,6 +3652,7 @@
 0.0.0.0 dream777.info
 0.0.0.0 dream777.org
 0.0.0.0 drewpickles.com
+0.0.0.0 driverhugoverblown.com
 0.0.0.0 droppingodds.com
 0.0.0.0 ds3222.com
 0.0.0.0 ds3666.com
@@ -3666,7 +3665,6 @@
 0.0.0.0 dt.beyla.site
 0.0.0.0 dtcollect.newsbang.com
 0.0.0.0 dts-log.anker.com
-0.0.0.0 dtscout.com
 0.0.0.0 dualstack-cgicol.amap.com
 0.0.0.0 dualstack-collection.rong-edge.com
 0.0.0.0 dualstack-logs.amap.com
@@ -4048,7 +4046,6 @@
 0.0.0.0 fourseven.byethost
 0.0.0.0 foxgambling.com
 0.0.0.0 foxycasino.com
-0.0.0.0 fozekikikiminu.com
 0.0.0.0 fp-it.fengkongcloud.com
 0.0.0.0 fp-sa-it.fengkongcloud.com
 0.0.0.0 fpconfig.net
@@ -4366,7 +4363,6 @@
 0.0.0.0 grandparker.com
 0.0.0.0 gratiscasinochips.com
 0.0.0.0 greatwork.info
-0.0.0.0 greentrafsa.com
 0.0.0.0 grendelektronik.com
 0.0.0.0 griyaobatkuat.com
 0.0.0.0 griyasuntikputihweb.id
@@ -5173,7 +5169,6 @@
 0.0.0.0 jqk666.com
 0.0.0.0 jr9988.com
 0.0.0.0 js8666.com
-0.0.0.0 jsc.mgid.com
 0.0.0.0 jshbet.com
 0.0.0.0 jsj1000.com
 0.0.0.0 jslottery.com
@@ -6165,6 +6160,7 @@
 0.0.0.0 mesiniklan.andipublisher.com
 0.0.0.0 message-hub-svc.usw2.cordial.com
 0.0.0.0 mestresdopoker.com
+0.0.0.0 meta.rtb.hurelax.com
 0.0.0.0 metamx.com
 0.0.0.0 metok.sys.miui.com
 0.0.0.0 metrics-cbslocal-com.cdn.ampproject.org
@@ -7902,7 +7898,6 @@
 0.0.0.0 serbada.com
 0.0.0.0 serbapromo.com
 0.0.0.0 servebom.com
-0.0.0.0 servedby.mgid.com
 0.0.0.0 servedby.o2.co.uk
 0.0.0.0 serveraddr.service.kugou.com
 0.0.0.0 serverx16.online
@@ -9462,6 +9457,7 @@
 0.0.0.0 wespoker.com
 0.0.0.0 west.bidtellect.com
 0.0.0.0 wg87vip.bet
+0.0.0.0 whalpacceded.com
 0.0.0.0 wheelingisland.com
 0.0.0.0 whelmlegge.com
 0.0.0.0 wheretobet.com

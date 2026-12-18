@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 18 Dec 2026 02:56 (updated regularly)
+! Last modified: 18 Dec 2026 21:48 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -1989,7 +1989,6 @@
 ##[alt="iklan-horizontal-home-1"]
 ##[app=addtoany]:not(html,body,:empty)
 ##[aria-label*="iklan_header" i]
-##[class*="google-anno"]:style(display: none !important;)
 ##[class*="ikln-" i]
 ##[class*="oduu-html-id"]
 ##[class*=share-toolbar]:not(html,body,[class*=body i],[id*=body i],[class*=content i],[id*=content i],[class*=has-share-toolbar])
@@ -5465,7 +5464,6 @@
 ##[href^="https://yukclick.me/terbit21"]
 ##[href^="https://zetapoker99.com"]
 ##[href^="https://zeuspkv.com"]
-##[id*="google-anno"]:style(display: none !important;)
 ##[id^="adsic728x90"]
 ##[socialshare]:not(html,body,:empty)
 ##[title="7METER" i]
@@ -9194,8 +9192,6 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 100kpj.com,indosport.com##.sticky-bottom
 100kpj.com,tvonenews.com##.sticky-bottom
 103.70.114.35,109.234.34.246,193.142.147.230,layardrama21.*#@#.idmuvi-topbanner-aftermenu
-11.shinigami.asia,shinigami.mx##.bg-base-bg.bottom-0.px-16.fixed.left-0.w-screen.lg:hidden.z-\[201\]:has-text(/Sekarang kamu gak perlu login untuk membaca chapter\./)
-11.shinigami.asia,shinigami.mx##.bg-base-bg.p-24.fixed.top-100.left-0.w-full.z-\[208\]:has-text(/Sekarang kamu gak perlu login untuk membaca chapter\./)
 123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
 180.*,chugoku-np.co.jp##.social
 18subindo.com##.banner-float
@@ -9820,6 +9816,7 @@ beritasatu.com,cnnindonesia.com,detik.com###billboard
 beritasatu.com,investor.id##.underlay-ad-text-box
 beritasatu.com,investor.id,jakartaglobe.id###megabillboard
 beritasatu.com,investor.id,jakartaglobe.id##div:matches-css(text-align: center):has-text(/adv/i)
+beritasatu.com,investor.id,jakartaglobe.id#?#div:matches-css(text-align: center):has-text(/adv/i)
 beritasatu.com,jakartaglobe.id###billboard
 beritasatu.com,jakartaglobe.id##.underlay-ad
 beritasiber.com##.ads-parallax
@@ -10308,7 +10305,8 @@ cosmicscans.*##.floating-ad--center
 cosmicscans.*##.floating-ad__frame
 cosmicscans.*##.floating-ad__inner
 cosmicscans.*##.floating-ad__script
-cosmicscans.*##html, body:style(overflow: auto!important; position: unset!important;)
+cosmicscans.*##body:style(overflow: auto!important; position: unset!important;)
+cosmicscans.*##html:style(overflow: auto!important; position: unset!important;)
 cosmicscans.to##a[target*="blank"]:has(> img)
 cosmicscans.to##html, body:style(overflow: auto!important; position: unset!important;)
 cosmopolitan.co.id##.content-ad-banner
@@ -10450,8 +10448,8 @@ detik.com##.teads-player
 detik.com##.top_banner_bar
 detik.com##body > div:matches-css(min-height: 150px):has(> center > [id^="div-gpt-ad-"])
 detik.com##body > div[id^="div-gpt-ad-"]
-detik.com##body { padding-top: 0px !important; }
 detik.com##body.hasBillboard:style(padding-top:0 !important;)
+detik.com##body:style(padding-top: 0px !important;)
 detik.com##detik-stream
 detik.com##div:matches-css(width: 300px):matches-css(min-height:250px):has(script)
 detik.com##div:matches-css(width: 970px):matches-css(height: 250px):has(center > [id^="div-gpt-ad-"])
@@ -10886,6 +10884,7 @@ grid.id##.relative.below_photo
 grid.id##.skin_ads
 grid.id##.title__default
 grid.id##.top_banner-wrapper
+grid.id#?#*:matches-css-before(content: "advertisement")
 grid.id,gridoto.com##.kgnowGate.video-box-wrap
 grid.id,gridpop.id###bottom-banner
 grid.id,gridpop.id##.giant_1-wrapper.relative
@@ -11466,7 +11465,6 @@ jeniusplay.com##.pppppup
 jepangbasah.com,jepangkawai.com,jepangmaniak.com,jepangmantap.com##a[href*=".com/ads/"]
 jepangbasah.com,jepangkawai.com,jepangmaniak.com,jepangmantap.com##a[href*=".com/advertise"]
 jepangbasah.com,jepangkawai.com,jepangmaniak.com,jepangmantap.com##a[href*=".com/pasang-iklan/"]
-jepangkawai.com,jepangmaniak.com,jepangmantap.com##a.group.block.relative.w-full.aspect-\[8\/1\].rounded-xl.overflow-hidden.shadow-sm.border.border-slate-200.hover:border-brandgreen.transition.bg-slate-900
 jepretnews.com##.mg-widget > figure > figure > img
 jepretnews.com,kabengga.id,warta-nusantara.com##.mg-widget > figure > img
 jobstreet.com.my##[data-automation$="-ads"]
@@ -11793,7 +11791,6 @@ kompas.com##div:has( > #gpt-passback)
 kompas.com,kompas.tv,sonora.id##.kgnw-middle-ready.kgnw-middle
 kompas.com,kompasiana.com,sonora.id##.osmplaceonsite.ads-partner-wrap
 kompas.com,tribunnews.com##iframe[title="3rd party ad content"]
-kompas.id##.flex.justify-center.lg\\:px-8.my-6
 kompas.id##.mb-8.pb-8.border-blue-10.border-b-2
 kompas.id##.relative:has(> [id^="div-gpt-ad-"])
 kompas.id##.w-full.hidden.lg\:flex.bg-grey-10.justify-center.py-3
@@ -11903,13 +11900,11 @@ kumparan.com##[data-qa-id*="banner"]
 kumparan.com##[data-qa-id*="mobile-article-page-"]:has-text(/adv/i)
 kumparan.com##[data-qa-id*="sticky-bottom-ads"]
 kumparan.com##[data-qa-id="desktop-article-page-below-images"]:has(> div > span:has-text(/adv/i))
-kumparan.com##[data-qa-id="desktop-article-page-below-images"]:has(span:has-text(/ADVERTISEMENT/i))
 kumparan.com##[data-qa-id="left-skyscrapper-ads"]
 kumparan.com##[data-qa-id="mobile-article-page-billboard-1"]
 kumparan.com##[data-qa-id="right-skyscrapper-ads"]
 kumparan.com##[data-qa-id^="desktop-article-page-billboard-"]
 kumparan.com##[data-qa-id^="desktop-article-page-inline-"]:has(> div > span:has-text(/adv/i))
-kumparan.com##[data-qa-id^="desktop-article-page-inline-"]:has(span:has-text(/ADVERTISEMENT/i))
 kumparan.com##[data-qa-id^="desktop-sidebar-banner-"]
 kumparan.com##[data-qa-id^="left-skyscrapper-ads"]
 kumparan.com##[data-qa-id^="right-skyscrapper-ads"]
@@ -11917,6 +11912,8 @@ kumparan.com##button[data-qa-id="close"]
 kumparan.com##div[class*="ModalContent"]
 kumparan.com##div[class*="ModalOverlay"]
 kumparan.com##div[class*="Modalweb__"]
+kumparan.com#?#[data-qa-id="desktop-article-page-below-images"]:has(span:has-text(/ADVERTISEMENT/i))
+kumparan.com#?#[data-qa-id^="desktop-article-page-inline-"]:has(span:has-text(/ADVERTISEMENT/i))
 kuninganmass.com##.zox-side-widget > figure > img
 kuotareguler.com##.entry-content > .code-block
 kurakura21.net##body > div:has(a[href^="https://chpadblock.com"], img[src*="chp-ads-block-detector"])
@@ -12114,8 +12111,8 @@ majalahnabawi.com##img[height="1024"][width="768"]
 majalahparlemen.com##.widget:has(.hotwp-widget-title:has-text(/iklan/i) + .textwidget > img)
 makassar.tribunnews.com###div-Right-MediumRectangle-3
 malangterkini.id##.banner.section
-malangterkini.id##div:has(> font[size="1"]:has-text(Advertisement))
 malangterkini.id##table[style="background-color:#e5e5e5"]
+malangterkini.id#?#div:has(> font[size="1"]:has-text(Advertisement))
 malaysiagazette.com##img[alt*="banner" i]
 malaysiakini.com##.h-\[250px\]
 malaysiakini.com##.h-\[250px\]:has(> div[style="max-height:250px"])
@@ -12173,8 +12170,8 @@ marketeers.com##.w-\[300px\]
 marketeers.com##article [class^="bg-gray-"]:has-text(/adv/i)
 marketeers.com##div:has(> iframe[src^="https://ads.marketeers.com"])
 matadewata.com##img[width="727"][height="338"]
-matamata.com###div-ad-center_belt:upward(1)
 matamata.com##.content div:matches-css(position: relative):matches-css(min-height: 100px)
+matamata.com#?##div-ad-center_belt:upward(1)
 matanusantara.com##.widget:has(img[id$="_img"])
 matapena.co##.google-auto-placed
 matapria.cam###floating-top-banner
@@ -12389,7 +12386,6 @@ narasi.tv###props_placement_before_populer_advertorial
 narasi.tv##.before\:content-\[\'Advertisement\'\]
 narasi.tv##.bottom-sticky-ads
 narasi.tv##.container.justify-center:has(> .font-roboto:has-text(/adv/i))
-narasi.tv##.cursor-pointer.ml-auto.w-fit.bg-\[\#e3e3e3\].justify-center.items-center.flex.right-2.top-2.absolute > .h-4.w-4.icon
 narasi.tv##.fixed.bottom-0
 narasi.tv##.max-xl\:hidden.top-24.fixed.z-10
 narasi.tv##.mb-4.bg-\[\#e3e3e3\]
@@ -12559,7 +12555,6 @@ okezone.com##.title-ads
 okezone.com##.title-ads-mega
 okezone.com##.to-top
 okezone.com##[id^="div-gpt-ad-"]:upward(.center-paralax)
-okezone.com##body > * { margin-top: 0px !important; }
 olx.co.id###baxter-ads-details-bottom
 olx.co.id###baxter-ads-details-left
 olx.co.id###baxter-ads-details-middle
@@ -12746,7 +12741,6 @@ podjav.tv##.banner-card-inner
 podjav.tv##.player-banner-ads-top
 podjav.tv##.sidebar-box:has(> div[data-banner-id])
 pojokan18.*##.code-block
-pojoksatu.id###1548268_PojokSatu_Interstitial
 pojoksatu.id###gpt-passback-p5
 pojoksatu.id##.ads__sticky__bottom
 pojoksatu.id##.sticky_bottom
@@ -13623,8 +13617,6 @@ yasir252.com##a#download-link[rel]
 yasir252.com##a.tombol-link[href][target][rel]
 yasir252.com##div.label-link-btn
 yourdictionary.com##.advertising-container
-yummy.co.id###IDN_InFeed1:upward(1)
-yummy.co.id###IDN_InFeed2:upward(1)
 yummy.co.id###IDN_SkinLeft:upward(1)
 yummy.co.id###IDN_SkinRight:upward(1)
 yummy.co.id###idn_ads_bottom_sticky
@@ -13639,6 +13631,8 @@ yummy.co.id##.css-bs33cg
 yummy.co.id##.css-fjjeok
 yummy.co.id##div:has(> button:has-text(/tutup/i)):has-text(/SCROLL UNTUK MELANJUTKAN MEMBACA/i)
 yummy.co.id##div:matches-css(align-items: center):has-text(/adv/i)
+yummy.co.id#?##IDN_InFeed1:upward(1)
+yummy.co.id#?##IDN_InFeed2:upward(1)
 zalora.co.id##div.wp-block-image
 zetizens.id##.widget:has(> .stream-item-widget-content > a > img)
 zonabola.com###aside img[width="300"][height="250"]
@@ -13966,7 +13960,8 @@ zooba.id##.infeedads
 ||animekompi.sbs/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=animekompi.sbs
 ||animeku.*/public/vid/huskypres.mp4$media
 ||animeku.org/public/vid/$media,redirect=noopmp4-1s
-||animeku.org/public/vid/$media,rewrite=abp-resource:blank-mp4,domain=kuronime.*
+||animeku.org/public/vid/$media,redirect=noopmp4-1s,domain=kuronime.sbs|kuronime.vip
+||animeku.org/public/vid/$media,rewrite=abp-resource:blank-mp4,domain=kuronime.sbs|kuronime.vip
 ||animexin.*/wp-content/uploads/*.gif$image,~third-party
 ||anoboy.watch/img/*.gif$image,domain=anoboy.watch
 ||anteroaceh.com/files/sewaan/$image
@@ -14022,7 +14017,8 @@ zooba.id##.infeedads
 ||asia88bet.$image,third-party
 ||asia88bet.$popup
 ||asia9sports.com/wp-content/uploads/$3p,media,redirect=noopmp4-1s
-||asia9sports.com/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,third-party,domain=idlixku.*
+||asia9sports.com/wp-content/uploads/$media,redirect=noopmp4-1s,third-party,domain=idlixku.com
+||asia9sports.com/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=idlixku.com
 ||asiabandar.$image,third-party
 ||asiabandarkiu.$image,third-party
 ||asiabandarkiu.$popup
@@ -14669,7 +14665,8 @@ zooba.id##.infeedads
 ||dharapos.com^*/iklan-$image
 ||dialognews.id^*/banner-$image
 ||diamondtoto.$image,third-party
-||dicrotin.sbs/*.mp4$media,rewrite=abp-resource:blank-mp4,domain=dicrotin.*
+||dicrotin.sbs/*.mp4$media,redirect=noopmp4-1s,domain=dicrotin.cfd|dicrotin.com|dicrotin.fun|dicrotin.info|dicrotin.space|dicrotin.store
+||dicrotin.sbs/*.mp4$media,rewrite=abp-resource:blank-mp4,domain=dicrotin.cfd|dicrotin.com|dicrotin.fun|dicrotin.info|dicrotin.space|dicrotin.store
 ||digiads.co.id^$third-party
 ||digitaloceanspaces.com/nokephub/$media,redirect=noopmp4-1s
 ||digitaloceanspaces.com/nokephub/$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
@@ -15795,9 +15792,10 @@ zooba.id##.infeedads
 ||lk21static.buzz/iframe/content2.php$frame
 ||lobbyqq.$image,third-party
 ||lobyqq.$image,third-party
-||lockerimage.com^$all
+||lockerimage.com^$third-party
 ||lockerimage.com^*.mp4$3p,media,redirect=noopmp4-1s
-||lockerimage.com^*.mp4$media,rewrite=abp-resource:blank-mp4,third-party,domain=kampungbokep.*
+||lockerimage.com^*.mp4$media,redirect=noopmp4-1s,third-party,domain=kampungbokep.com|kampungbokep.site
+||lockerimage.com^*.mp4$media,rewrite=abp-resource:blank-mp4,domain=kampungbokep.com|kampungbokep.site
 ||lockerimage.com^*/banner-$3p
 ||lockerimage.com^*/banner-$third-party
 ||login.ashk7.com^$third-party

@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 19 Dec 2026 17:40 (updated regularly)
+! Last modified: 20 Dec 2026 14:37 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -2986,6 +2986,7 @@
 ##[href="https://pedu.li/banjar"]
 ##[href="https://pedu.li/pwn"]
 ##[href="https://qira.io/gentong99official"]
+##[href="https://qoolink.co/linkpastigacor"]
 ##[href="https://rebrand.ly/303reg"]
 ##[href="https://rebrand.ly/368Gudangmovies"]
 ##[href="https://rebrand.ly/368rebahin"]
@@ -9200,7 +9201,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 18subindo.com##.banner-rotate-wrap
 18subindo.com##.request-warning-bubble
 18subindo.com##a[href^="https://tinyurl.com/"]
-18subindo.com,agenbokep.*,bandarbokep.*,blunderviral.cfd,bokepbox.*,bokepi.com,bokepindo.*,bokepindo21.*,bokepjilbab.*,bokepking.tokyo,bokepvir.*,cctvbokep.*,duniabokep.*,filmnikmat.*,filmnikmattv1.*,gocrot.me,gocrot.org,igo-bokep.*,igobokep.*,javindo.*,javlendirqu.*,javsubindo.*,kelasmalam.net,kesiangan.com,malayporntube.net,minioppai.org,myhdjav.me,ngentub.cc,ngocoks.com,nokephub.*,nontonbokep.*,nontonhentai.net,nontonhentai.org,pojokan69.com,pukihot.*,rumahperjaka.*,seponghub.*,sibokepjepang.*##a[target*="blank"]:has(img)
+18subindo.com,agenbokep.*,bandarbokep.*,blunderviral.cfd,bokepbox.*,bokepi.com,bokepindo.*,bokepindo21.*,bokepjilbab.*,bokepking.tokyo,bokepvir.*,cctvbokep.*,duniabokep.*,filmnikmat.*,filmnikmattv1.*,gocrot.me,gocrot.org,igo-bokep.*,igobokep.*,javindo.*,javlendirqu.*,javsubindo.*,kelasmalam.net,kesiangan.com,klikbokep.com,malayporntube.net,minioppai.org,myhdjav.me,ngentub.cc,ngentube.net,ngocoks.com,nokephub.*,nontonbokep.*,nontonhentai.net,nontonhentai.org,pojokan69.com,pukihot.*,rumahperjaka.*,seponghub.*,sibokepjepang.*##a[target*="blank"]:has(img)
 193.142.147.230,5.253.86.213,ainzscans.net,jenismac.com##+js(noeval-if, /chp_?ad/)
 198.105.112.22###fb-fanbox
 1tulah.com,acehpost.id,agaranews.com,atjehterkini.id,bangsaku.co,baranewsaceh.co,berandainformasimedia.com,berandatimur.com,bicarasurabaya.com,bomindonesia.com,bulenonnews.com,buletintv9.com,detikindonesia.co.id,detikzone.id,eksposisi.com,fanews.id,galeripapua.com,gerbangpatriot.com,goodnews.co.id,harianindonesia.com,harianinvestor.com,harianmemokepri.com,hellobekasi.com,hellocianjur.com,jambinet.id,jarilampung.com,javanetwork.co.id,jurnalispos.co.id,kabarjournalist.com,kalimantanraya.com,kilasgarutnews.id,lampungcorner.com,lingkarin.com,lingkarjambi.id,lintaslampung.com,lomboktoday.id,malukuraya.com,matapedia6.com,mempawahnews.com,mercinews.com,metrokalsel.co.id,minasanews.com,netizenku.com,noa.co.id,on24jam.com,pelitajabar.com,pelitanusantara.net,porosjambimedia.com,radarbangsa.co.id,rakyatbekasi.com,rakyatpos.id,roolnews.id,satunews.id,sekitarjabar.com,suarabangsa.co.id,suarautama.id,suarautara.com,sulawesiraya.com,targetnews.id,telisik.net,terasjambi.id,timelinesinews.com,wartaaspirasi.com,wideazone.com,zonafaktualnews.com##[id^="sidebar-"] .before-widget:has(img[style="max-width: 100%; height: auto;"])
@@ -12454,6 +12455,7 @@ newstasikmalaya.com###mega-billboard-container
 newstasikmalaya.com###sticky-bottom-ad-container
 nextren.grid.id##.mt20.top1
 nextren.grid.id##div.banner-r
+ngentube.net##.under-video-block
 ngomek.com###adblock-overlay
 ngopibareng.id##div:has(> p:has-text(/adv/i))
 nimegami.*##div[class^="iklan_banner"]
@@ -12931,6 +12933,7 @@ samehadaku.*###box_item_ads_popup
 samehadaku.*###floatbottom
 samehadaku.*###overplay
 samehadaku.*##.ads-float-bottom
+samehadaku.*##.ads-grid-wrapper
 samehadaku.*##.kln
 samehadaku.*##.player-embed > div[onclick]
 samehadaku.*##[href^="https://t.ly/"]
@@ -13184,10 +13187,8 @@ suhubola.gif|$image
 suhugamer.com##.brus-banners
 sukabumiheadline.com##.jet-popup
 sukasex.*##+js(rmnt, script, popupUrl)
-sukasex.net###cgb7-popup
-sukasex.net###muvi-tg-popup
-sukasex.tv###cgb7-popup
-sukasex.tv###muvi-tg-popup
+sukasex.net,sukasex.tv###cgb7-popup
+sukasex.net,sukasex.tv###muvi-tg-popup
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 suki48.web.id##.iklanSUKI
 sultranews.co.id##img[width="1600"][height="400"]

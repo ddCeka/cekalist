@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 20 Dec 2026 14:37 (updated regularly)
+! Last modified: 21 Dec 2026 09:34 (updated regularly)
 
 0.0.0.0 0002985647.weebly.com
 0.0.0.0 0016846261.com
@@ -108,7 +108,6 @@
 0.0.0.0 10ne1.square.site
 0.0.0.0 10news.one
 0.0.0.0 10s1gy.lampyswiatlo.pl
-0.0.0.0 10slotthailand.com
 0.0.0.0 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
 0.0.0.0 1130867761-doradztwo.storage.googleapis.com
 0.0.0.0 1131998548-doradztwo.storage.googleapis.com
@@ -246,11 +245,13 @@
 0.0.0.0 20minutenews.com
 0.0.0.0 21stcenturywire.com
 0.0.0.0 22lp1.784bcct.life
+0.0.0.0 247official-dpm6981z0k0c.edgeone.dev
 0.0.0.0 24nyt.dk
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
 0.0.0.0 2glossy.com
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 2peter3.com
+0.0.0.0 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 0.0.0.0 33across.com
 0.0.0.0 365usanews.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
@@ -272,7 +273,6 @@
 0.0.0.0 56748438793.cfd
 0.0.0.0 5galert.com
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
-0.0.0.0 623466fa.top
 0.0.0.0 660amtheanswer.com
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
@@ -370,7 +370,6 @@
 0.0.0.0 adhub.media
 0.0.0.0 adimages.been.com
 0.0.0.0 adimages.homestore.com
-0.0.0.0 adimages.omroepzeeland.nl
 0.0.0.0 adingo.jp
 0.0.0.0 adishitech.pages.dev
 0.0.0.0 adjug.com
@@ -521,7 +520,6 @@
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.120102g4o.beer
-0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.34590340795834.lol
@@ -563,8 +561,6 @@
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta908212346.shop
-0.0.0.0 allegrolokalnie.pl-oferta99267993.top
-0.0.0.0 allegrolokalnie.pl-officialdesirepage78394.sbs
 0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allendostmen.com
@@ -1193,6 +1189,7 @@
 0.0.0.0 checkinidadd.com
 0.0.0.0 checkoutthehealthyworld.com
 0.0.0.0 cheechsown.com
+0.0.0.0 cheetoclient.com
 0.0.0.0 chemicals.news
 0.0.0.0 chemistry.news
 0.0.0.0 chemo.news
@@ -1296,7 +1293,6 @@
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 clubdetiroelpicarcho.com
-0.0.0.0 cmcfd.cfd
 0.0.0.0 cn.unionlever.com
 0.0.0.0 cnews.fr
 0.0.0.0 cnn.com.de
@@ -1820,7 +1816,6 @@
 0.0.0.0 ecwisconsinnews.com
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
-0.0.0.0 edgemshesmu.store
 0.0.0.0 edlibertyall.org
 0.0.0.0 educate-yourself.org
 0.0.0.0 educateinspirechange.org
@@ -1901,8 +1896,6 @@
 0.0.0.0 ericholder.news
 0.0.0.0 ericmetaxas.com
 0.0.0.0 eriecotimes.com
-0.0.0.0 ern-register.de
-0.0.0.0 ern-system.de
 0.0.0.0 erne.co
 0.0.0.0 es.minghui.org
 0.0.0.0 essentialoils.news
@@ -1993,6 +1986,7 @@
 0.0.0.0 fanzinger.com
 0.0.0.0 fargostandard.com
 0.0.0.0 fark.com
+0.0.0.0 farmhelpersb.com
 0.0.0.0 farmutils.com
 0.0.0.0 farwesttxnews.com
 0.0.0.0 fashthenation.com
@@ -2042,7 +2036,6 @@
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
-0.0.0.0 finsy1-et20.cfd
 0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
@@ -2215,6 +2208,7 @@
 0.0.0.0 fullstacknir.com
 0.0.0.0 functionalfeather.com
 0.0.0.0 fundpilotaianalisis.pro
+0.0.0.0 funnymap.org
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 fusionlacedillusions.com
@@ -2224,7 +2218,6 @@
 0.0.0.0 fz.tiansys.cn
 0.0.0.0 g2.gumgum.com
 0.0.0.0 g2sacraments.org
-0.0.0.0 gabinetlexis.pl
 0.0.0.0 gabusinessdaily.com
 0.0.0.0 gabyagozetim.com
 0.0.0.0 gaconstitutionparty.org
@@ -2796,7 +2789,7 @@
 0.0.0.0 kentuckianatimes.com
 0.0.0.0 kerncountytimes.com
 0.0.0.0 ketokerri.com
-0.0.0.0 keyhole-tunnel.sbs
+0.0.0.0 key-release.sbs
 0.0.0.0 keyofdavidcc.com
 0.0.0.0 keystonebusinessnews.com
 0.0.0.0 keystonetoday.com
@@ -2826,7 +2819,6 @@
 0.0.0.0 knorex.com
 0.0.0.0 knoxtimes.com
 0.0.0.0 kokomostandard.com
-0.0.0.0 kommunal-vergabe.de
 0.0.0.0 komoona.com
 0.0.0.0 konflikten.dk
 0.0.0.0 konservativkrabask.wordpress.com
@@ -2841,6 +2833,7 @@
 0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kprz.com
+0.0.0.0 kramersmarionnettes.com
 0.0.0.0 krbcnews.com
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
@@ -3018,7 +3011,6 @@
 0.0.0.0 lowedeltanews.com
 0.0.0.0 lowerbuckstoday.com
 0.0.0.0 lowerwestscnews.com
-0.0.0.0 loyalvestwardship.net
 0.0.0.0 lronhubbard.org
 0.0.0.0 ltcbr.com
 0.0.0.0 ltzxsfr.bond
@@ -3032,10 +3024,7 @@
 0.0.0.0 lumacrea.com
 0.0.0.0 lumen-ivory.com
 0.0.0.0 luminouspower.com.pk
-0.0.0.0 lumperaigto.xyz
 0.0.0.0 luzernetimes.com
-0.0.0.0 lvr-system.de
-0.0.0.0 lvz-system.de
 0.0.0.0 lycomingnews.com
 0.0.0.0 lykten.no
 0.0.0.0 lymmfyjd.com
@@ -3075,7 +3064,6 @@
 0.0.0.0 mail1.mycollege.com.my
 0.0.0.0 mailplus.co.uk
 0.0.0.0 mailthegospel.org
-0.0.0.0 main.dlajisqvhequt.amplifyapp.com
 0.0.0.0 mainebusinessdaily.com
 0.0.0.0 mainehighlandsnews.com
 0.0.0.0 mainelakesnews.com
@@ -3776,8 +3764,6 @@
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-577125.lat
 0.0.0.0 olx.pi-off858158512.lat
-0.0.0.0 olx.pl-23467asdgyui.sbs
-0.0.0.0 olx.pl-numerbiletu92930.sbs
 0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
@@ -3837,6 +3823,7 @@
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orvosokatisztanlatasert.hu
 0.0.0.0 orwell.city
+0.0.0.0 oss-asdhiuhnsdwudsad.com
 0.0.0.0 ossapp.suning.com
 0.0.0.0 ota.cartrawler.com
 0.0.0.0 ottumwaguide.com
@@ -3891,6 +3878,7 @@
 0.0.0.0 parler.com
 0.0.0.0 pascoreporter.com
 0.0.0.0 passiacnews.com
+0.0.0.0 pasta-rada.ch
 0.0.0.0 patientdaily.com
 0.0.0.0 patriot-card.com
 0.0.0.0 patriot-sticker.com
@@ -3966,7 +3954,6 @@
 0.0.0.0 phxreporter.com
 0.0.0.0 physics.news
 0.0.0.0 pi-news.net
-0.0.0.0 pi-zamowienie135135.cfd
 0.0.0.0 pictureurl.com
 0.0.0.0 piercetoday.com
 0.0.0.0 pinaltoday.com
@@ -3978,6 +3965,7 @@
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pippio.com
 0.0.0.0 pittreview.com
+0.0.0.0 pizzaclient.org
 0.0.0.0 pizzaserviceeuropa-schwabischhall.de
 0.0.0.0 pjmedia.com
 0.0.0.0 pjsn.hi2.ro
@@ -3998,18 +3986,18 @@
 0.0.0.0 plattenews.com
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
-0.0.0.0 plissumap.site
 0.0.0.0 plpertto.com
 0.0.0.0 plurisaipl.com
 0.0.0.0 plymouthreporter.com
 0.0.0.0 pocatellotimes.com
 0.0.0.0 pocketfaucet.com
 0.0.0.0 pocustrack.com
-0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
 0.0.0.0 pokalambroguide.com
 0.0.0.0 poland-corepay4.eu.cc
+0.0.0.0 polarclient.net
+0.0.0.0 polarclient.sbs
 0.0.0.0 policeonguard.ca
 0.0.0.0 policestate.news
 0.0.0.0 policetribune.com
@@ -4074,7 +4062,6 @@
 0.0.0.0 pressfortruth.ca
 0.0.0.0 presstv.com
 0.0.0.0 preventcancer.news
-0.0.0.0 previo-app.com
 0.0.0.0 pricklydebt.com
 0.0.0.0 prim-clients.com
 0.0.0.0 primetime.net
@@ -4153,7 +4140,6 @@
 0.0.0.0 qstheory.cn
 0.0.0.0 quackery.news
 0.0.0.0 qualitysharing.com
-0.0.0.0 quaniumai.pro
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantserve.com
@@ -4277,7 +4263,6 @@
 0.0.0.0 report24.news
 0.0.0.0 reporter.bz
 0.0.0.0 reportnowdump.info
-0.0.0.0 res.stackra.io
 0.0.0.0 research.news
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
@@ -4351,7 +4336,6 @@
 0.0.0.0 robotics.news
 0.0.0.0 robotrefinery.com
 0.0.0.0 robots.news
-0.0.0.0 robrun.cloud
 0.0.0.0 robrunexp.pro
 0.0.0.0 robscholtemuseum.nl
 0.0.0.0 rochesterreporter.com
@@ -4370,7 +4354,6 @@
 0.0.0.0 ronpaulinstitute.org
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 roshade.app
-0.0.0.0 roshadedownloader.icu
 0.0.0.0 rossaprimavera.ru
 0.0.0.0 rossiyasegodnya.com
 0.0.0.0 rovemarketing-de.com
@@ -4538,6 +4521,7 @@
 0.0.0.0 scwisconsinnews.com
 0.0.0.0 sdbusinessdaily.com
 0.0.0.0 sdk.51.la
+0.0.0.0 sdnau254.com
 0.0.0.0 sealaskanews.com
 0.0.0.0 sealleghenynews.com
 0.0.0.0 searizonanews.com
@@ -4664,14 +4648,19 @@
 0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
+0.0.0.0 skyblockautoslayer.com
 0.0.0.0 skyblocker.me
 0.0.0.0 skyblocker.st
+0.0.0.0 skyblockermod.net
 0.0.0.0 skyblockextras.org
+0.0.0.0 skyblockoverhaul.org
 0.0.0.0 skyblockprofileviewer.com
+0.0.0.0 skyblockriftmod.com
 0.0.0.0 skyblockrpc.com
 0.0.0.0 skyhanni.me
 0.0.0.0 skyhanni.st
 0.0.0.0 skyhorsepublishing.com
+0.0.0.0 skyoceanmod.com
 0.0.0.0 slavyangrad.org
 0.0.0.0 slaynews.com
 0.0.0.0 slctimes.com
@@ -4909,6 +4898,7 @@
 0.0.0.0 steelvilleguide.com
 0.0.0.0 steigan.no
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
+0.0.0.0 stellaspicy.com
 0.0.0.0 stellaspicy.org
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stevedeace.com
@@ -5054,6 +5044,7 @@
 0.0.0.0 tatto-travel.com
 0.0.0.0 taunahi.sbs
 0.0.0.0 taunahi.st
+0.0.0.0 taunahi.us
 0.0.0.0 taxonepath.digital
 0.0.0.0 tbn.org
 0.0.0.0 tbn.tv
@@ -5095,7 +5086,6 @@
 0.0.0.0 texasbusinesscoalition.com
 0.0.0.0 texasscorecard.com
 0.0.0.0 texebzplav.shop
-0.0.0.0 texedxqvnp.icu
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfiglobalnews.com
 0.0.0.0 tfip87.at
@@ -5394,7 +5384,6 @@
 0.0.0.0 tucsonstandard.com
 0.0.0.0 tularetimes.com
 0.0.0.0 tulsastandard.com
-0.0.0.0 tunnel-enable.sbs
 0.0.0.0 tunnelfiles.sbs
 0.0.0.0 turmeric.news
 0.0.0.0 turn.com
@@ -5555,7 +5544,6 @@
 0.0.0.0 verdensalt.dk
 0.0.0.0 verdinytt.no
 0.0.0.0 verdugosnews.com
-0.0.0.0 vergabe-zentral.de
 0.0.0.0 vergereport.com
 0.0.0.0 vericlick.com
 0.0.0.0 verif.notiificationrep.com
@@ -6222,7 +6210,6 @@
 0.0.0.0 ytxfbj.com
 0.0.0.0 yubasuttertimes.com
 0.0.0.0 yuki.la
-0.0.0.0 zagpz.icu
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zamilgroups.com
 0.0.0.0 zangocash.com

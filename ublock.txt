@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 20 Dec 2026 14:37 (updated regularly)
+! Last modified: 21 Dec 2026 09:34 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -9193,7 +9193,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 100kpj.com,indosport.com##.sticky-bottom
 100kpj.com,tvonenews.com##.sticky-bottom
 103.70.114.35,109.234.34.246,193.142.147.230,layardrama21.*#@#.idmuvi-topbanner-aftermenu
-123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
+123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,doujin.desu.xxx,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
 180.*,chugoku-np.co.jp##.social
 18subindo.com##.banner-float
 18subindo.com##.banner-float-left
@@ -9737,8 +9737,8 @@ beautynesia.id,cnbcindonesia.com,cnnindonesia.com,detik.com,haibunda.com##.ads-s
 beautynesia.id,cnbcindonesia.com,cnnindonesia.com,detik.com,haibunda.com#@#[class^="div-gpt-ad"]
 beautynesia.id,cnnindonesia.com,detik.com,disway.id,haibunda.com##.ads-slot
 becekku.com##img[src*="blogger.googleusercontent.com"][src$=".gif"]
-becekku.com,bokepinaja.com,dewaporn.*,lendirqu.*,video.pejuanglendir.site##.happy-header
-becekku.com,bokepinaja.com,video.pejuanglendir.site##.happy-header-mobile
+becekku.com,bokepinaja.com,dewaporn.*,klikbokep.com,lendirqu.*,video.pejuanglendir.site##.happy-header
+becekku.com,bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-header-mobile
 bedahnusantara.com,faktakalbar.id,okeyboz.com,trasberita.com##[class*="widget"] .metaslider
 begawinews.com##img[height="1024"][width="727"]
 bekasiguide.com,beritaminang.com,detikinspirasi.com,ex-pose.net,faktual.net,fatkhan.web.id,gardaanimalia.com,globalsulteng.com,gosulut.id,hibata.id,industry.co.id,japos.co,jurnalmedia.id,jurnalpatrolinews.co.id,kalbarsatu.id,khazminang.id,koma.id,koranbanjar.net,koranpublika.co.id,lombokfokus.com,madurapost.net,mawartanews.com,mediasulsel.com,munadi.id,penaku.id,radarcikarang.com,redaksi24.co.id,sekindo.id,sijorikepri.com,suarapena.com,tintainformasi.com,topsumbar.co.id,torangbisa.com,uzone.id,waspada.id,wawainews.id,zonajogja.com##.idt-textinsidepost
@@ -9964,11 +9964,11 @@ bokepcrot.*,bokepcrot69.*,bokepkita.*,bokepsex.*,inibokep.*,kamarbokep.*,kebokep
 bokepcrot.*,bokepcrot69.*,bokepkita.*,bokepsex.*,inibokep.*,kamarbokep.*,kebokepanku.*,ruangbokep.*,ruangbokep99.*,sibokep.*##a[target*="blank"]:has(> img)
 bokepgemoy.*,kontenterabox.com##+js(aost, document.createElement, adsBlocked)
 bokepi.com##div:has(> a[href^="https://tuanmuda88baja.com/"]):style(display: none !important;)
-bokepinaja.com##.happy-footer-mobile
 bokepinaja.com##.simple-banner
-bokepinaja.com,dewaporn.*,video.pejuanglendir.site##.happy-sidebar
-bokepinaja.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
-bokepinaja.com,pojokan18.*,video.pejuanglendir.site##.happy-under-player-mobile
+bokepinaja.com,dewaporn.*,klikbokep.com,video.pejuanglendir.site##.happy-sidebar
+bokepinaja.com,klikbokep.com##.happy-footer-mobile
+bokepinaja.com,klikbokep.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
+bokepinaja.com,klikbokep.com,pojokan18.*,video.pejuanglendir.site##.happy-under-player-mobile
 bokepindo.*##.pos-bottom.widget-float
 bokepindo.*##.pos-top.widget-float
 bokepindo.*##.widget-float
@@ -10532,6 +10532,7 @@ doroni.me,emitennews.com##ins.adsbygoogle
 doujin.desu.xxx##+js(aeld, contextmenu)
 doujin.desu.xxx##.partner-slot-frame
 doujin.desu.xxx##[href^="https://klik.best/"]
+doujin.desu.xxx##div[style*="z-index: 2147483647"]
 doujin.desu.xxx,igo.desu.xxx##[href^="https://klik.top/"]
 doujin.desu.xxx,igo.desu.xxx##img[src*="pic.desu.xxx/content/banner/"]
 doujindesu.tv##a[href][target="_blank"] > img
@@ -11631,7 +11632,7 @@ keepo.me##.sticky-share-content
 kejarfakta.co,koran-jakarta.com,rmoljabar.id,rmollampung.id,rmolsumut.id##.ad
 kejoranews.com##.theiaStickySidebar img[width="100%"][height="100%"]
 kejoranews.com,mataperistiwa.net##.widget:has(.widget-content > div > a:has(img))
-kelasmalam.net###promo-after-lapor
+kelasmalam.net,klikbokep.com###promo-after-lapor
 keprinews.co##img[width="1280"][height="233"]
 kepripedia.com##.adsunit
 kerincitime.co.id##img[width="90"][height="220"]
@@ -11674,6 +11675,7 @@ kisahdunia.com##.jnews_mobile_sticky_ads
 kisahterlarang.site,layarwibu.com,sukasex.net,sukasex.tv##+js(rmnt, script, popupUrl)
 kitamudamedia.com##.sponsor-1
 kitamudamedia.com##.thm-sidebar-box img[style="max-width: 100%; height: auto;"]
+klikbokep.com##.happy-footer
 klikindonesia.co##.banner-wrap
 klikkutim.com##img[width="1280"][height="246"]
 klikpositif.com##[data-klikpstf-trackid]:has(img)
@@ -13771,6 +13773,7 @@ zooba.id##.infeedads
 ||adroitdeceitcongestion.com^$third-party
 ||ads.gmbr.pro^
 ||ads.indosatooredoo.com^$third-party
+||ads.kelasmalam.net^$third-party
 ||ads.mssb.cloud^$third-party
 ||ads.shinigami.io^
 ||ads.sorot.co^$1p

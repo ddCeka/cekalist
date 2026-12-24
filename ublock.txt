@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 24 Dec 2026 13:39 (updated regularly)
+! Last modified: 24 Dec 2026 19:14 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -7777,7 +7777,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 .biz/iklan/$image,stylesheet
 .com/iklan/$image,domain=~persis.or.id
 .gif$image,domain=/kiryuu0\d+\.com/
-.gif$image,domain=anichin.watch|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
+.gif$image,domain=anichin.*|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
 .gif$image,to=bk21.net
 .gif|$image,domain=oploverz.*
 .gif|$image,domain=oppa.biz|oppadrama.biz
@@ -12602,11 +12602,14 @@ oploverz.*##+js(aopr, SGPB_POPUP_PARAMS)
 oploverz.*##+js(nowoif)
 oploverz.*##.absolute:has(> .justify-center > button > svg)
 oploverz.*##.bg-opacity-70.bg-black.rounded-lg
+oploverz.*##.custom-html-widget:has(> a > img)
 oploverz.*##.kln
+oploverz.*##.video-content > div[style*="position:absolute"]
 oploverz.*##.widget:has(> div.textwidget > p > a[target="_blank"])
 oploverz.*##.widget:has(> div.textwidget:empty)
 oploverz.*##a[target*="blank"]:has(> img)
 oploverz.*##div[class^="fixed"]
+oploverz.*##div[class^="sgpb-main-popup-data-container"]
 oploverz.*##div[id^="teaser"]
 oploverz.*##main > .fixed:has(> .relative > button > svg)
 oppa.biz,oppadrama.biz##+js(aopr, popup_custom_data)
@@ -13640,6 +13643,8 @@ yasir252.com##.download > .link-btn:has([title*="iklan" i])
 yasir252.com##a#download-link[rel]
 yasir252.com##a.tombol-link[href][target][rel]
 yasir252.com##div.label-link-btn
+ylnime.com##.ylnime-ad-mid-grup
+ylnime.com##.ylnime-ad-wrapper
 yourdictionary.com##.advertising-container
 yummy.co.id###IDN_SkinLeft:upward(1)
 yummy.co.id###IDN_SkinRight:upward(1)

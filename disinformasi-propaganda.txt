@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 24 Dec 2026 19:14 (updated regularly)
+! Last modified: 25 Dec 2026 02:55 (updated regularly)
 
 0.0.0.0 0002985647.weebly.com
 0.0.0.0 0016846261.com
@@ -280,6 +280,7 @@
 0.0.0.0 74u4cv.veralefufepiro.info
 0.0.0.0 81.cn
 0.0.0.0 860amtheanswer.com
+0.0.0.0 8668912.club
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 888.hu
 0.0.0.0 888.kkkkwb.com
@@ -557,6 +558,7 @@
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.aukcja522.shop
+0.0.0.0 allegrolokalnie.dawdaw.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
@@ -748,6 +750,7 @@
 0.0.0.0 asia-pacificresearch.com
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 askdrbrown.org
+0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
 0.0.0.0 aspartame.news
 0.0.0.0 assassinationscience.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
@@ -1193,6 +1196,7 @@
 0.0.0.0 chenwangqiao.com
 0.0.0.0 cherriescare.com
 0.0.0.0 chestertoneagle.com
+0.0.0.0 chey-luxe-platform-pro.pages.dev
 0.0.0.0 chi.or.kr
 0.0.0.0 chicagocitywire.com
 0.0.0.0 chick.com
@@ -1860,6 +1864,7 @@
 0.0.0.0 environ.news
 0.0.0.0 envirowatchrangitikei.wordpress.com
 0.0.0.0 enxx3byspwsdo446jujc52ucy2pf5urdbhqw3kbsfhlfjwmbpj5smdad.onion
+0.0.0.0 eobuwie-eu.one
 0.0.0.0 epa.news
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
@@ -2043,6 +2048,7 @@
 0.0.0.0 fluidfilm.bg
 0.0.0.0 fluoride.news
 0.0.0.0 flurry.com
+0.0.0.0 flutterkin.vercel.app
 0.0.0.0 fluxtrion.info
 0.0.0.0 flyingcars.news
 0.0.0.0 flyingmutts.com
@@ -2067,6 +2073,7 @@
 0.0.0.0 forestcountrynews.com
 0.0.0.0 forex-affiliate.net
 0.0.0.0 forge-copper.com
+0.0.0.0 form.nawpxp.com
 0.0.0.0 formularz-weryfikacji.top
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forsided.com
@@ -2149,6 +2156,7 @@
 0.0.0.0 frettin.is
 0.0.0.0 friatider.se
 0.0.0.0 friendsmeal.cyou
+0.0.0.0 frightened-coffee-esxclyqp-dpmociyo9b6c.edgeone.dev
 0.0.0.0 frihetskamp.net
 0.0.0.0 frihetskamp.no
 0.0.0.0 friumectam.lovable.app
@@ -2245,6 +2253,7 @@
 0.0.0.0 gistgithub.live
 0.0.0.0 gitgud.io
 0.0.0.0 giveitbacknancy.com
+0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
 0.0.0.0 givesendgo.com
 0.0.0.0 glaciercountrynews.com
 0.0.0.0 glaum-totch.shop
@@ -2527,6 +2536,7 @@
 0.0.0.0 identitaer.dk
 0.0.0.0 identitaere-bewegung.at
 0.0.0.0 idevaffiliate.com
+0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 ifamnews.com
 0.0.0.0 ifapray.org
 0.0.0.0 ifunny.co
@@ -2615,6 +2625,7 @@
 0.0.0.0 ironictimes.com
 0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
+0.0.0.0 isabelline-soutache.shop
 0.0.0.0 isiore.com.co
 0.0.0.0 islamicanews.com
 0.0.0.0 islamificering.blogspot.com
@@ -2950,6 +2961,7 @@
 0.0.0.0 livingstontoday.com
 0.0.0.0 livingwaters.com
 0.0.0.0 lizwheelershow.com
+0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
@@ -3701,6 +3713,7 @@
 0.0.0.0 odinclient.net
 0.0.0.0 odinclient.st
 0.0.0.0 odinmod.net
+0.0.0.0 oferta4920175402.com
 0.0.0.0 oferta792341.shop
 0.0.0.0 off-guardian.com
 0.0.0.0 off-guardian.org
@@ -3715,6 +3728,7 @@
 0.0.0.0 ohiovalleytimes.com
 0.0.0.0 oilgeopolitics.net
 0.0.0.0 ojang.pe.kr
+0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 okbusinessdaily.com
 0.0.0.0 okcstandard.com
 0.0.0.0 okeechobeetimes.com
@@ -4066,11 +4080,13 @@
 0.0.0.0 providencereporter.com
 0.0.0.0 proximusai.live
 0.0.0.0 prpops.com
+0.0.0.0 prtyujk.firebaseapp.com
 0.0.0.0 psyathon.org
 0.0.0.0 ptv.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
+0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -4125,6 +4141,7 @@
 0.0.0.0 qwer.santa-clara-1.storage.gcore.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 r2.visualwebsiteoptimizer.com
+0.0.0.0 raahbord.org
 0.0.0.0 racerelations.news
 0.0.0.0 rachelnstephens.com
 0.0.0.0 racinesun.com
@@ -4356,6 +4373,8 @@
 0.0.0.0 ruthaiv.com
 0.0.0.0 rutherfordtimes.com
 0.0.0.0 ruvnari.cc
+0.0.0.0 rwetadfopniyg.lovable.app
+0.0.0.0 rz5a0h.0571zkfk.com
 0.0.0.0 s.adroll.com
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s53.eu
@@ -4861,6 +4880,7 @@
 0.0.0.0 static.topxgun.com
 0.0.0.0 static.youdm.cn
 0.0.0.0 statins.news
+0.0.0.0 stationnement-antai-gouv-infractions.g-stav.eu
 0.0.0.0 statistik-gallup.net
 0.0.0.0 stats.blogger.com
 0.0.0.0 stats.townnews.com
@@ -5236,6 +5256,7 @@
 0.0.0.0 tiacreation.club
 0.0.0.0 tichyseinblick.de
 0.0.0.0 tickets-sprawnymarketing.com
+0.0.0.0 tilby.forum
 0.0.0.0 timmieblaze.wordpress.com
 0.0.0.0 tinewsdaily.com
 0.0.0.0 tip83.at
@@ -5307,6 +5328,7 @@
 0.0.0.0 trackmysales.com
 0.0.0.0 tradcatfem.com
 0.0.0.0 tradegpt-es.live
+0.0.0.0 tradeprofiting.net
 0.0.0.0 tradova.live
 0.0.0.0 trafficking.news
 0.0.0.0 trafficleader.com
@@ -5330,6 +5352,7 @@
 0.0.0.0 tricitiesreporter.com
 0.0.0.0 tricitysun.com
 0.0.0.0 triconews.com
+0.0.0.0 trilhocaudalio.store
 0.0.0.0 trip98.at
 0.0.0.0 triplelift.com
 0.0.0.0 trkweb.clinch.co
@@ -5512,6 +5535,7 @@
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valeursactuelles.com
+0.0.0.0 valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 vallianttoday.com
 0.0.0.0 valueclick.com
@@ -6200,6 +6224,7 @@
 0.0.0.0 yuki.la
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zamilgroups.com
+0.0.0.0 zaneklumetrixonsynergy.com
 0.0.0.0 zangocash.com
 0.0.0.0 zanox-affiliate.de
 0.0.0.0 zanox.com

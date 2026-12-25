@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 24 Dec 2026 13:38 (updated regularly)
+! Last modified: 26 Dec 2026 03:03 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -389,6 +389,7 @@
 0.0.0.0 achaubet.com
 0.0.0.0 acmbet.com
 0.0.0.0 acmbet.net
+0.0.0.0 acobt.tech
 0.0.0.0 acquaintjokinglyscoring.com
 0.0.0.0 actionpoker.com
 0.0.0.0 activator-kmspico.net
@@ -405,6 +406,9 @@
 0.0.0.0 ad-creatives-public.commondatastorage.googleapis.com
 0.0.0.0 ad-ettoday.cdn.hinet.net
 0.0.0.0 ad-files.classting.com
+0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
+0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+0.0.0.0 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 0.0.0.0 ad-log-upload-os.hoyoverse.com
 0.0.0.0 ad-loupe.com
 0.0.0.0 ad-splash-tracking.hktvmall.com
@@ -3167,6 +3171,7 @@
 0.0.0.0 citytowercasino.com
 0.0.0.0 citytowercasino.net
 0.0.0.0 cityzenelektronik.com
+0.0.0.0 cizaa.tech
 0.0.0.0 cj5500.com
 0.0.0.0 cjsab.com
 0.0.0.0 cl-ad.x-flow.app
@@ -3268,6 +3273,7 @@
 0.0.0.0 commodorecasino.com
 0.0.0.0 common.duapps.com
 0.0.0.0 community.opendns.com
+0.0.0.0 companinons.site
 0.0.0.0 comscore.com
 0.0.0.0 confe.dc.oppomobile.com
 0.0.0.0 conff.dc.oppomobile.com
@@ -3302,6 +3308,7 @@
 0.0.0.0 cpaclickoffers.com
 0.0.0.0 cpactions.com
 0.0.0.0 cpatrk.net
+0.0.0.0 cpmmax.site
 0.0.0.0 cpmstar.com
 0.0.0.0 cr345.com
 0.0.0.0 cr3888.com
@@ -3365,6 +3372,7 @@
 0.0.0.0 d.applvn.com
 0.0.0.0 d.kugou.com
 0.0.0.0 d.reddit.com
+0.0.0.0 d10sbd116h2zht.cloudfront.net
 0.0.0.0 d19xf4taj229i8.cloudfront.net
 0.0.0.0 d1tru86qrby720.cloudfront.net
 0.0.0.0 d239g0z67jcted.cloudfront.net
@@ -3482,6 +3490,7 @@
 0.0.0.0 debojuagug1sf.cloudfront.net
 0.0.0.0 decafeligiblyhad.com
 0.0.0.0 decide.mixpanel.com
+0.0.0.0 deepads.ru
 0.0.0.0 dekisoft.com
 0.0.0.0 delapantgl.com
 0.0.0.0 delapantogel.com
@@ -4487,6 +4496,7 @@
 0.0.0.0 hele888.com
 0.0.0.0 hellay.net
 0.0.0.0 help.totalav.com
+0.0.0.0 hely.tech
 0.0.0.0 hentaiheroes.com
 0.0.0.0 hepsibahis1.com
 0.0.0.0 herbal-obatkuat.com
@@ -5871,6 +5881,7 @@
 0.0.0.0 lynbet.com
 0.0.0.0 lynbet.net
 0.0.0.0 lynbet.org
+0.0.0.0 m-tag.tver.jp
 0.0.0.0 m.vpadn.com
 0.0.0.0 m0022.com
 0.0.0.0 m0033.com
@@ -6210,6 +6221,7 @@
 0.0.0.0 mirrorbingo.com
 0.0.0.0 misapoker.com
 0.0.0.0 misc.api.snaptube.app
+0.0.0.0 miskyc.tech
 0.0.0.0 mississippicasinos.org
 0.0.0.0 mississippilotteryresults.org
 0.0.0.0 missouricasinos.net
@@ -6648,6 +6660,7 @@
 0.0.0.0 oklahomalotteryresults.org
 0.0.0.0 okooo.com
 0.0.0.0 okscratchcards.com
+0.0.0.0 okvmm.tech
 0.0.0.0 olbg.com
 0.0.0.0 oldevent.togothermany.com
 0.0.0.0 olympic-casino.com
@@ -6964,6 +6977,7 @@
 0.0.0.0 paytobet.com
 0.0.0.0 pboya.net
 0.0.0.0 pbs.inmobi.com
+0.0.0.0 pckqac.tech
 0.0.0.0 pco-sm-log.tantanapp.com
 0.0.0.0 pcprogs.net
 0.0.0.0 pcprogs.ru
@@ -7914,6 +7928,7 @@
 0.0.0.0 serveraddr.service.kugou.com
 0.0.0.0 serverx16.online
 0.0.0.0 service-ad-image-ga.prd.pluto.tv
+0.0.0.0 service-ads-api.tver.jp
 0.0.0.0 service-api.flarelane.com
 0.0.0.0 sessionm.com
 0.0.0.0 setanjudi.com
@@ -8204,6 +8219,7 @@
 0.0.0.0 sss988.com
 0.0.0.0 sssbet.com
 0.0.0.0 ssz008.com
+0.0.0.0 stamye.tech
 0.0.0.0 stanjames.com
 0.0.0.0 stanjamesaffiliates.com
 0.0.0.0 star-member.com
@@ -8300,6 +8316,7 @@
 0.0.0.0 stxm2.com
 0.0.0.0 suaraemas.com
 0.0.0.0 subo168.com
+0.0.0.0 successwe.site
 0.0.0.0 suckdude.com
 0.0.0.0 sugihartono.net
 0.0.0.0 suhuangka.blog.com
@@ -8369,6 +8386,7 @@
 0.0.0.0 surewinmacau.com
 0.0.0.0 surewintips.net
 0.0.0.0 surgajudi.com
+0.0.0.0 surpassjaypiet.com
 0.0.0.0 surprise-telkomselpoin2013.com
 0.0.0.0 suryaelektroshop.com
 0.0.0.0 suryaiklan.com
@@ -8966,6 +8984,7 @@
 0.0.0.0 topcasinolisting.com
 0.0.0.0 topchoicecasinos.com
 0.0.0.0 topklik.com
+0.0.0.0 topnotchs.tech
 0.0.0.0 toponadss.com
 0.0.0.0 toponlinecasinos.org
 0.0.0.0 topplaytechcasinos.com
@@ -9117,6 +9136,7 @@
 0.0.0.0 triplebet.org
 0.0.0.0 triplebetting.com
 0.0.0.0 triumph-casino.com
+0.0.0.0 trk.appleads.ru
 0.0.0.0 trk.cpaoptimizer.com
 0.0.0.0 trk.glispa.com
 0.0.0.0 trk.pinterest.com

@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 26 Dec 2026 03:03 (updated regularly)
+! Last modified: 27 Dec 2026 09:12 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -2562,6 +2562,7 @@
 ##[href="https://cutt.ly/bannertgr0001"]
 ##[href="https://cutt.ly/bannertt88"]
 ##[href="https://cutt.ly/bokepindoterbaru"]
+##[href="https://cutt.ly/boscinema21"]
 ##[href="https://cutt.ly/doridoripadi"]
 ##[href="https://cutt.ly/doridorisab"]
 ##[href="https://cutt.ly/doridorisms"]
@@ -2948,6 +2949,7 @@
 ##[href="https://linktr.ee/herbalperkasa"]
 ##[href="https://linktr.ee/p88layartancap21"]
 ##[href="https://linktr.ee/sexysloto_id"]
+##[href="https://linkut.org/glowing"]
 ##[href="https://linkweb.buzz/Gocrot"]
 ##[href="https://ln.run/bokeped"]
 ##[href="https://ln.run/gb025"]
@@ -8935,9 +8937,9 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 /ratulotto.$image,third-party
 /ratuqq.$image,third-party
 /ratuqq.gif$image
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##*:style(scrollbar-width: thin!important;)
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##.czlll-rlselse
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##[class^="nav-"] a.item:not([href])
+/rbtvplus\d+\.(com|autos|baby|beauty|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##*:style(scrollbar-width: thin!important;)
+/rbtvplus\d+\.(com|autos|baby|beauty|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##.czlll-rlselse
+/rbtvplus\d+\.(com|autos|baby|beauty|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##[class^="nav-"] a.item:not([href])
 /rctiqq.$image,third-party
 /rdomino.$image,third-party
 /rejekibet.$image,third-party
@@ -10056,8 +10058,8 @@ borneotrend.com##.cookie-consent
 borobudurnews.com##.bs-sksitem
 borobudurnews.com##aside .widget:has(> .adsbygoogle)
 borobudurnews.com,nekopencil.com##div[itemtype="https://schema.org/WPAdBlock"]:has(> script)
-boscinema21.asia,bosku21-1.help,dramaserial21.bar,filmonline.bar,indofilmdewasa.bar,newfilm21.hair,nontonfilmnikmat.bar,semikeren.site###fadeinbox
-boscinema21.asia,bosku21-1.help,dramaserial21.bar,filmonline.bar,indofilmdewasa.bar,newfilm21.hair,nontonfilmnikmat.bar,semikeren.site##a[target*="blank"]:has(> img)
+boscinema21.autos,bosku21.online,filmonline.bar,filmserial21.sbs,indofilmdewasa.bar,newfilm21.online,semikeren.site###fadeinbox
+boscinema21.autos,bosku21.online,filmonline.bar,filmserial21.sbs,indofilmdewasa.bar,newfilm21.online,semikeren.site##a[target*="blank"]:has(> img)
 bosku21.online,lendirmania.com,sangetods.net##.active.adde_modal-overlay
 bosku21.online,lendirmania.com,sangetods.net##.adde_modal_detector-show.adde_modal_detector
 brainacademy.id##.banner-product
@@ -12988,6 +12990,8 @@ shinigami.asia,shinigami.mx##+js(set-session-storage-item, showAds, -32767)
 shinigami.mx##.strata-stack:has(> [style="--tile-w: 728px;"])
 shinigami.mx##html, body:style(overflow: auto!important; position: unset!important; scrollbar-width: unset!important; overscroll-behavior: unset!important)
 shirodoujin.com##.shirotheme-ad-modal
+shirodoujin.com##.site-check-overlay
+shirodoujin.com##[data-site-check]:remove()
 shirodoujin.com##div#shirotheme-ad-bait:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
 shopee.co.id##:matches-path(/search?) .search-items-container__tab-panel .item-card-list__item-card-wrapper:has(a div[aria-hidden="true"] > .bg-shopee-black26:has-text(/Ad/))
 shopee.co.id##:matches-path(/search?) .shopee-search-item-result .shopee-search-item-result__item:has(a div[aria-hidden="true"] > .bg-shopee-black26:has-text(/Ad/))

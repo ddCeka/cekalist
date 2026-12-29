@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 28 Dec 2026 14:50 (updated regularly)
+! Last modified: 29 Dec 2026 16:27 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -11143,6 +11143,10 @@ indonesiana.id##.fix-bottom
 indonesiana.id##main + .fix-bottom
 indonesiana.id##nav#startnads.starttop:style(margin-top: unset!important;)
 indonesiana.id,tempo.co##.bannerhead
+indonesianow.co###mediumrectangle1-placeholder
+indonesianow.co##.megabillboard
+indonesianow.co##body:style(padding-top: unset !important;)
+indonesianow.co,timesindonesia.co.id##div:matches-css(width: 970px):matches-css(height: 250px)
 indonesians.id##.ads__horizontal
 indonesians.id##.ads__tower
 indonesians.id,jmnews.id,pojoksatu.id##.ads__top
@@ -13284,7 +13288,6 @@ tigoals.is##.home-right > .gg-tb-pc:has-text(/judi/i)
 timesindonesia.co.id###news_content > .font-weight-lighter
 timesindonesia.co.id##a[href^="//ads-track.times.co.id"]
 timesindonesia.co.id##div:matches-css(width: 336px):matches-css(height: 280px)
-timesindonesia.co.id##div:matches-css(width: 970px):matches-css(height: 250px)
 timeskaltim.com##img[width="1280"][height="251"]
 timetoday.id##.open.jetpack-subscribe-modal
 timetoday.id##body:style(overflow: auto !important;)

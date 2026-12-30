@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 29 Dec 2026 16:27 (updated regularly)
+! Last modified: 30 Dec 2026 11:43 (updated regularly)
 
 0.0.0.0 0002985647.weebly.com
 0.0.0.0 0016846261.com
@@ -399,6 +399,7 @@
 0.0.0.0 adpepper.dk
 0.0.0.0 adpepper.nl
 0.0.0.0 adpia.vn
+0.0.0.0 adrivesthr.live
 0.0.0.0 adrotate.de
 0.0.0.0 adrta.com
 0.0.0.0 ads.5ci.lt
@@ -806,6 +807,7 @@
 0.0.0.0 austintxnews.com
 0.0.0.0 australian-news.net
 0.0.0.0 autismtruthnews.com
+0.0.0.0 autoimmunedisease-healingyourbody.com
 0.0.0.0 automobile-bk.de
 0.0.0.0 awakening.news
 0.0.0.0 awakeningchannel.com
@@ -1068,6 +1070,7 @@
 0.0.0.0 burlingtonstandard.com
 0.0.0.0 buruujtech.com
 0.0.0.0 buscarmi-icloud.app
+0.0.0.0 busy-olive-hht9qpbd-dpl7df91cfzu.edgeone.dev
 0.0.0.0 butlerconews.com
 0.0.0.0 butlercountytoday.com
 0.0.0.0 butthatsnoneofmybusiness.com
@@ -1499,7 +1502,6 @@
 0.0.0.0 cropprotectionnews.com
 0.0.0.0 crosspolitic.com
 0.0.0.0 crowdgravity.com
-0.0.0.0 crowngpt.digital
 0.0.0.0 crsspxl.com
 0.0.0.0 crtv.com
 0.0.0.0 crtv.net
@@ -1625,6 +1627,7 @@
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
 0.0.0.0 dementia.news
+0.0.0.0 demo.opengist.io
 0.0.0.0 democide.news
 0.0.0.0 democraticreview.com
 0.0.0.0 demokrata.hu
@@ -1859,6 +1862,7 @@
 0.0.0.0 eastwichitatimes.com
 0.0.0.0 easycryptos.org
 0.0.0.0 easying-f7b8c.web.app
+0.0.0.0 easyparkil.eu.cc
 0.0.0.0 easyrentbyowner.com
 0.0.0.0 ebayadvertising.com
 0.0.0.0 ebnorge.no
@@ -1926,6 +1930,7 @@
 0.0.0.0 emxdigital.com
 0.0.0.0 emyportal.com
 0.0.0.0 en-koinli.wixstudio.com
+0.0.0.0 en-ledgrcdn.wixstudio.com
 0.0.0.0 en.taichuan.com
 0.0.0.0 enchantmentstatenews.com
 0.0.0.0 encyclopediadramatica.rs
@@ -1948,6 +1953,7 @@
 0.0.0.0 epa.news
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
+0.0.0.0 epicureanhaven-dpsdm3i7pvks.edgeone.dev
 0.0.0.0 epnewswire.com
 0.0.0.0 epochtimes.com
 0.0.0.0 epochtimes.de
@@ -1975,6 +1981,7 @@
 0.0.0.0 ethnos360.org
 0.0.0.0 eticha.dk
 0.0.0.0 eu-adcenter.net
+0.0.0.0 eu.makeforms.io
 0.0.0.0 eugenics.news
 0.0.0.0 eurekster.com
 0.0.0.0 europeanconservative.com
@@ -2530,6 +2537,7 @@
 0.0.0.0 healthrangerscience.com
 0.0.0.0 healthscience.news
 0.0.0.0 heart.news
+0.0.0.0 heartdebts.com
 0.0.0.0 heartdisease.news
 0.0.0.0 heartland.org
 0.0.0.0 heartlandernews.com
@@ -2605,6 +2613,7 @@
 0.0.0.0 host-95-255-114-11.business.telecomitalia.it
 0.0.0.0 host.heck.id.vn
 0.0.0.0 hotair.com
+0.0.0.0 hotelsignalval-fm2o.world
 0.0.0.0 hotjar.com
 0.0.0.0 hotspringstimes.com
 0.0.0.0 houmathibodauxnews.com
@@ -2667,6 +2676,7 @@
 0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 ifamnews.com
 0.0.0.0 ifapray.org
+0.0.0.0 ifsgroup.co.zw
 0.0.0.0 ifunny.co
 0.0.0.0 ihavethetruth.com
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
@@ -2680,6 +2690,7 @@
 0.0.0.0 immediateluminaryaiplatform.digital
 0.0.0.0 immediatesafety.org
 0.0.0.0 immunization.news
+0.0.0.0 impactclient.org
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 imperialcanews.com
@@ -2789,6 +2800,7 @@
 0.0.0.0 jacksonreporter.com
 0.0.0.0 jads.co
 0.0.0.0 jaldemu.shop
+0.0.0.0 jalmexor.shop
 0.0.0.0 jamescomey.news
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jamesklug.com
@@ -2867,7 +2879,6 @@
 0.0.0.0 justtrumpit.us
 0.0.0.0 jw-api.org
 0.0.0.0 jw.org
-0.0.0.0 jyskdeal.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kajuaru-uedingunoaide.com
@@ -2937,6 +2948,7 @@
 0.0.0.0 knorex.com
 0.0.0.0 knoxtimes.com
 0.0.0.0 kokomostandard.com
+0.0.0.0 kokuchainai.net
 0.0.0.0 komoona.com
 0.0.0.0 konflikten.dk
 0.0.0.0 konservativkrabask.wordpress.com
@@ -2955,8 +2967,10 @@
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
 0.0.0.0 kritikken.no
+0.0.0.0 krmd.cparityopex.com
 0.0.0.0 krungsriv1.com
 0.0.0.0 krxd.net
+0.0.0.0 krypton-client.live
 0.0.0.0 kryptonclient-cracked.com
 0.0.0.0 ksb.org.za
 0.0.0.0 ksbusinessdaily.com
@@ -3230,7 +3244,6 @@
 0.0.0.0 maitlandtoday.com
 0.0.0.0 makeamericagreattoday.com
 0.0.0.0 makeamericansfreeagain.com
-0.0.0.0 makemewin.club
 0.0.0.0 makismd.substack.com
 0.0.0.0 maliva-mcs.byteoversea.com
 0.0.0.0 malupieng.com.br
@@ -3449,6 +3462,7 @@
 0.0.0.0 mparivahan-nextgen.org
 0.0.0.0 mparivahan-nxtgen.org
 0.0.0.0 mparivahangovt.org
+0.0.0.0 mparivahannextgen-m.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
@@ -3486,6 +3500,7 @@
 0.0.0.0 mwgfd.org
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
+0.0.0.0 mxk-762399649109.southamerica-east1.run.app
 0.0.0.0 my-gift-king-center.pages.dev
 0.0.0.0 my.robifirex.com
 0.0.0.0 myaffiliateprogram.com
@@ -3494,6 +3509,7 @@
 0.0.0.0 mycharisma.com
 0.0.0.0 myfaithvotes.org
 0.0.0.0 myfoodepic.com
+0.0.0.0 mygovv-online-website.web.app
 0.0.0.0 myretamin.com
 0.0.0.0 myrightamerica.com
 0.0.0.0 myrtlebeachleader.com
@@ -3856,6 +3872,7 @@
 0.0.0.0 nuclearweapons.news
 0.0.0.0 nucleusfiles.com
 0.0.0.0 number1victimofcrime.com
+0.0.0.0 numoves.net
 0.0.0.0 nutrients.news
 0.0.0.0 nutritionalanarchy.com
 0.0.0.0 nuus.net
@@ -3892,6 +3909,7 @@
 0.0.0.0 nwwashingtonnews.com
 0.0.0.0 nwwaynenews.com
 0.0.0.0 nwwyomingnews.com
+0.0.0.0 nx.tn
 0.0.0.0 nybusinessdaily.com
 0.0.0.0 nycgazette.com
 0.0.0.0 nyheteridag.se
@@ -4011,6 +4029,7 @@
 0.0.0.0 oringo-client.com
 0.0.0.0 oringo-client.net
 0.0.0.0 orlandostandard.com
+0.0.0.0 orlen.click
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orrderss942393id.eu.cc
 0.0.0.0 orvosokatisztanlatasert.hu
@@ -4147,7 +4166,6 @@
 0.0.0.0 phonemod.net
 0.0.0.0 phonepay.digital
 0.0.0.0 phontesystem.com
-0.0.0.0 photonix-sigma.net
 0.0.0.0 phxreporter.com
 0.0.0.0 physics.news
 0.0.0.0 pi-news.net
@@ -4176,10 +4194,12 @@
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 planetes360.fr
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
+0.0.0.0 plarken.shop
 0.0.0.0 plataline-ai.digital
 0.0.0.0 platosguns.com
 0.0.0.0 plattenews.com
 0.0.0.0 playffarena.vercel.app
+0.0.0.0 playpark.com.tr
 0.0.0.0 plendrik.com
 0.0.0.0 plmirohet.com
 0.0.0.0 plotrabbit.com
@@ -4269,7 +4289,6 @@
 0.0.0.0 pricklydebt.com
 0.0.0.0 prideproms.com
 0.0.0.0 prim-clients.com
-0.0.0.0 primeheritagetrust.com
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 primetime.net
 0.0.0.0 princewilliamreporter.com
@@ -4388,6 +4407,7 @@
 0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
 0.0.0.0 randamira-ro.com
+0.0.0.0 randmgroup.co.za
 0.0.0.0 randolphcountynews.com
 0.0.0.0 rankchamp.de
 0.0.0.0 ranking-hits.de
@@ -4436,8 +4456,10 @@
 0.0.0.0 realsciencenews.com
 0.0.0.0 realtechnetwork.com
 0.0.0.0 rebelnews.com
+0.0.0.0 rebuildinbbg.info
 0.0.0.0 reclaimthenet.org
 0.0.0.0 records.dennisign.se
+0.0.0.0 rectdskbg1.firebaseapp.com
 0.0.0.0 redde-verden.com
 0.0.0.0 reddingtoday.com
 0.0.0.0 redeemingproductivity.com
@@ -4458,6 +4480,7 @@
 0.0.0.0 reformationchurch.com
 0.0.0.0 reformationfellowship.org
 0.0.0.0 reformationseminary.com
+0.0.0.0 refuge-chisel.com
 0.0.0.0 regated.com
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reidafop.lovable.app
@@ -4669,7 +4692,6 @@
 0.0.0.0 sascucom.gr.com
 0.0.0.0 satanictech.com
 0.0.0.0 satanism.news
-0.0.0.0 satinmaple4.com
 0.0.0.0 savaers.co.za
 0.0.0.0 savannahstandard.com
 0.0.0.0 savedfromsuccess.com
@@ -4859,6 +4881,7 @@
 0.0.0.0 shwe5.com
 0.0.0.0 sian.no
 0.0.0.0 sidalpha.com
+0.0.0.0 sidermarsrl.it
 0.0.0.0 sidroth.org
 0.0.0.0 siedle-balkan.com
 0.0.0.0 sigmaclient.net
@@ -5080,6 +5103,7 @@
 0.0.0.0 spnfa.ir
 0.0.0.0 spokanecotimes.com
 0.0.0.0 spokanestandard.com
+0.0.0.0 spotlexapronx-digital.pages.dev
 0.0.0.0 spotx.tv
 0.0.0.0 springfieldrecord.com
 0.0.0.0 springfieldstandard.com
@@ -5134,6 +5158,7 @@
 0.0.0.0 starshipearththebigpicture.com
 0.0.0.0 startin-monpaycdn.wixstudio.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 startinledzer-cdn.wixstudio.com
 0.0.0.0 startlocalthinkglobal.com
 0.0.0.0 starts-tresercdn.wixstudio.com
 0.0.0.0 stat-track.com
@@ -5562,6 +5587,7 @@
 0.0.0.0 tkp.at
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
+0.0.0.0 tmpsend.com
 0.0.0.0 tmzbreaking.com
 0.0.0.0 tmzbusiness.com
 0.0.0.0 tmzcomedy.com
@@ -5634,7 +5660,6 @@
 0.0.0.0 treason.news
 0.0.0.0 treasurecoastsun.com
 0.0.0.0 treasurevalleytimes.com
-0.0.0.0 trek40.com
 0.0.0.0 trendcounter.com
 0.0.0.0 trendingpoliticsnews.com
 0.0.0.0 trendingviews.co
@@ -5661,6 +5686,7 @@
 0.0.0.0 trueworldhistory.info
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly3-harum26.cfd
 0.0.0.0 truly5-corrupti28.cfd
 0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly8-repellendus38.cfd
@@ -5689,7 +5715,6 @@
 0.0.0.0 truthwiki.org
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
-0.0.0.0 trx1.lol
 0.0.0.0 tsa-f.webex.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 tsyndicate.com
@@ -5751,6 +5776,7 @@
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukfoxridgehub.com
 0.0.0.0 ukmister.net
+0.0.0.0 ukr-childs.varean.click
 0.0.0.0 ukraina.ru
 0.0.0.0 ukraine.ru
 0.0.0.0 ukrainian-queens.com
@@ -5788,6 +5814,7 @@
 0.0.0.0 unitynewsnetwork.co.uk
 0.0.0.0 unityxprofit.net
 0.0.0.0 unlearnchurch.org
+0.0.0.0 unogames.fun
 0.0.0.0 unojoin.com
 0.0.0.0 unsilencedvoice.com
 0.0.0.0 unz.com
@@ -6052,6 +6079,7 @@
 0.0.0.0 wellversedworld.podbean.com
 0.0.0.0 welovetrump.com
 0.0.0.0 wenatcheetimes.com
+0.0.0.0 wenge-backpack.shop
 0.0.0.0 wenweipo.com
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
@@ -6182,6 +6210,7 @@
 0.0.0.0 worldviewweekend.com
 0.0.0.0 worthitorwoke.com
 0.0.0.0 worthynews.com
+0.0.0.0 wovenandshore.com
 0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wrightcountyguide.com
 0.0.0.0 wtsvzt.click

@@ -1,7 +1,7 @@
 ! Title: Cekalist
 ! Description: Host file anti iklan umum di Indonesia
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 28 Dec 2026 14:50 (updated regularly)
+! Last modified: 30 Dec 2026 11:43 (updated regularly)
 
 0.0.0.0 0016.com
 0.0.0.0 0111.com
@@ -682,6 +682,7 @@
 0.0.0.0 adx-os.bridgeoos.com
 0.0.0.0 adx-sg-req.bridgeoos.com
 0.0.0.0 adx-tk.rayjump.com
+0.0.0.0 adx.frumdle.com
 0.0.0.0 adxcorp.kr
 0.0.0.0 adyjaya.com
 0.0.0.0 adz.mobi
@@ -3868,6 +3869,7 @@
 0.0.0.0 event.karrotmarket.com
 0.0.0.0 event.meloshort.com
 0.0.0.0 event.mwm-bs.com
+0.0.0.0 event.ssp.taxssp.com
 0.0.0.0 event.togothermany.com
 0.0.0.0 eventcollectorv2-1131000179.us-east-1.elb.amazonaws.com
 0.0.0.0 eventgw.twilio.com
@@ -7621,6 +7623,7 @@
 0.0.0.0 rtapi.abbi.io
 0.0.0.0 rtb.appbid.com
 0.0.0.0 rtb.nefta.app
+0.0.0.0 rtbai.com
 0.0.0.0 rtblab.net
 0.0.0.0 rtc-logger-va.tiktokv.com
 0.0.0.0 rtc-logger.bytevcloud.com
@@ -8215,6 +8218,8 @@
 0.0.0.0 ssp-ad.momento.dev
 0.0.0.0 ssp.mediation.trnox.com
 0.0.0.0 ssp.otm-r.com
+0.0.0.0 ssp.taxsdk.com
+0.0.0.0 ssp.taxsdkgo.com
 0.0.0.0 sspapi-prd.samsungrs.com
 0.0.0.0 sss988.com
 0.0.0.0 sssbet.com
@@ -8665,6 +8670,7 @@
 0.0.0.0 tatonaga.com
 0.0.0.0 tatrack.thinkyeah.com
 0.0.0.0 taurus.iad.appboy.com
+0.0.0.0 taxssp.com
 0.0.0.0 tb0088.com
 0.0.0.0 tbiwtech.com
 0.0.0.0 tc.mnbvcxzq.com

@@ -1,7 +1,7 @@
 ! Title: Cekalist penambang-koin
 ! Description: Host file anti penambang koin dan situs yang berkaitan
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 31 Dec 2026 15:30 (updated regularly)
+! Last modified: 1 Jan 2027 11:46 (updated regularly)
 
 0.0.0.0 0slot.trade
 0.0.0.0 100k-faces.glitch.me
@@ -205,6 +205,7 @@
 0.0.0.0 belaidabdelaziz.com
 0.0.0.0 belaidabdelaziz.pages.dev
 0.0.0.0 beldex.io
+0.0.0.0 beliboleh.shop
 0.0.0.0 belleheir.com
 0.0.0.0 benermeriah.pages.dev
 0.0.0.0 benteng123.com
@@ -1076,6 +1077,7 @@
 0.0.0.0 kin9s4win25.com
 0.0.0.0 kingkongpools.com
 0.0.0.0 kingoapp.com
+0.0.0.0 kioshemat.online
 0.0.0.0 kipastop.icu
 0.0.0.0 kipcoin.org
 0.0.0.0 kissdoujin.com
@@ -2953,6 +2955,7 @@
 0.0.0.0 ukrpool.com
 0.0.0.0 uleypool.com
 0.0.0.0 ulti111.com
+0.0.0.0 ulti288flow.com
 0.0.0.0 ulti700-yuk.pages.dev
 0.0.0.0 ulti700slot.com
 0.0.0.0 ultimuspool.com
@@ -3018,6 +3021,7 @@
 0.0.0.0 walletfrens.xyz
 0.0.0.0 walletlink.org
 0.0.0.0 wallitiq.io
+0.0.0.0 warungmodern.site
 0.0.0.0 wasiat138.co
 0.0.0.0 wasiat138.org
 0.0.0.0 waterhole.io

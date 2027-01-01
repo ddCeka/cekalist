@@ -1,7 +1,7 @@
 ! Title: Cekalist disinformasi-propaganda
 ! Description: Anti situs disinformasi dan propaganda
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 31 Dec 2026 15:30 (updated regularly)
+! Last modified: 1 Jan 2027 11:46 (updated regularly)
 
 0.0.0.0 0002985647.weebly.com
 0.0.0.0 0016846261.com
@@ -562,7 +562,6 @@
 0.0.0.0 allegro.safasdws.top
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalnie.aukcja522.shop
-0.0.0.0 allegrolokalnie.dawdaw.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
@@ -615,6 +614,7 @@
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 0.0.0.0 amcchina.com
+0.0.0.0 amegyfrost.com
 0.0.0.0 america24.news
 0.0.0.0 america24news.tumblr.com
 0.0.0.0 americafirstreport.com
@@ -735,6 +735,7 @@
 0.0.0.0 apsalar.com
 0.0.0.0 aptabase.com
 0.0.0.0 aqianniao.com
+0.0.0.0 arabepolyr.casa
 0.0.0.0 arabic.rt.com
 0.0.0.0 aralufe.com
 0.0.0.0 arbusinessdaily.com
@@ -797,6 +798,7 @@
 0.0.0.0 auf1.tv
 0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 auntrixcipherai.com
+0.0.0.0 aurextradeai.net
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 aurinmovia.net
 0.0.0.0 auroralinkplatform.com
@@ -838,6 +840,7 @@
 0.0.0.0 baltimoregazette.com
 0.0.0.0 baltnews.com
 0.0.0.0 bamautzky.de
+0.0.0.0 banglabadminton-dphvuzve8hxq.edgeone.dev
 0.0.0.0 banglatigers.ae
 0.0.0.0 banned.video
 0.0.0.0 bannedinformation.com
@@ -861,6 +864,7 @@
 0.0.0.0 baritoneclient.net
 0.0.0.0 barnevernsaksjonen.no
 0.0.0.0 bartoll.se
+0.0.0.0 bass.ipos.mu
 0.0.0.0 bastionyielmere.net
 0.0.0.0 batonrougereporter.com
 0.0.0.0 battlecreektimes.com
@@ -899,9 +903,10 @@
 0.0.0.0 beoauto.alexion.rs
 0.0.0.0 berkeleyleader.com
 0.0.0.0 berksconews.com
+0.0.0.0 besalouleve.autos
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
-0.0.0.0 bestdog.cfd
 0.0.0.0 bethelredding.com
+0.0.0.0 bexchatforember-dpa86j2a3eki.edgeone.dev
 0.0.0.0 bhenchod.rabinda-sarobar.online
 0.0.0.0 bibel-skolen.com
 0.0.0.0 bibel-skolen.org
@@ -1092,10 +1097,12 @@
 0.0.0.0 call2fall.com
 0.0.0.0 calledcreatives.com
 0.0.0.0 calvaryoftampa.org
+0.0.0.0 calverospark-ai.com
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
 0.0.0.0 cambriatimes.com
 0.0.0.0 campusinsanity.com
+0.0.0.0 can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev
 0.0.0.0 canadafreepress.com
 0.0.0.0 canadapoli.com
 0.0.0.0 canadianvalleyguide.com
@@ -1252,7 +1259,6 @@
 0.0.0.0 chiptune.com
 0.0.0.0 chisel60.com
 0.0.0.0 chivukuvuku.com
-0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chocolate.news
 0.0.0.0 choosing-him.blogspot.com
 0.0.0.0 christchan.moe
@@ -1579,7 +1585,6 @@
 0.0.0.0 davidgorski.news
 0.0.0.0 davidharrisjr.com
 0.0.0.0 davidicke.com
-0.0.0.0 davidmcgibney.org
 0.0.0.0 davistimes.com
 0.0.0.0 dawn.com
 0.0.0.0 daystar.com
@@ -1615,6 +1620,7 @@
 0.0.0.0 delarroz.com
 0.0.0.0 delawarecoguide.com
 0.0.0.0 delcoreview.com
+0.0.0.0 delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev
 0.0.0.0 delingpole.podbean.com
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 delp-heizungsbau.de
@@ -1704,6 +1710,7 @@
 0.0.0.0 dmoneii.com
 0.0.0.0 dnc.news
 0.0.0.0 dnlstic.eu.cc
+0.0.0.0 dnlvstc.eu.cc
 0.0.0.0 do-global.com
 0.0.0.0 docheiko.eu
 0.0.0.0 doctoraseem.com
@@ -1999,6 +2006,7 @@
 0.0.0.0 evolutionnews.org
 0.0.0.0 ewellnessmag.com
 0.0.0.0 ewjackson.com
+0.0.0.0 exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev
 0.0.0.0 exchange-it.com
 0.0.0.0 exchange-pairs.live
 0.0.0.0 exchangeclicksonline.com
@@ -2115,7 +2123,6 @@
 0.0.0.0 finmanage.live
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
-0.0.0.0 fiord-coinmere.org
 0.0.0.0 fipoxoo.com
 0.0.0.0 fireads.org
 0.0.0.0 firebrandleft.com
@@ -2128,6 +2135,7 @@
 0.0.0.0 firststatetimes.com
 0.0.0.0 fishbonesblog.com
 0.0.0.0 fishydial.paibakskamir.com
+0.0.0.0 fisio7-temporibus18.sbs
 0.0.0.0 fiveareaguide.com
 0.0.0.0 fjordsand.com
 0.0.0.0 fkaopj.shop
@@ -2402,6 +2410,7 @@
 0.0.0.0 goldqueen.net
 0.0.0.0 goldstats.com
 0.0.0.0 goldstockadviser.com
+0.0.0.0 golzani.com
 0.0.0.0 gomerblog.com
 0.0.0.0 gondola.hu
 0.0.0.0 gondolagnome.com
@@ -2711,6 +2720,7 @@
 0.0.0.0 infowars.com
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 infrwin.ink
+0.0.0.0 ingratorme.casa
 0.0.0.0 ingredients.news
 0.0.0.0 inmobi.com
 0.0.0.0 inner-active.com
@@ -2919,6 +2929,7 @@
 0.0.0.0 kiki-delhado.hstn.me
 0.0.0.0 kimmillerconcernedchristians.com
 0.0.0.0 kimyen.net
+0.0.0.0 kindleputaly.info
 0.0.0.0 kingidentity.com
 0.0.0.0 kings-way-sermons-with-dale-partridge.simplecast.com
 0.0.0.0 kingscountytimes.com
@@ -3210,7 +3221,6 @@
 0.0.0.0 mail.nflrestock.store
 0.0.0.0 mail.nflsunday.shop
 0.0.0.0 mail.one-piece.live
-0.0.0.0 mail.one-piece.sbs
 0.0.0.0 mail.pokemonetb.shop
 0.0.0.0 mail.pokemonetb.store
 0.0.0.0 mail.portablespeakers.shop
@@ -3271,6 +3281,7 @@
 0.0.0.0 mauireporter.com
 0.0.0.0 mavenroundtable.io
 0.0.0.0 max.i12.de
+0.0.0.0 maxis.mycnixn.com
 0.0.0.0 maxnews.com
 0.0.0.0 mbynews.com
 0.0.0.0 mchenrytimes.com
@@ -3352,6 +3363,7 @@
 0.0.0.0 midlandtimes.com
 0.0.0.0 midmassnews.com
 0.0.0.0 midvalleyreporter.com
+0.0.0.0 mienoskarb.net
 0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mike.news
 0.0.0.0 mikeadams.news
@@ -3439,7 +3451,6 @@
 0.0.0.0 moseslaketoday.com
 0.0.0.0 mostholyfamilymonastery.com
 0.0.0.0 motionspots.com
-0.0.0.0 motufondura.pro
 0.0.0.0 moundridgeguide.com
 0.0.0.0 mountainbaptist.org
 0.0.0.0 mountainstatetimes.com
@@ -3480,6 +3491,7 @@
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 munisingguide.com
 0.0.0.0 murflek.shop
+0.0.0.0 mushroomsshops.com
 0.0.0.0 muskegonsun.com
 0.0.0.0 muteknife.com
 0.0.0.0 muza-gdansk.eu
@@ -3503,6 +3515,7 @@
 0.0.0.0 mystat-in.net
 0.0.0.0 mystat.pl
 0.0.0.0 mystcore-client.com
+0.0.0.0 mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev
 0.0.0.0 mysura.it
 0.0.0.0 mytenders-confirmation.com
 0.0.0.0 mytop-in.net
@@ -3547,6 +3560,7 @@
 0.0.0.0 naturecoasttimes.com
 0.0.0.0 naturopathy.news
 0.0.0.0 naugatucktimes.com
+0.0.0.0 naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev
 0.0.0.0 nawa-rendvik.net
 0.0.0.0 nb1d5v.com
 0.0.0.0 nbcnews.com.co
@@ -4147,7 +4161,6 @@
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 phillyleader.com
 0.0.0.0 philosophia-perennis.com
-0.0.0.0 phonemod.net
 0.0.0.0 phonepay.digital
 0.0.0.0 phxreporter.com
 0.0.0.0 physics.news
@@ -4203,7 +4216,6 @@
 0.0.0.0 policestate.news
 0.0.0.0 policetribune.com
 0.0.0.0 polinex.org
-0.0.0.0 polinexclient.sbs
 0.0.0.0 polishedfolly.com
 0.0.0.0 politainment.no
 0.0.0.0 politicalblindspot.com
@@ -4361,7 +4373,6 @@
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantserve.com
 0.0.0.0 quantum-capital.live
-0.0.0.0 quantumaitechnology.digital
 0.0.0.0 quartercrusade.com
 0.0.0.0 quartz-opal.com
 0.0.0.0 questioningcovid.com
@@ -4445,6 +4456,7 @@
 0.0.0.0 rectdskbg1.firebaseapp.com
 0.0.0.0 redde-verden.com
 0.0.0.0 reddingtoday.com
+0.0.0.0 redebrasilconsulteagora.vercel.app
 0.0.0.0 redeemingproductivity.com
 0.0.0.0 redemption3301.blogspot.com
 0.0.0.0 redflagnews.com
@@ -4622,7 +4634,6 @@
 0.0.0.0 rutherfordtimes.com
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
-0.0.0.0 s.grea2t.cfd
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s1.jkhfsadlkjk.rodeo
 0.0.0.0 s2.jkhfsadlkjk.rodeo
@@ -4736,6 +4747,7 @@
 0.0.0.0 scoala1gherla.ro
 0.0.0.0 scoklahomanews.com
 0.0.0.0 scompscarr.store
+0.0.0.0 sconftorci.click
 0.0.0.0 scope68.com
 0.0.0.0 scorecardresearch.com
 0.0.0.0 scottishdailyexpress.co.uk
@@ -4834,7 +4846,6 @@
 0.0.0.0 sharethrough.com
 0.0.0.0 shark-tank.com
 0.0.0.0 sharylattkisson.com
-0.0.0.0 shcmd.cfd
 0.0.0.0 sheepkillers.com
 0.0.0.0 sheeple.news
 0.0.0.0 shelbycountytimes.com
@@ -4874,6 +4885,7 @@
 0.0.0.0 silview.media
 0.0.0.0 simoningag.store
 0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
+0.0.0.0 single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev
 0.0.0.0 sinoa.com
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 siouxcitytimes.com
@@ -5108,7 +5120,6 @@
 0.0.0.0 sputniknewslv.com
 0.0.0.0 sputnikportal.rs
 0.0.0.0 spywords.com
-0.0.0.0 src1.minibai.com
 0.0.0.0 srnonline.com
 0.0.0.0 srrealestate.techzonecam.com
 0.0.0.0 srsorvete.com.br
@@ -5362,9 +5373,9 @@
 0.0.0.0 teilpragur.net
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
+0.0.0.0 teled64765.editorx.io
 0.0.0.0 teleevatex.club
 0.0.0.0 telegraph.co.uk
-0.0.0.0 teleocatxr.icu
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
@@ -5706,8 +5717,6 @@
 0.0.0.0 tucsonstandard.com
 0.0.0.0 tularetimes.com
 0.0.0.0 tulsastandard.com
-0.0.0.0 tunnel-pw.sbs
-0.0.0.0 tunnel-silent.sbs
 0.0.0.0 turmeric.news
 0.0.0.0 turn.com
 0.0.0.0 tuscaloosaleader.com
@@ -5737,7 +5746,6 @@
 0.0.0.0 u.nflrestock.store
 0.0.0.0 u.nflsunday.shop
 0.0.0.0 u.one-piece.live
-0.0.0.0 u.one-piece.sbs
 0.0.0.0 u.pokemonetb.shop
 0.0.0.0 u.pokemonetb.store
 0.0.0.0 u.portablespeakers.shop
@@ -5857,7 +5865,6 @@
 0.0.0.0 utparral.edu.mx
 0.0.0.0 uvell.se
 0.0.0.0 uvmedia.org
-0.0.0.0 uvv36gsbdd.cfd
 0.0.0.0 uyotrasel.click
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 v2server.dailywire.com
@@ -5919,7 +5926,6 @@
 0.0.0.0 vineflick.digital
 0.0.0.0 vinstvera-se.net
 0.0.0.0 vinted.etnie-okazje6271392.shop
-0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 viralactions.com
 0.0.0.0 viralcocaine.com
 0.0.0.0 viraldevil.com

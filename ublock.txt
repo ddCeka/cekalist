@@ -1,7 +1,7 @@
 ! Title: Cekalist Vers.Ubo
 ! Description: Anti iklan umum di Indonesia versi ublock
 ! Homepage: https://github.com/ddCeka/CekaList
-! Last modified: 31 Dec 2026 15:30 (updated regularly)
+! Last modified: 2 Jan 2027 23:42 (updated regularly)
 
 ###Ad300B
 ###Ad728x90
@@ -10438,7 +10438,6 @@ detik.com##.top_banner_bar
 detik.com##body > div:matches-css(min-height: 150px):has(> center > [id^="div-gpt-ad-"])
 detik.com##body > div[id^="div-gpt-ad-"]
 detik.com##body.hasBillboard:style(padding-top:0 !important;)
-detik.com##body:style(padding-top: 0px !important;)
 detik.com##detik-stream
 detik.com##div:matches-css(width: 300px):matches-css(min-height:250px):has(script)
 detik.com##div:matches-css(width: 970px):matches-css(height: 250px):has(center > [id^="div-gpt-ad-"])
@@ -10449,6 +10448,7 @@ detik.com,haibunda.com###bottom_banner
 detik.com,haibunda.com##.mr:has(.mr1-scrollpage-container .mr1-scrollpage-banner)
 detik.com,haibunda.com##.mr:has(.mr2-scrollpage-container .mr2-scrollpage-banner)
 detik.com,haibunda.com,pikiran-rakyat.com###bottom_banner
+detik.com,indonesianow.co##body:style(padding-top: 0px !important;)
 detik.com,indosport.com##.parallax_abs
 detik.com,insertlive.com##div[data-ads]
 detik.com,investor.id###leaderboard
@@ -11143,9 +11143,14 @@ indonesiana.id##.fix-bottom
 indonesiana.id##main + .fix-bottom
 indonesiana.id##nav#startnads.starttop:style(margin-top: unset!important;)
 indonesiana.id,tempo.co##.bannerhead
+indonesianow.co###cookie-consent
 indonesianow.co###mediumrectangle1-placeholder
+indonesianow.co##.box-ads-new--container
+indonesianow.co##.left-0.bottom-0.right-0.fixed.bg-secondary-surface
 indonesianow.co##.megabillboard
+indonesianow.co##.py-4.text-center
 indonesianow.co##body:style(padding-top: unset !important;)
+indonesianow.co##div.py-6.justify-center.w-full.flex
 indonesianow.co,timesindonesia.co.id##div:matches-css(width: 970px):matches-css(height: 250px)
 indonesians.id##.ads__horizontal
 indonesians.id##.ads__tower
@@ -17681,7 +17686,7 @@ zooba.id##.infeedads
 ~jogjaweb.co.id##[href^="https://hub.jogjaweb.co.id/aff.php?"]:has(img)
 ~kegz.site##[href="https://kegz.site/login"]
 ~kitabisa.com##[href^="https://kitabisa.com/campaign/"]:has(img)
-~kjokkenskriveren.no##[class*=ShareButton i]:not(button,body,html,article,[class*=body i],[id*=body i])
+~kjokkenskriveren.no,~yandex.*##[class*=ShareButton i]:not(button,body,html,article,[class*=body i],[id*=body i])
 ~line.me##a[href*="/lineit/share?"]
 ~line.me,~linecorp.com##a.js-share-line
 ~line.me,~linecorp.com##a[href^="line://msg/text/"]:is([class*=share i],[aria-label*=share i])
@@ -17701,7 +17706,7 @@ zooba.id##.infeedads
 ~linkedin.com,~terabox.com##div[class*=share-box]:not([class*=body i],[id*=body i],[class*=content i],[id*=content i],[class*=has-share-box])
 ~mail.ru##a[href^="https://connect.mail.ru/share?url="]
 ~menujupenta.site##[href="https://menujupenta.site/login"]
-~mewe.com##div[class*=share-link]
+~mewe.com,~brave.com,~brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion##div[class*=share-link]
 ~mixi.jp##a[href*="mixi.jp/simplepost/voice?status="]
 ~monetag.com##[href^="https://monetag.com/?ref_id="]:has(img)
 ~nanovest.io##[href^="https://nanovest.go.link/"]:has(img)
